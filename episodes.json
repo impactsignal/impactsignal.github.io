@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 198,
+  "nextEpisode": 199,
   "episodes": [
     {
       "number": 1,
@@ -6205,10 +6205,43 @@
       ],
       "youtube_id": "O7QzTFx4ZnQ",
       "youtube_url": "https://www.youtube.com/watch?v=O7QzTFx4ZnQ"
+    },
+    {
+      "number": 198,
+      "date": "2026-11-28",
+      "title": "Impact Signals #198 \u2014 EU Hospitals Answer for AI They Cannot See, Texas Voucher Money Reaches an AI-Tutored School, POSCO Puts Wildfire AI in Korean Villages",
+      "headline": "EU Hospitals Answer for AI They Cannot See, Texas Voucher Money Reaches an AI-Tutored School, POSCO Puts Wildfire AI in Korean Villages",
+      "slug": "198-eu-hospitals-answer-for-ai-they-cannot-see-texas-voucher-money-reaches-an-ai-tutored-s",
+      "description": "Impact Signals #198: EU Hospitals Answer for AI They Cannot See, Texas Voucher Money Reaches an AI-Tutored School, POSCO Puts Wildfire AI in Korean Villages A new EU-wide report from the watchdog Liberties finds public hospitals answering for AI that arrives bundled inside equipment and software updates, with only 94 large tenders in three years naming AI at all. In Texas, $6.5 million in public voucher money has reached a sports academy tied to Alpha School, a year after the state education board voted 10 to 3 against funding the same AI-led model as a charter. Add a Korean village wildfire pilot and a flat line in US teacher adoption, and the day's signal is one question: who is in charge of the AI already inside public institutions. It is a thin US holiday week, so there are four stories today. --- Top Stories **1. Liberties Report: EU Hospitals Are Responsible for AI They Often Cannot See** On Tuesday, November 24, researcher J\u00falia Keser\u0171 and the European human rights watchdog Liberties published \"From Funding Rounds to Hospital Wards: The State of Health AI in the EU,\" based on interviews with more than 50 hospital workers, scholars and patient advocates. The report finds hospitals increasingly receive AI bundled into medical equipment, electronic health record systems and software updates, sometimes without enough vendor documentation to understand what changed. Over three years only 94 above-threshold EU procurement notices explicitly mentioned AI, and 72 percent of t\u2026",
+      "rss_description": "Impact Signals #198: EU Hospitals Answer for AI They Cannot See, Texas Voucher Money Reaches an AI-Tutored School, POSCO Puts Wildfire AI in Korean Villages A new EU-wide report from the watchdog Liberties finds public hospitals answering for AI that arrives bundled inside equipment and software updates, with only 94 large tenders in three years naming AI at all. In Texas, $6.5 million in public voucher money has reached a sports academy tied to Alpha School, a year after the state education board voted 10 to 3 against funding the same AI-led model as a charter. Add a Korean village wildfire pilot and a flat line in US teacher adoption, and the day's signal is one question: who is in charge of the AI already inside public institutions. It is a thin US holiday week, so there are four stories today. --- Top Stories **1. Liberties Report: EU Hospitals Are Responsible for AI They Often Cannot See** On Tuesday, November 24, researcher J\u00falia Keser\u0171 and the European human rights watchdog Liberties published \"From Funding Rounds to Hospital Wards: The State of Health AI in the EU,\" based on interviews with more than 50 hospital workers, scholars and patient advocates. The report finds hospitals increasingly receive AI bundled into medical equipment, electronic health record systems and software updates, sometimes without enough vendor documentation to understand what changed. Over three years only 94 above-threshold EU procurement notices explicitly mentioned AI, and 72 percent of t\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-198/episode-198.mp3",
+      "mp3_bytes": 8091732,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-198/impact-signal-198.mp4",
+      "mp4_bytes": 50883181,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 505,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Bolivia:** Drought, onset October 2026, listed by ReliefWeb as an ongoing disaster (entry updated November 26, 2026); no affected-population figure confirmed. Source: [reliefweb.int](https://reliefweb.int/taxonomy/term/52747).",
+        "Vanuatu region:** M6.5 earthquake, November 23, 2026; USGS alert level green (low expected impact), no major response reported. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm).",
+        "Mauritius",
+        "Note: no new GDACS Orange or Red alerts in the last 7 days.",
+        "[euobserver.com](https://euobserver.com/251126/stressed-doctors-and-swamped-hospitals-secretly-using-ai-amid-confusing-eu-rules-report-finds/)",
+        "[liberties.eu](https://www.liberties.eu/en/stories/ai-health-hospitals-control/45850)",
+        "[the74million.org](https://www.the74million.org/article/texas-sports-academy-tied-to-ai-driven-alpha-school-is-texas-biggest-voucher-recipient-so-far/)",
+        "[en.sedaily.com](https://en.sedaily.com/business/2026/11/26/posco-foundation-builds-wildfire-early-response-system-in)"
+      ],
+      "youtube_id": "Oi0Y44iV73c",
+      "youtube_url": "https://www.youtube.com/watch?v=Oi0Y44iV73c"
     }
   ],
-  "lastEpisode": 197,
-  "lastUpdated": "2026-11-27T13:37:38.985088+00:00",
-  "lastPublicEpisode": 197,
+  "lastEpisode": 198,
+  "lastUpdated": "2026-11-28T13:33:55.215955+00:00",
+  "lastPublicEpisode": 198,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
