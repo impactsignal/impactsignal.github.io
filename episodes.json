@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 199,
+  "nextEpisode": 200,
   "episodes": [
     {
       "number": 1,
@@ -6238,10 +6238,43 @@
       ],
       "youtube_id": "Oi0Y44iV73c",
       "youtube_url": "https://www.youtube.com/watch?v=Oi0Y44iV73c"
+    },
+    {
+      "number": 199,
+      "date": "2026-11-29",
+      "title": "Impact Signals #199 \u2014 College Board Pulls Its Aid Form After a Breach It Ties to an AI Tool, French Poison Centers Swamped by AI Referrals, Alaska Maps Tsunami Risk for 66 Communities",
+      "headline": "College Board Pulls Its Aid Form After a Breach It Ties to an AI Tool, French Poison Centers Swamped by AI Referrals, Alaska Maps Tsunami Risk for 66 Communities",
+      "slug": "199-college-board-pulls-its-aid-form-after-a-breach-it-ties-to-an-ai-tool-french-poison-ce",
+      "description": "Impact Signals #199: College Board Pulls Its Aid Form After a Breach It Ties to an AI Tool, French Poison Centers Swamped by AI Referrals, Alaska Maps Tsunami Risk for 66 Communities The College Board has taken its CSS Profile financial aid form offline in the last five weeks of US application season, after a breach it says bears the markings of an open-source AI hacking tool. In France, poison control centers report calls up as much as 78 percent in two months since AI search summaries began handing worried people their phone number, and they have asked the health ministry for 2 million euros a year to cope. Alongside a new Alaska tsunami map and Malaysia's first nationwide phone alert test, the day's signal is public services absorbing the side effects of AI they never deployed. There are four stories today. --- Top Stories **1. College Board Takes the CSS Profile Financial Aid Form Offline After a Breach It Links to an AI Hacking Tool** The College Board, the US nonprofit that runs the SAT and Advanced Placement exams, said on Friday, November 27, that it had identified \"unauthorized activity affecting certain user accounts and College Board products.\" NPR reported on Sunday, November 29, that intruders reached the systems used to create new accounts and to submit the CSS Profile, the form many colleges and scholarship programs use to award their own, non-federal aid; both were taken down, and as of Sunday morning neither was back, with no restoration date given. By the o\u2026",
+      "rss_description": "Impact Signals #199: College Board Pulls Its Aid Form After a Breach It Ties to an AI Tool, French Poison Centers Swamped by AI Referrals, Alaska Maps Tsunami Risk for 66 Communities The College Board has taken its CSS Profile financial aid form offline in the last five weeks of US application season, after a breach it says bears the markings of an open-source AI hacking tool. In France, poison control centers report calls up as much as 78 percent in two months since AI search summaries began handing worried people their phone number, and they have asked the health ministry for 2 million euros a year to cope. Alongside a new Alaska tsunami map and Malaysia's first nationwide phone alert test, the day's signal is public services absorbing the side effects of AI they never deployed. There are four stories today. --- Top Stories **1. College Board Takes the CSS Profile Financial Aid Form Offline After a Breach It Links to an AI Hacking Tool** The College Board, the US nonprofit that runs the SAT and Advanced Placement exams, said on Friday, November 27, that it had identified \"unauthorized activity affecting certain user accounts and College Board products.\" NPR reported on Sunday, November 29, that intruders reached the systems used to create new accounts and to submit the CSS Profile, the form many colleges and scholarship programs use to award their own, non-federal aid; both were taken down, and as of Sunday morning neither was back, with no restoration date given. By the o\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-199/episode-199.mp3",
+      "mp3_bytes": 9441323,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-199/impact-signal-199.mp4",
+      "mp4_bytes": 57158249,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 590,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Kamchatka, Russia:** M6.7 earthquake 62 km north-northwest of Yelizovo, November 28, 2026 (13:15 UTC); USGS alert level green (low expected impact), no major response reported. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p).",
+        "Bolivia:** Drought, onset October 2026, listed by ReliefWeb as an ongoing disaster (entry updated November 26, 2026); no affected-population figure confirmed. Source: [reliefweb.int](https://reliefweb.int/taxonomy/term/52747).",
+        "Mauritius",
+        "Vanuatu region:** M6.5 earthquake, November 23, 2026; USGS alert level green (low expected impact), no major response reported. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm).",
+        "Note: no new GDACS Orange or Red alerts in the last 7 days.",
+        "[kpbs.org](https://www.kpbs.org/news/education/2026/11/29/college-board-says-hackers-likely-used-ai-to-access-student-accounts)",
+        "[cbsnews.com](https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/)",
+        "[NPR via news.google.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUhKVzlmekh0dWt3VE5SWXM1SWpiRUxvRkJYbEExTkNtSzVTM3BTamFRa0FweERkdC1RdVRXWjhWVTRvTHJaWFh4bmkxTHR0R3k4TlJGcDVNR1FhXzl1MVp3S0xERXNvQnA5a00yek5TYUJiX2ROdGNDRU1jZ3VMRHVkUkNJbnVPeWpkNHJSV3RaNU44LW85MA?oc=5)"
+      ],
+      "youtube_id": "8kEX2Cp738g",
+      "youtube_url": "https://www.youtube.com/watch?v=8kEX2Cp738g"
     }
   ],
-  "lastEpisode": 198,
-  "lastUpdated": "2026-11-28T13:33:55.215955+00:00",
-  "lastPublicEpisode": 198,
+  "lastEpisode": 199,
+  "lastUpdated": "2026-11-29T20:32:38.347082+00:00",
+  "lastPublicEpisode": 199,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
