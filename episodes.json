@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 200,
+  "nextEpisode": 201,
   "episodes": [
     {
       "number": 1,
@@ -6271,10 +6271,43 @@
       ],
       "youtube_id": "8kEX2Cp738g",
       "youtube_url": "https://www.youtube.com/watch?v=8kEX2Cp738g"
+    },
+    {
+      "number": 200,
+      "date": "2026-11-30",
+      "title": "Impact Signals #200 \u2014 Bank of Ghana Cuts Mobile Money Limits After Attacks It Calls AI Agent Swarms, Alaska's Tsunami Warning Runs Start to Finish, South Korea Extends Quake Alerts to the Nankai Trough",
+      "headline": "Bank of Ghana Cuts Mobile Money Limits After Attacks It Calls AI Agent Swarms, Alaska's Tsunami Warning Runs Start to Finish, South Korea Extends Quake Alerts to the Nankai Trough",
+      "slug": "200-bank-of-ghana-cuts-mobile-money-limits-after-attacks-it-calls-ai-agent-swarms-alaska-s",
+      "description": "Impact Signals #200: Bank of Ghana Cuts Mobile Money Limits After Attacks It Calls AI Agent Swarms, Alaska's Tsunami Warning Runs Start to Finish, South Korea Extends Quake Alerts to the Nankai Trough Ghana's central bank has cut how much people can move by phone each day, after cyberattacks it describes as coordinated AI agents knocked out banking apps for days. On Sunday night a magnitude 7.4 earthquake in Alaska's western Aleutians put the US tsunami warning chain through a full cycle, from warning to downgrade to cancellation, with no wave observed. South Korea widened its earthquake alerts to cover Japan's Nankai Trough, and the Asian Development Bank set out what it takes to turn satellite crop estimates into official statistics. The day's signal is public systems under a live test, with the record of how each one held now in the open. There are four stories today. --- Top Stories **1. Bank of Ghana Cuts Daily Limits on Mobile Money and Bank Accounts After Attacks It Attributes to AI \"Agent Swarms\"** The Bank of Ghana, the country's central bank, said in a press statement on Sunday, November 29, that cyberattacks had targeted several sectors of the economy, including financial institutions, and that some banking and digital payment services were affected, TechAfrica News reported on Monday, November 30. With immediate effect it temporarily reduced the daily limits on mobile money wallets and bank accounts, applied daily and monthly limits to mobile money agents, and to\u2026",
+      "rss_description": "Impact Signals #200: Bank of Ghana Cuts Mobile Money Limits After Attacks It Calls AI Agent Swarms, Alaska's Tsunami Warning Runs Start to Finish, South Korea Extends Quake Alerts to the Nankai Trough Ghana's central bank has cut how much people can move by phone each day, after cyberattacks it describes as coordinated AI agents knocked out banking apps for days. On Sunday night a magnitude 7.4 earthquake in Alaska's western Aleutians put the US tsunami warning chain through a full cycle, from warning to downgrade to cancellation, with no wave observed. South Korea widened its earthquake alerts to cover Japan's Nankai Trough, and the Asian Development Bank set out what it takes to turn satellite crop estimates into official statistics. The day's signal is public systems under a live test, with the record of how each one held now in the open. There are four stories today. --- Top Stories **1. Bank of Ghana Cuts Daily Limits on Mobile Money and Bank Accounts After Attacks It Attributes to AI \"Agent Swarms\"** The Bank of Ghana, the country's central bank, said in a press statement on Sunday, November 29, that cyberattacks had targeted several sectors of the economy, including financial institutions, and that some banking and digital payment services were affected, TechAfrica News reported on Monday, November 30. With immediate effect it temporarily reduced the daily limits on mobile money wallets and bank accounts, applied daily and monthly limits to mobile money agents, and to\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-200/episode-200.mp3",
+      "mp3_bytes": 9616865,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-200/impact-signal-200.mp4",
+      "mp4_bytes": 58509051,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 600,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Amount: Up to \u00a311.9 million, as one accountable grant to a single lead partner, for delivery from March 2027 to March 2029 (amount and delivery period per ICTworks, November 30)",
+        "Deadline: Expression of interest by 11:59 p.m. UK time on December 11, 2026; up to five leading applicants are then invited to submit a full proposal by January 22, 2027",
+        "Eligibility: One lead organization, which may bring consortium or downstream partners",
+        "The programme covers three areas: humanitarian data and responsible AI, humanitarian diplomacy, and rapid deployment of specialist capability",
+        "Apply: [gov.uk](https://www.gov.uk/international-development-funding/humanitarian-diplomacy-data-and-deployment-hd3-programme)",
+        "Alaska, United States (Rat Islands, western Aleutians):** M7.4 earthquake, November 30, 2026 (03:07 UTC), 295 km east-southeast of Attu Station; USGS alert level green; M6.0 aftershock within minutes and aftershocks ongoing; tsunami warning for the Aleutians from Samalga Pass to Attu and the Pribilof Islands downgraded and cancelled, no tsunami observed (KTUU). Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5), [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7).",
+        "Kamchatka, Russia:** M6.7 earthquake 62 km north-northwest of Yelizovo, November 28, 2026 (13:15 UTC), at a depth of about 191 km; USGS alert level green; no casualty or damage reports seen and no response information verified. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p).",
+        "Mauritius and Reunion region (Indian Ocean):** M6.4 earthquake, November 24, 2026 (11:06 UTC), offshore at a depth of about 10 km; USGS alert level green; no casualty or damage reports seen and no response information verified. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h)."
+      ],
+      "youtube_id": "RiFHioUA35c",
+      "youtube_url": "https://www.youtube.com/watch?v=RiFHioUA35c"
     }
   ],
-  "lastEpisode": 199,
-  "lastUpdated": "2026-11-29T20:32:38.347082+00:00",
-  "lastPublicEpisode": 199,
+  "lastEpisode": 200,
+  "lastUpdated": "2026-11-30T13:36:14.935672+00:00",
+  "lastPublicEpisode": 200,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
