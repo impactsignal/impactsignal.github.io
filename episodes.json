@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 201,
+  "nextEpisode": 202,
   "episodes": [
     {
       "number": 1,
@@ -6304,10 +6304,43 @@
       ],
       "youtube_id": "RiFHioUA35c",
       "youtube_url": "https://www.youtube.com/watch?v=RiFHioUA35c"
+    },
+    {
+      "number": 201,
+      "date": "2026-12-01",
+      "title": "Impact Signals #201 \u2014 Chile Picks a Group to Run 1,029 Tsunami Sirens for 20 Years, Canada Warns Federal Services May Go Offline After an AI-Enabled Intrusion, India Maps 430,000 Square Kilometers of Landslide Terrain and Forecasts for 20 Districts",
+      "headline": "Chile Picks a Group to Run 1,029 Tsunami Sirens for 20 Years, Canada Warns Federal Services May Go Offline After an AI-Enabled Intrusion, India Maps 430,000 Square Kilometers of Landslide Terrain and Forecasts for 20 Districts",
+      "slug": "201-chile-picks-a-group-to-run-1-029-tsunami-sirens-for-20-years-canada-warns-federal-serv",
+      "description": "Impact Signals #201: Chile Picks a Group to Run 1,029 Tsunami Sirens for 20 Years, Canada Warns Federal Services May Go Offline After an AI-Enabled Intrusion, India Maps 430,000 Square Kilometers of Landslide Terrain and Forecasts for 20 Districts Chile has chosen the consortium that will build and operate a national tsunami warning network for two decades, 1,029 sirens that each carry two independent satellite links, though the award still waits on a formal decree. Canada's government says intruders using AI tools have been inside its networks for several weeks, and it is telling the public in advance that some federal websites and services may be taken offline while it patches. India has mapped about 430,000 square kilometers of landslide-prone ground, yet its forecasting center issues forecasts for only 20 districts. The day's signal is the distance between owning a warning or a public service and being able to count on it when it is needed. There are six stories today. --- Top Stories **1. Chile Selects a Consortium to Build and Run a National Tsunami Warning Network for 20 Years: 1,029 Sirens, Each With Two Satellite Links** Chile's Ministry of Public Works has selected Grupo GATT, a consortium led by the Israeli satellite company Gilat Satellite Networks, for a 20-year concession to deploy and operate a nationwide tsunami early warning system, Gilat announced on Monday, November 30. Developing Telecoms, BNamericas and DPL News all reported the announcement. The system\u2026",
+      "rss_description": "Impact Signals #201: Chile Picks a Group to Run 1,029 Tsunami Sirens for 20 Years, Canada Warns Federal Services May Go Offline After an AI-Enabled Intrusion, India Maps 430,000 Square Kilometers of Landslide Terrain and Forecasts for 20 Districts Chile has chosen the consortium that will build and operate a national tsunami warning network for two decades, 1,029 sirens that each carry two independent satellite links, though the award still waits on a formal decree. Canada's government says intruders using AI tools have been inside its networks for several weeks, and it is telling the public in advance that some federal websites and services may be taken offline while it patches. India has mapped about 430,000 square kilometers of landslide-prone ground, yet its forecasting center issues forecasts for only 20 districts. The day's signal is the distance between owning a warning or a public service and being able to count on it when it is needed. There are six stories today. --- Top Stories **1. Chile Selects a Consortium to Build and Run a National Tsunami Warning Network for 20 Years: 1,029 Sirens, Each With Two Satellite Links** Chile's Ministry of Public Works has selected Grupo GATT, a consortium led by the Israeli satellite company Gilat Satellite Networks, for a 20-year concession to deploy and operate a nationwide tsunami early warning system, Gilat announced on Monday, November 30. Developing Telecoms, BNamericas and DPL News all reported the announcement. The system\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-201/episode-201.mp3",
+      "mp3_bytes": 10697290,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-201/impact-signal-201.mp4",
+      "mp4_bytes": 65513932,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 668,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Amount: Up to \u00a311.9 million, as one accountable grant to a single lead partnership, for delivery from March 2027 to March 2029 (amount and delivery period per ICTworks, November 30)",
+        "Deadline: Expression of interest by 11:59 p.m. UK time on December 11, 2026; a maximum of five shortlisted applicants then submit full proposals by January 22, 2027",
+        "Eligibility: One lead partner, with consortium or downstream partners",
+        "The programme covers humanitarian data and responsible AI, humanitarian diplomacy, and rapid deployment of specialist capabilities",
+        "Apply: [gov.uk](https://www.gov.uk/international-development-funding/humanitarian-diplomacy-data-and-deployment-hd3-programme)",
+        "Chiapas, Mexico:** M6.8 earthquake 4 km east-southeast of Nueva Palestina, November 30, 2026 (13:36 UTC), at a depth of about 139 km; USGS alert level green; 172 felt reports to USGS with moderate shaking (intensity about 5); no casualty or damage reports confirmed. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4).",
+        "Alaska, United States (Rat Islands, western Aleutians):** M7.4 earthquake, November 30, 2026 (03:07 UTC), 295 km east-southeast of Attu Station, with an M6.0 aftershock at 03:12 UTC; USGS alert level green; tsunami warning issued and cancelled with no wave observed; no new development. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5), [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7).",
+        "Kamchatka, Russia:** M6.7 earthquake 62 km north-northwest of Yelizovo, November 28, 2026 (13:15 UTC); USGS alert level green; no damage reports confirmed. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p)."
+      ],
+      "youtube_id": "ePU9v4gk-A8",
+      "youtube_url": "https://www.youtube.com/watch?v=ePU9v4gk-A8"
     }
   ],
-  "lastEpisode": 200,
-  "lastUpdated": "2026-11-30T13:36:14.935672+00:00",
-  "lastPublicEpisode": 200,
+  "lastEpisode": 201,
+  "lastUpdated": "2026-12-01T13:42:22.523956+00:00",
+  "lastPublicEpisode": 201,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
