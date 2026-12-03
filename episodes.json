@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 203,
+  "nextEpisode": 204,
   "episodes": [
     {
       "number": 1,
@@ -6370,10 +6370,43 @@
       ],
       "youtube_id": "xTTHpu0SkK4",
       "youtube_url": "https://www.youtube.com/watch?v=xTTHpu0SkK4"
+    },
+    {
+      "number": 203,
+      "date": "2026-12-03",
+      "title": "Impact Signals #203 \u2014 Parents From Eight US States Sue Google Over Gemini in Schools, OpenAI Foundation Commits $100M for Nonprofit AI Engineers, Anthropic Plans an India Lab, NEC Builds Disaster Observation AI",
+      "headline": "Parents From Eight US States Sue Google Over Gemini in Schools, OpenAI Foundation Commits $100M for Nonprofit AI Engineers, Anthropic Plans an India Lab, NEC Builds Disaster Observation AI",
+      "slug": "203-parents-from-eight-us-states-sue-google-over-gemini-in-schools-openai-foundation-commi",
+      "description": "Impact Signals #203: Parents From Eight US States Sue Google Over Gemini in Schools, OpenAI Foundation Commits $100M for Nonprofit AI Engineers, Anthropic Plans an India Lab, NEC Builds Disaster Observation AI Parents from eight US states have asked a federal court in Texas to order Google to take Gemini out of its school products or hand schools and parents the switch, in a suit that seeks no money. On the same day, two AI developers moved the other way: the OpenAI Foundation committed $100 million to pay for AI engineers inside nonprofits for two years, and Anthropic said it will open an applied AI lab in India by early 2027 with engineers working inside government agencies. In Japan, NEC described AI that plans which satellite and drone passes a disaster team needs next, with responders approving each plan. Today's signal is control: who decides whether AI is in the room, and who directs the work once it is there. --- Top Stories **1. Parents From Eight US States Sue Google to Remove Gemini From School Products or Give Schools and Parents the Choice** A group of parents from eight US states filed a proposed class action against Google on Tuesday, December 1, in the US District Court for the Eastern District of Texas. The complaint says Google's classroom products were designed to push students toward Gemini and that this has harmed children's learning and wellbeing. It asks for no money: it asks the court to order Gemini removed from Google's education products, or to giv\u2026",
+      "rss_description": "Impact Signals #203: Parents From Eight US States Sue Google Over Gemini in Schools, OpenAI Foundation Commits $100M for Nonprofit AI Engineers, Anthropic Plans an India Lab, NEC Builds Disaster Observation AI Parents from eight US states have asked a federal court in Texas to order Google to take Gemini out of its school products or hand schools and parents the switch, in a suit that seeks no money. On the same day, two AI developers moved the other way: the OpenAI Foundation committed $100 million to pay for AI engineers inside nonprofits for two years, and Anthropic said it will open an applied AI lab in India by early 2027 with engineers working inside government agencies. In Japan, NEC described AI that plans which satellite and drone passes a disaster team needs next, with responders approving each plan. Today's signal is control: who decides whether AI is in the room, and who directs the work once it is there. --- Top Stories **1. Parents From Eight US States Sue Google to Remove Gemini From School Products or Give Schools and Parents the Choice** A group of parents from eight US states filed a proposed class action against Google on Tuesday, December 1, in the US District Court for the Eastern District of Texas. The complaint says Google's classroom products were designed to push students toward Gemini and that this has harmed children's learning and wellbeing. It asks for no money: it asks the court to order Gemini removed from Google's education products, or to giv\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-203/episode-203.mp3",
+      "mp3_bytes": 9481866,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-203/impact-signal-203.mp4",
+      "mp4_bytes": 57874233,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 592,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Deadline: expression of interest by 11:59 p.m. UK time on December 11, 2026; a maximum of 5 leading applicants then submit full proposals by January 22, 2027",
+        "Amount: up to \u00a311.9 million as an accountable grant to one lead partnership, per ICTworks; the GOV.UK page confirms a single lead partner and both deadlines and does not show the amount",
+        "Eligibility: the lead applicant must be an NGO, network, not-for-profit organization, or an academic or think-tank institution with not-for-profit status",
+        "Scope covers humanitarian data and responsible use of AI, humanitarian diplomacy, and rapid access to specialist capabilities",
+        "Apply: [gov.uk](https://www.gov.uk/international-development-funding/humanitarian-diplomacy-data-and-deployment-hd3-programme)",
+        "Background: [ictworks.org](https://www.ictworks.org/apply-now-11-9-million-for-humanitarian-data-and-responsible-ai/)",
+        "Applications for AI engineers opened December 3, 2026; the foundation gave no deadline or start date",
+        "Candidates need at least two years of relevant experience; placements run two years inside a host nonprofit"
+      ],
+      "youtube_id": "xsabG8txIp8",
+      "youtube_url": "https://www.youtube.com/watch?v=xsabG8txIp8"
     }
   ],
-  "lastEpisode": 202,
-  "lastUpdated": "2026-12-02T13:40:39.350206+00:00",
-  "lastPublicEpisode": 202,
+  "lastEpisode": 203,
+  "lastUpdated": "2026-12-03T13:42:40.198554+00:00",
+  "lastPublicEpisode": 203,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
