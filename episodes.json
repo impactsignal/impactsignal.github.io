@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 204,
+  "nextEpisode": 205,
   "episodes": [
     {
       "number": 1,
@@ -6403,10 +6403,43 @@
       ],
       "youtube_id": "xsabG8txIp8",
       "youtube_url": "https://www.youtube.com/watch?v=xsabG8txIp8"
+    },
+    {
+      "number": 204,
+      "date": "2026-12-04",
+      "title": "Impact Signals #204 \u2014 Malaysia's MySiren Stays Silent in Selangor Floods, New York City Blocks Google's AI in Student Search, Brazil's Local Warning Gap",
+      "headline": "Malaysia's MySiren Stays Silent in Selangor Floods, New York City Blocks Google's AI in Student Search, Brazil's Local Warning Gap",
+      "slug": "204-malaysia-s-mysiren-stays-silent-in-selangor-floods-new-york-city-blocks-google-s-ai-in",
+      "description": "Impact Signals #204: Malaysia's MySiren Stays Silent in Selangor Floods, New York City Blocks Google's AI in Student Search, Brazil's Local Warning Gap Malaysia's US$56 million MySiren phone alert network reached an estimated 40 million devices in a national test on Sunday, November 29, and sent nothing when flash floods hit Shah Alam and Klang two days later. In Brazil, a survey answered by 2,289 municipalities finds 37 percent with no warning system of their own, and in New York City the largest school district in the United States has switched Google's AI off in student search without the company's help. Today's signal is the last step: a warning, a policy or a grant is only as good as the local office that has to carry it out. --- Top Stories **1. Malaysia's US$56 Million MySiren Alert Network Sends Nothing as Flash Floods Hit Selangor, Two Days After Its National Test** Continuous rain from about 3 p.m. on Tuesday, December 1, set off flash floods across parts of Shah Alam and Klang in the Malaysian state of Selangor, displacing hundreds of residents into temporary relief centers and stranding more than 600 schoolchildren at their schools, according to the South China Morning Post and The Rakyat Post. No alert went out from MySiren, the 235 million ringgit (about US$56 million) phone alert system whose first nationwide test on November 29 reached an estimated 40 million devices. The regulator, the Malaysian Communications and Multimedia Commission, said the system \"rema\u2026",
+      "rss_description": "Impact Signals #204: Malaysia's MySiren Stays Silent in Selangor Floods, New York City Blocks Google's AI in Student Search, Brazil's Local Warning Gap Malaysia's US$56 million MySiren phone alert network reached an estimated 40 million devices in a national test on Sunday, November 29, and sent nothing when flash floods hit Shah Alam and Klang two days later. In Brazil, a survey answered by 2,289 municipalities finds 37 percent with no warning system of their own, and in New York City the largest school district in the United States has switched Google's AI off in student search without the company's help. Today's signal is the last step: a warning, a policy or a grant is only as good as the local office that has to carry it out. --- Top Stories **1. Malaysia's US$56 Million MySiren Alert Network Sends Nothing as Flash Floods Hit Selangor, Two Days After Its National Test** Continuous rain from about 3 p.m. on Tuesday, December 1, set off flash floods across parts of Shah Alam and Klang in the Malaysian state of Selangor, displacing hundreds of residents into temporary relief centers and stranding more than 600 schoolchildren at their schools, according to the South China Morning Post and The Rakyat Post. No alert went out from MySiren, the 235 million ringgit (about US$56 million) phone alert system whose first nationwide test on November 29 reached an estimated 40 million devices. The regulator, the Malaysian Communications and Multimedia Commission, said the system \"rema\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-204/episode-204.mp3",
+      "mp3_bytes": 10336174,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-204/impact-signal-204.mp4",
+      "mp4_bytes": 61989731,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 645,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Amount: Up to \u00a311.9 million as an accountable grant to one lead partnership",
+        "Deadline: Expression of interest by 11:59 p.m. UK time on December 11, 2026; a maximum of 5 leading applicants then submit full proposals by January 22, 2027",
+        "Eligibility: The lead applicant must be an NGO, network, not-for-profit organization, or an academic or think-tank institution with not-for-profit status. Scope covers humanitarian data and responsible use of AI, humanitarian diplomacy, and rapid access to specialist capabilities.",
+        "Apply: [gov.uk](https://www.gov.uk/international-development-funding/humanitarian-diplomacy-data-and-deployment-hd3-programme)",
+        "Background: [ictworks.org](https://www.ictworks.org/apply-now-11-9-million-for-humanitarian-data-and-responsible-ai/)",
+        "FAO Award for Innovation:** The FAO page says nominations go through FAO Representatives for submission to the Awards Secretariat by December 31, 2026. The same page still carries a \"2021-2022\" title, so the year of the call should be confirmed with FAO. See [fao.org](https://www.fao.org/fao-awards/innovation/apply-now/en).",
+        "CareSource Foundation AI initiative:** Up to $1 million over two years, nonprofit lead required. A first-phase deadline of January 6, 2027 comes from a third-party listing and is not confirmed on the funder's own page. See [fiercehealthcare.com](https://www.fiercehealthcare.com/payers/caresource-launches-1m-grant-program-support-ai-powered-solutions).",
+        "Malaysia (Selangor):** Flash floods in Shah Alam and Klang on December 1. Hundreds of residents displaced into temporary relief centers and more than 600 schoolchildren stranded at schools. No MySiren alert was issued; existing channels were used. Source: [scmp.com](https://www.scmp.com/week-asia/health-environment/article/3376599/malaysia-defends-us56m-mysiren-after-alert-system-stays-silent-during-flash-floods)."
+      ],
+      "youtube_id": "vUD1N38c8nQ",
+      "youtube_url": "https://www.youtube.com/watch?v=vUD1N38c8nQ"
     }
   ],
-  "lastEpisode": 203,
-  "lastUpdated": "2026-12-03T13:42:40.198554+00:00",
-  "lastPublicEpisode": 203,
+  "lastEpisode": 204,
+  "lastUpdated": "2026-12-04T13:46:07.930680+00:00",
+  "lastPublicEpisode": 204,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
