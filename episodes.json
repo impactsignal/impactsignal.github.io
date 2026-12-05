@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 205,
+  "nextEpisode": 10153,
   "episodes": [
     {
       "number": 1,
@@ -6436,10 +6436,43 @@
       ],
       "youtube_id": "vUD1N38c8nQ",
       "youtube_url": "https://www.youtube.com/watch?v=vUD1N38c8nQ"
+    },
+    {
+      "number": 10152,
+      "date": "2026-12-05",
+      "title": "Impact Signals #10152 \u2014 Hong Kong's AI City Brain Task Force, Kenya's Health AI Sandbox, California's Statewide ChatGPT Deal",
+      "headline": "Hong Kong's AI City Brain Task Force, Kenya's Health AI Sandbox, California's Statewide ChatGPT Deal",
+      "slug": "10152-hong-kong-s-ai-city-brain-task-force-kenya-s-health-ai-sandbox-california-s-statewid",
+      "description": "Impact Signals #10152: Hong Kong's AI City Brain Task Force, Kenya's Health AI Sandbox, California's Statewide ChatGPT Deal Hong Kong's Chief Secretary convened the first task force meeting for the government's AI City Brain and set a severe-weather interface for emergency monitoring before the 2027 typhoon season. In Nairobi, Kenya's health ministry and Google DeepMind discussed a national Health AI Sandbox with maternal and newborn care first among four priority areas, while California opened ChatGPT Enterprise to every eligible state and local agency at half price with no seat minimum. Today's signal: public-interest AI is moving out of announcements and into institutions, with named owners, dated deadlines and purchasing terms. --- Top Stories **1. Hong Kong Convenes AI City Brain Task Force, Sets Severe-Weather Interface Before 2027 Typhoon Season** Chief Secretary for Administration Chan Kwok-ki chaired the first meeting of the Task Force on the AI City Brain System on December 4, The Standard reported. The system, announced in the Chief Executive's 2026 Policy Address, is meant to give departments shared real-time data during severe weather and major incidents, replacing the manual exchange of situation reports between departments. Phase one centers on the Security Bureau's Emergency Monitoring and Support Centre: a basic severe-weather interface before the 2027 typhoon season, phase completion in the first quarter of 2028, and integration of emergency data from the 1\u2026",
+      "rss_description": "Impact Signals #10152: Hong Kong's AI City Brain Task Force, Kenya's Health AI Sandbox, California's Statewide ChatGPT Deal Hong Kong's Chief Secretary convened the first task force meeting for the government's AI City Brain and set a severe-weather interface for emergency monitoring before the 2027 typhoon season. In Nairobi, Kenya's health ministry and Google DeepMind discussed a national Health AI Sandbox with maternal and newborn care first among four priority areas, while California opened ChatGPT Enterprise to every eligible state and local agency at half price with no seat minimum. Today's signal: public-interest AI is moving out of announcements and into institutions, with named owners, dated deadlines and purchasing terms. --- Top Stories **1. Hong Kong Convenes AI City Brain Task Force, Sets Severe-Weather Interface Before 2027 Typhoon Season** Chief Secretary for Administration Chan Kwok-ki chaired the first meeting of the Task Force on the AI City Brain System on December 4, The Standard reported. The system, announced in the Chief Executive's 2026 Policy Address, is meant to give departments shared real-time data during severe weather and major incidents, replacing the manual exchange of situation reports between departments. Phase one centers on the Security Bureau's Emergency Monitoring and Support Centre: a basic severe-weather interface before the 2027 typhoon season, phase completion in the first quarter of 2028, and integration of emergency data from the 1\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10152/episode-10152.mp3",
+      "mp3_bytes": 7690493,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10152/impact-signal-10152.mp4",
+      "mp4_bytes": 47092240,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 480,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Iraq:** Flash floods listed as an active disaster by ReliefWeb (page updated December 1); response ongoing. Source: [reliefweb.int](https://reliefweb.int/taxonomy/term/52751).",
+        "Mexico (Chiapas):** M6.8 earthquake near Nueva Palestina, November 30; USGS PAGER alert green, no major-damage alert. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4).",
+        "Fiji region:** M6.4 earthquake, December 4; USGS PAGER alert green. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm).",
+        "Russia (Kamchatka):** M6.7 earthquake near Yelizovo, November 28; USGS PAGER alert green. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p).",
+        "Note: only major or ongoing-major disasters are featured; low-severity alerts are excluded per the major-only bar.",
+        "[thestandard.com.hk](https://www.thestandard.com.hk/news/article/350491/Hong-Kong-convenes-high-level-task-force-to-launch-artificial-intelligence-city-brain-project)",
+        "[opengovasia.com](https://opengovasia.com/hong-kong-launches-task-force-for-ai-city-brain-system/)",
+        "[thestandard.com.hk](https://www.thestandard.com.hk/news/article/343761/AI-recommendations-will-be-human-validated-under-AI-city-brain-system-Chris-Tang)"
+      ],
+      "youtube_id": "_Kw_HZBfNZo",
+      "youtube_url": "https://www.youtube.com/watch?v=_Kw_HZBfNZo"
     }
   ],
-  "lastEpisode": 204,
-  "lastUpdated": "2026-12-04T13:46:07.930680+00:00",
-  "lastPublicEpisode": 204,
+  "lastEpisode": 10152,
+  "lastUpdated": "2026-12-05T13:31:59.188250+00:00",
+  "lastPublicEpisode": 10152,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
