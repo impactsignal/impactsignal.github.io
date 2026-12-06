@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10153,
+  "nextEpisode": 10154,
   "episodes": [
     {
       "number": 1,
@@ -6469,10 +6469,43 @@
       ],
       "youtube_id": "_Kw_HZBfNZo",
       "youtube_url": "https://www.youtube.com/watch?v=_Kw_HZBfNZo"
+    },
+    {
+      "number": 10153,
+      "date": "2026-12-06",
+      "title": "Impact Signals #10153 \u2014 Legal Aid of North Carolina's AI Pilot, Qatar's Humanitarian AI Charter, Nepal's AI Weather Forecasting",
+      "headline": "Legal Aid of North Carolina's AI Pilot, Qatar's Humanitarian AI Charter, Nepal's AI Weather Forecasting",
+      "slug": "10153-legal-aid-of-north-carolina-s-ai-pilot-qatar-s-humanitarian-ai-charter-nepal-s-ai-we",
+      "description": "Impact Signals #10153: Legal Aid of North Carolina's AI Pilot, Qatar's Humanitarian AI Charter, Nepal's AI Weather Forecasting After North Carolina lawmakers redirected millions in civil legal aid funding, Legal Aid of North Carolina is starting a Microsoft AI pilot for back-office work, aiming for one attorney to serve about 100 clients instead of 50. In Doha, Qatar launched a seven-principle ethics charter for AI in humanitarian action, billed as the first in the Middle East and North Africa, and Nepal approved a plan to bring AI forecasting into its weather service while listing the stations, computing and staff it still lacks. Today's signal: AI is being asked to cover gaps in money, rules and infrastructure, and the record that matters is who checks the result. --- Top Stories **1. Legal Aid of North Carolina Starts a Microsoft AI Pilot After State Funding Cuts, Aiming to Double Attorney Caseloads** Legal Aid of North Carolina, the civil legal aid group for low-income residents, is launching an AI pilot with Microsoft for administrative and back-office tasks, WRAL reported on December 6. The group fields about 300,000 calls a year, handles about 55,000 cases and closes about 25,000; chief innovation officer Scheree Gilchrist said she often carried 50 clients as a staff attorney, and the goal is for one attorney with technology support to serve about 100. The cuts began in 2025, when the legislature redirected trust-account interest income that funds civil legal aid; the\u2026",
+      "rss_description": "Impact Signals #10153: Legal Aid of North Carolina's AI Pilot, Qatar's Humanitarian AI Charter, Nepal's AI Weather Forecasting After North Carolina lawmakers redirected millions in civil legal aid funding, Legal Aid of North Carolina is starting a Microsoft AI pilot for back-office work, aiming for one attorney to serve about 100 clients instead of 50. In Doha, Qatar launched a seven-principle ethics charter for AI in humanitarian action, billed as the first in the Middle East and North Africa, and Nepal approved a plan to bring AI forecasting into its weather service while listing the stations, computing and staff it still lacks. Today's signal: AI is being asked to cover gaps in money, rules and infrastructure, and the record that matters is who checks the result. --- Top Stories **1. Legal Aid of North Carolina Starts a Microsoft AI Pilot After State Funding Cuts, Aiming to Double Attorney Caseloads** Legal Aid of North Carolina, the civil legal aid group for low-income residents, is launching an AI pilot with Microsoft for administrative and back-office tasks, WRAL reported on December 6. The group fields about 300,000 calls a year, handles about 55,000 cases and closes about 25,000; chief innovation officer Scheree Gilchrist said she often carried 50 clients as a staff attorney, and the goal is for one attorney with technology support to serve about 100. The cuts began in 2025, when the legislature redirected trust-account interest income that funds civil legal aid; the\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10153/episode-10153.mp3",
+      "mp3_bytes": 7189359,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10153/impact-signal-10153.mp4",
+      "mp4_bytes": 44270103,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 449,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Iraq:** Flash floods listed as an active disaster by ReliefWeb (page updated December 1); response ongoing. Source: [reliefweb.int](https://reliefweb.int/taxonomy/term/52751).",
+        "Mexico (Chiapas):** M6.8 earthquake near Nueva Palestina, November 30; USGS PAGER alert green. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4).",
+        "Fiji region:** M6.4 earthquake, December 4; USGS PAGER alert green. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm).",
+        "Alaska (Rat Islands):** Follow-up on the M7.4 earthquake of November 30; tsunami warning cancelled, no wave observed. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5).",
+        "Note: only major or ongoing-major disasters are featured; low-severity alerts are excluded per the major-only bar.",
+        "[wral.com](https://www.wral.com/news/nccapitol/legal-aid-nc-ai-artificial-intelligence-pilot-lawyer-budget-cut-legislature-december-2026/)",
+        "[wral.com](https://www.wral.com/news/nccapitol/legal-aid-cuts-nc-budget-domestic-abuse-violence-lawyer-iolta-june-2026/)",
+        "[news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQOURZUDQ2NHotc2xIbFlGaFdyc1ZMbjh4Q2NWVjZZRzlqUEpCQ2tnbjdWZmIwU1UtMXBiU2hBQ2hjeENUT0oyODhJVlpDT1hBYzhReWJ0Y05ac1ctb3J0WHJhMWg2Sk1fUmRpWkRVOXZTbGRZeVk5OUFRQUkyX3Z1MVVXcHJiQkF6VzQ3WDhvbnhXVmpqQ3Y2R3A2dE1aZ1Y2ZEh6Ulp4M1paMmFlSzJ5MzdpcUdEdGRDYkRSYUYyWnItX3Vf?oc=5)"
+      ],
+      "youtube_id": "1F-dBWO5xUs",
+      "youtube_url": "https://www.youtube.com/watch?v=1F-dBWO5xUs"
     }
   ],
-  "lastEpisode": 10152,
-  "lastUpdated": "2026-12-05T13:31:59.188250+00:00",
-  "lastPublicEpisode": 10152,
+  "lastEpisode": 10153,
+  "lastUpdated": "2026-12-06T13:29:03.169466+00:00",
+  "lastPublicEpisode": 10153,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
