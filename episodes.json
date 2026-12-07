@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10154,
+  "nextEpisode": 10155,
   "episodes": [
     {
       "number": 1,
@@ -6502,10 +6502,43 @@
       ],
       "youtube_id": "1F-dBWO5xUs",
       "youtube_url": "https://www.youtube.com/watch?v=1F-dBWO5xUs"
+    },
+    {
+      "number": 10154,
+      "date": "2026-12-07",
+      "title": "Impact Signals #10154 \u2014 Two-Thirds of US 911 Centers Weigh AI, Canada's Hidden Farm-AI Warning, Disabled Designers' AI Scorecard, Melbourne Landslide Forecasts",
+      "headline": "Two-Thirds of US 911 Centers Weigh AI, Canada's Hidden Farm-AI Warning, Disabled Designers' AI Scorecard, Melbourne Landslide Forecasts",
+      "slug": "10154-two-thirds-of-us-911-centers-weigh-ai-canada-s-hidden-farm-ai-warning-disabled-desig",
+      "description": "Impact Signals #10154: Two-Thirds of US 911 Centers Weigh AI, Canada's Hidden Farm-AI Warning, Disabled Designers' AI Scorecard, Melbourne Landslide Forecasts A survey of 740 emergency communications professionals finds that two-thirds of US 911 centers are using, piloting or evaluating AI, mostly to transcribe and summarize calls, while most of them still have no written rules for it. In Canada, an environment department briefing note obtained through an access-to-information request warns that farm AI could widen the gap between large and small farms, even as it estimates herbicide cuts of up to 90 percent. Add a disability-led scorecard for AI styling tools and a landslide model that forecast four slopes it had never seen, and today's signal is about who gets a say before AI settles into frontline work. --- Top Stories **1. APCO and RapidSOS Survey: Two-Thirds of US 911 Centers Are Using, Piloting or Weighing AI, Mostly for Call Transcription** APCO International, the association of public-safety communications professionals, and the emergency-data company RapidSOS surveyed 740 emergency communications center directors, supervisors and telecommunicators between July 31 and September 17, 2026. The report, released December 1, finds nearly two-thirds of 911 centers are using, piloting or evaluating AI, and 41.5 percent have already deployed it or are running a pilot. Real-time call transcription and summaries ranked as the most valuable capability, ahead of automating non-e\u2026",
+      "rss_description": "Impact Signals #10154: Two-Thirds of US 911 Centers Weigh AI, Canada's Hidden Farm-AI Warning, Disabled Designers' AI Scorecard, Melbourne Landslide Forecasts A survey of 740 emergency communications professionals finds that two-thirds of US 911 centers are using, piloting or evaluating AI, mostly to transcribe and summarize calls, while most of them still have no written rules for it. In Canada, an environment department briefing note obtained through an access-to-information request warns that farm AI could widen the gap between large and small farms, even as it estimates herbicide cuts of up to 90 percent. Add a disability-led scorecard for AI styling tools and a landslide model that forecast four slopes it had never seen, and today's signal is about who gets a say before AI settles into frontline work. --- Top Stories **1. APCO and RapidSOS Survey: Two-Thirds of US 911 Centers Are Using, Piloting or Weighing AI, Mostly for Call Transcription** APCO International, the association of public-safety communications professionals, and the emergency-data company RapidSOS surveyed 740 emergency communications center directors, supervisors and telecommunicators between July 31 and September 17, 2026. The report, released December 1, finds nearly two-thirds of 911 centers are using, piloting or evaluating AI, and 41.5 percent have already deployed it or are running a pilot. Real-time call transcription and summaries ranked as the most valuable capability, ahead of automating non-e\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10154/episode-10154.mp3",
+      "mp3_bytes": 6624279,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10154/impact-signal-10154.mp4",
+      "mp4_bytes": 41856544,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 413,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Mexico (Chiapas):** M6.8 deep earthquake near Nueva Palestina on November 30 (USGS depth about 139 km). Mexican civil protection reports seven injured, more than 1,000 residents evacuated as a precaution and school damage in at least 11 municipalities; no deaths reported, USGS PAGER alert green, no tsunami expected. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4).",
+        "Note: only major or ongoing-major disasters are featured; low-severity alerts (M6.4 Fiji region, M6.1 southern East Pacific Rise) are excluded per the major-only bar.",
+        "[securitysystemsnews.com](https://www.securitysystemsnews.com/article/two-thirds-of-9-1-1-centers-using-or-evaluating-ai-apco-rapidsos-survey-finds)",
+        "[ems1.com](https://www.ems1.com/artificial-intelligence/survey-42-of-911-centers-are-using-piloting-or-evaluating-ai)",
+        "[securityinfowatch.com](https://www.securityinfowatch.com/alarms-monitoring/emergency-safety-equipment/emergency-communications-equipment/news/55423183/survey-finds-two-thirds-of-911-centers-are-using-or-exploring-ai)",
+        "[news.google.com](https://news.google.com/rss/articles/CBMinAJBVV95cUxPRnFqelJWbUFPSFhpVW9VUE1XSzFXeG1QMWpQS1ljN2x1eXdMcjZQeU9CbWpGZ1N5d0NmdnJPNVNKX20tdmNRVlV5MjR4M1ZXTVRRamp5Qnl3SGhaUmFJT3NNUHJpajRNemt6OGxOOUxuS0p3aG5mNlA2RUpPUEF2UjJtR09FYXU2bHN5S0h6VXJDMm1vaVhUWTFWaXQtckJzMWFyQ040bkFiU0JqOGdDel9qMkZZV1h6Q0Y1cDdZYzZySFIzeXd3VUFPcG8xaUlvYTZfUjFpVHhGUnZ5MzZDNGY0UGYzQ29ISXZyLTN1RXNLVkRpQWpNZy1CSjJjc3NiaTFmc0NENkZ5TXFaY2h2dndPZE95b0NSWUJ6Uw?oc=5)",
+        "[thelogic.co](https://thelogic.co/news/artificial-intelligence-agriculture-inequality-environment-canada/)",
+        "[wisevoter.com](https://wisevoter.com/world/ca/2026/12/07/ai-agriculture-farm-gap-canada-briefing)"
+      ],
+      "youtube_id": "spgqZoGBdrU",
+      "youtube_url": "https://www.youtube.com/watch?v=spgqZoGBdrU"
     }
   ],
-  "lastEpisode": 10153,
-  "lastUpdated": "2026-12-06T13:29:03.169466+00:00",
-  "lastPublicEpisode": 10153,
+  "lastEpisode": 10154,
+  "lastUpdated": "2026-12-07T13:35:18.368554+00:00",
+  "lastPublicEpisode": 10154,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
