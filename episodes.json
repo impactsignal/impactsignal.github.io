@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10155,
+  "nextEpisode": 10156,
   "episodes": [
     {
       "number": 1,
@@ -6535,10 +6535,43 @@
       ],
       "youtube_id": "spgqZoGBdrU",
       "youtube_url": "https://www.youtube.com/watch?v=spgqZoGBdrU"
+    },
+    {
+      "number": 10155,
+      "date": "2026-12-08",
+      "title": "Impact Signals #10155 \u2014 Western Australia's AI Smoke Cameras, Banyan's $2 Million Prize for Deployed AI, Indiana's $69 Million in Medicaid AI Flags",
+      "headline": "Western Australia's AI Smoke Cameras, Banyan's $2 Million Prize for Deployed AI, Indiana's $69 Million in Medicaid AI Flags",
+      "slug": "10155-western-australia-s-ai-smoke-cameras-banyan-s-2-million-prize-for-deployed-ai-indian",
+      "description": "Impact Signals #10155: Western Australia's AI Smoke Cameras, Banyan's $2 Million Prize for Deployed AI, Indiana's $69 Million in Medicaid AI Flags Western Australia has put AI smoke cameras on four staffed fire lookout towers in the South West for a 12-month trial, set up so the machines and the human spotters can be compared directly. In Indiana, a 90-day Medicaid pilot built with CMS and Oracle flagged $69 million in billing nobody had flagged before, and the state says none of it is verified yet. Meanwhile the Banyan Software Foundation opened a $2 million prize that pays only for AI nonprofits already have running. Today's signal is that AI is being handed jobs with money and lives attached, and the stories that matter are about who checks the work. --- Top Stories **1. Western Australia Puts AI Smoke Cameras on Four Fire Lookout Towers for a 12-Month Trial** Western Australia's government said on December 6 that it has installed Pano AI smoke-detection camera stations on fire lookout towers near West Manjimup, Kirup, Collie and Nannup ahead of the 2026-27 bushfire season. Each station has two rotating cameras covering 360 degrees, takes a panoramic image every 60 seconds and can detect smoke within a 16 km radius; when it sees smoke, Parks and Wildlife Service duty officers get an SMS with the imagery and GPS coordinates. Funding is $166,500 from the Commonwealth's Disaster Ready Fund plus $167,072 from the state Department of Biodiversity, Conservation and Attractions.\u2026",
+      "rss_description": "Impact Signals #10155: Western Australia's AI Smoke Cameras, Banyan's $2 Million Prize for Deployed AI, Indiana's $69 Million in Medicaid AI Flags Western Australia has put AI smoke cameras on four staffed fire lookout towers in the South West for a 12-month trial, set up so the machines and the human spotters can be compared directly. In Indiana, a 90-day Medicaid pilot built with CMS and Oracle flagged $69 million in billing nobody had flagged before, and the state says none of it is verified yet. Meanwhile the Banyan Software Foundation opened a $2 million prize that pays only for AI nonprofits already have running. Today's signal is that AI is being handed jobs with money and lives attached, and the stories that matter are about who checks the work. --- Top Stories **1. Western Australia Puts AI Smoke Cameras on Four Fire Lookout Towers for a 12-Month Trial** Western Australia's government said on December 6 that it has installed Pano AI smoke-detection camera stations on fire lookout towers near West Manjimup, Kirup, Collie and Nannup ahead of the 2026-27 bushfire season. Each station has two rotating cameras covering 360 degrees, takes a panoramic image every 60 seconds and can detect smoke within a 16 km radius; when it sees smoke, Parks and Wildlife Service duty officers get an SMS with the imagery and GPS coordinates. Funding is $166,500 from the Commonwealth's Disaster Ready Fund plus $167,072 from the state Department of Biodiversity, Conservation and Attractions.\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10155/episode-10155.mp3",
+      "mp3_bytes": 7361559,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10155/impact-signal-10155.mp4",
+      "mp4_bytes": 45754825,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 460,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Amount: US$2 million total; five awards of US$400,000, unrestricted, over two years",
+        "Deadline: March 7, 2027, 11:59 p.m. EST",
+        "Eligibility: Nonprofits worldwide with a deployed AI solution and an annual operating budget of about US$250,000 to US$5 million",
+        "Apply: [financialcontent.com](https://www.financialcontent.com/article/gnwcq-2026-12-7-banyan-software-foundation-launches-2-million-global-prize-to-fuel-nonprofits-delivering-breakthrough-ai-solutions-to-social-and-environmental-challenges)",
+        "Amount: Up to $40,000 for open-source generative AI built with cities in Europe and Central Asia",
+        "Deadline: Reported as December 13, 2026 (confirm on the page)",
+        "Apply: [aiforgood.itu.int](https://aiforgood.itu.int/event/genai-for-good-challenge-cities-edition/)",
+        "Paid two-year AI engineer placements at 30 host nonprofits; Kenya's Qhala Trust named among hosts"
+      ],
+      "youtube_id": "PDCsUvqaYRI",
+      "youtube_url": "https://www.youtube.com/watch?v=PDCsUvqaYRI"
     }
   ],
-  "lastEpisode": 10154,
-  "lastUpdated": "2026-12-07T13:35:18.368554+00:00",
-  "lastPublicEpisode": 10154,
+  "lastEpisode": 10155,
+  "lastUpdated": "2026-12-08T13:34:51.158282+00:00",
+  "lastPublicEpisode": 10155,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
