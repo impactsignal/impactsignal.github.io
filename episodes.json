@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10156,
+  "nextEpisode": 10157,
   "episodes": [
     {
       "number": 1,
@@ -6568,10 +6568,43 @@
       ],
       "youtube_id": "PDCsUvqaYRI",
       "youtube_url": "https://www.youtube.com/watch?v=PDCsUvqaYRI"
+    },
+    {
+      "number": 10156,
+      "date": "2026-12-09",
+      "title": "Impact Signals #10156 \u2014 Harvard's MedLog Catches Hidden Hospital AI Failures, OpenAI Foundation Funds a $74.8M Pregnancy Dataset, Ilocos Norte Switches On AI Flood Warnings",
+      "headline": "Harvard's MedLog Catches Hidden Hospital AI Failures, OpenAI Foundation Funds a $74.8M Pregnancy Dataset, Ilocos Norte Switches On AI Flood Warnings",
+      "slug": "10156-harvard-s-medlog-catches-hidden-hospital-ai-failures-openai-foundation-funds-a-74-8m",
+      "description": "Impact Signals #10156: Harvard's MedLog Catches Hidden Hospital AI Failures, OpenAI Foundation Funds a $74.8M Pregnancy Dataset, Ilocos Norte Switches On AI Flood Warnings A Harvard-led team logged four hospital AI tools in live wards across the United States, Switzerland and Vietnam, and every one of them did something its developers had never seen, from an ICU alert that went quiet as blood results aged to an attendance model that faltered in bad weather. In the northern Philippines, Ilocos Norte took ownership of an AI flood forecasting system for the Laoag River Basin built with South Korea's water agency, while England's government told MPs it still has not decided whether free AI tools can replace the specialist software disabled students rely on. Today's signal is who checks the AI after it ships, and who is left holding it when it fails. --- Top Stories **1. Harvard-Led MedLog Protocol Logs Four Live Hospital AI Tools and Finds Failures Their Developers Never Saw** A team led by Harvard Medical School researchers published MedLog in Nature on December 8: a protocol that writes a record every time a medical AI model interacts with a clinician, a patient, another algorithm or an automated workflow, with nine core fields per record. The authors describe it as the medical equivalent of syslog, the event log ordinary computer systems have used for decades. Run on four live deployments in the United States, Switzerland and Vietnam (ICU deterioration prediction, tetanus mon\u2026",
+      "rss_description": "Impact Signals #10156: Harvard's MedLog Catches Hidden Hospital AI Failures, OpenAI Foundation Funds a $74.8M Pregnancy Dataset, Ilocos Norte Switches On AI Flood Warnings A Harvard-led team logged four hospital AI tools in live wards across the United States, Switzerland and Vietnam, and every one of them did something its developers had never seen, from an ICU alert that went quiet as blood results aged to an attendance model that faltered in bad weather. In the northern Philippines, Ilocos Norte took ownership of an AI flood forecasting system for the Laoag River Basin built with South Korea's water agency, while England's government told MPs it still has not decided whether free AI tools can replace the specialist software disabled students rely on. Today's signal is who checks the AI after it ships, and who is left holding it when it fails. --- Top Stories **1. Harvard-Led MedLog Protocol Logs Four Live Hospital AI Tools and Finds Failures Their Developers Never Saw** A team led by Harvard Medical School researchers published MedLog in Nature on December 8: a protocol that writes a record every time a medical AI model interacts with a clinician, a patient, another algorithm or an automated workflow, with nine core fields per record. The authors describe it as the medical equivalent of syslog, the event log ordinary computer systems have used for decades. Run on four live deployments in the United States, Switzerland and Vietnam (ICU deterioration prediction, tetanus mon\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10156/episode-10156.mp3",
+      "mp3_bytes": 8536442,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10156/impact-signal-10156.mp4",
+      "mp4_bytes": 53764270,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 533,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Fiji region:** M6.4 earthquake, December 4. USGS PAGER alert green (low expected losses); no damage reports in feeds, monitoring only. Source: [earthquake.usgs.gov](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm).",
+        "Argentina:** Floods since November 2026, listed by ReliefWeb as an active disaster as of December 9; current figures not verified. Source: [reliefweb.int](https://reliefweb.int/taxonomy/term/52756).",
+        "Note: only major or ongoing-major disasters are featured; an M6.1 mid-ocean earthquake on the southern East Pacific Rise (December 5, no exposed population) was excluded per the major-only bar.",
+        "[nature.com](https://www.nature.com/articles/s41586-026-11510-7)",
+        "[medicalxpress.com](https://medicalxpress.com/news/2026-12-medical-ai-real-world-reveals.html)",
+        "[hms.harvard.edu](https://hms.harvard.edu/news/monitoring-medical-ai-real-world)",
+        "[gsmglobalnews.com](https://gsmglobalnews.com/article/d20261208-sub11186-medlog1.html)",
+        "[news.google.com](https://news.google.com/rss/articles/CBMifkFVX3lxTFBwaEUzNTEyWHl5MXN3VHFjRERpNFdsbTJaY0VGU3VNLWxQc21iX0ZXWGsxa2h2NkxfVnJNcnhRTEJTNXY0VHIxelFjUWplY0NFaGxZZzFob0dQMUhWSzR2Y1I4QW1kMmxjcEstYXctUk14ZVJ6U1V5TDRVUTNLZw?oc=5)"
+      ],
+      "youtube_id": "hMnxBthg_yI",
+      "youtube_url": "https://www.youtube.com/watch?v=hMnxBthg_yI"
     }
   ],
-  "lastEpisode": 10155,
-  "lastUpdated": "2026-12-08T13:34:51.158282+00:00",
-  "lastPublicEpisode": 10155,
+  "lastEpisode": 10156,
+  "lastUpdated": "2026-12-09T13:31:02.134588+00:00",
+  "lastPublicEpisode": 10156,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }

@@ -5,8 +5,16 @@
     <link>https://impactsignals.ai</link>
     <description>Daily intelligence on the social impact of AI — disaster response, humanitarian tech, and artificial intelligence for good. Website: impactsignals.ai</description>
     <item>
-      <title>#10155: Western Australia's AI Smoke Cameras, Banyan's $2 Million Prize for Deployed AI, Indiana's $69 Million in Medicaid AI Flags</title>
+      <title>#10156: Harvard's MedLog Catches Hidden Hospital AI Failures, OpenAI Foundation Funds a $74.8M Pregnancy Dataset, Ilocos Norte Switches On AI Flood Warnings</title>
       <description />
+      <link>https://impactsignals.ai/episodes/10156-harvard-s-medlog-catches-hidden-hospital-ai-failures-openai-foundation-funds-a-74-8m/</link>
+      <guid isPermaLink="false">impact-signal-10156</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10156/episode-10156.mp3" length="8536442" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>#10155: Western Australia's AI Smoke Cameras, Banyan's $2 Million Prize for Deployed AI, Indiana's $69 Million in Medicaid AI Flags</title>
+      <description>Impact Signals #10155: Western Australia's AI Smoke Cameras, Banyan's $2 Million Prize for Deployed AI, Indiana's $69 Million in Medicaid AI Flags Western Australia has put AI smoke cameras on four staffed fire lookout towers in the South West for a 12-month trial, set up so the machines and the human spotters can be compared directly. In Indiana, a 90-day Medicaid pilot built with CMS and Oracle flagged $69 million in billing nobody had flagged before, and the state says none of it is verified yet. Meanwhile the Banyan Software Foundation opened a $2 million prize that pays only for AI nonprofits already have running. Today's signal is that AI is being handed jobs with money and lives attached, and the stories that matter are about who checks the work. --- Top Stories **1. Western Australia Puts AI Smoke Cameras on Four Fire Lookout Towers for a 12-Month Trial** Western Australia's government said on December 6 that it has installed Pano AI smoke-detection camera stations on fire lookout towers near West Manjimup, Kirup, Collie and Nannup ahead of the 2026-27 bushfire season. Each station has two rotating cameras covering 360 degrees, takes a panoramic image every 60 seconds and can detect smoke within a 16 km radius; when it sees smoke, Parks and Wildlife Service duty officers get an SMS with the imagery and GPS coordinates. Funding is $166,500 from the Commonwealth's Disaster Ready Fund plus $167,072 from the state Department of Biodiversity, Conservation and Attractions.…</description>
       <link>https://impactsignals.ai/episodes/10155-western-australia-s-ai-smoke-cameras-banyan-s-2-million-prize-for-deployed-ai-indian/</link>
       <guid isPermaLink="false">impact-signal-10155</guid>
       <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
