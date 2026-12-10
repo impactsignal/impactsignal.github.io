@@ -5,8 +5,16 @@
     <link>https://impactsignals.ai</link>
     <description>Daily intelligence on the social impact of AI — disaster response, humanitarian tech, and artificial intelligence for good. Website: impactsignals.ai</description>
     <item>
-      <title>#10156: Harvard's MedLog Catches Hidden Hospital AI Failures, OpenAI Foundation Funds a $74.8M Pregnancy Dataset, Ilocos Norte Switches On AI Flood Warnings</title>
+      <title>#10157: AI Attacks Hit 17 States' Unemployment Systems, England Funds 18 Regions to Predict Need, UTA Leads Farm AI Consortium, GlobalGiving Builds a Donor-Matching Agent</title>
       <description />
+      <link>https://impactsignals.ai/episodes/10157-ai-attacks-hit-17-states-unemployment-systems-england-funds-18-regions-to-predict-ne/</link>
+      <guid isPermaLink="false">impact-signal-10157</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10157/episode-10157.mp3" length="6988739" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>#10156: Harvard's MedLog Catches Hidden Hospital AI Failures, OpenAI Foundation Funds a $74.8M Pregnancy Dataset, Ilocos Norte Switches On AI Flood Warnings</title>
+      <description>Impact Signals #10156: Harvard's MedLog Catches Hidden Hospital AI Failures, OpenAI Foundation Funds a $74.8M Pregnancy Dataset, Ilocos Norte Switches On AI Flood Warnings A Harvard-led team logged four hospital AI tools in live wards across the United States, Switzerland and Vietnam, and every one of them did something its developers had never seen, from an ICU alert that went quiet as blood results aged to an attendance model that faltered in bad weather. In the northern Philippines, Ilocos Norte took ownership of an AI flood forecasting system for the Laoag River Basin built with South Korea's water agency, while England's government told MPs it still has not decided whether free AI tools can replace the specialist software disabled students rely on. Today's signal is who checks the AI after it ships, and who is left holding it when it fails. --- Top Stories **1. Harvard-Led MedLog Protocol Logs Four Live Hospital AI Tools and Finds Failures Their Developers Never Saw** A team led by Harvard Medical School researchers published MedLog in Nature on December 8: a protocol that writes a record every time a medical AI model interacts with a clinician, a patient, another algorithm or an automated workflow, with nine core fields per record. The authors describe it as the medical equivalent of syslog, the event log ordinary computer systems have used for decades. Run on four live deployments in the United States, Switzerland and Vietnam (ICU deterioration prediction, tetanus mon…</description>
       <link>https://impactsignals.ai/episodes/10156-harvard-s-medlog-catches-hidden-hospital-ai-failures-openai-foundation-funds-a-74-8m/</link>
       <guid isPermaLink="false">impact-signal-10156</guid>
       <pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>

@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10157,
+  "nextEpisode": 10158,
   "episodes": [
     {
       "number": 1,
@@ -6601,10 +6601,43 @@
       ],
       "youtube_id": "hMnxBthg_yI",
       "youtube_url": "https://www.youtube.com/watch?v=hMnxBthg_yI"
+    },
+    {
+      "number": 10157,
+      "date": "2026-12-10",
+      "title": "Impact Signals #10157 \u2014 AI Attacks Hit 17 States' Unemployment Systems, England Funds 18 Regions to Predict Need, UTA Leads Farm AI Consortium, GlobalGiving Builds a Donor-Matching Agent",
+      "headline": "AI Attacks Hit 17 States' Unemployment Systems, England Funds 18 Regions to Predict Need, UTA Leads Farm AI Consortium, GlobalGiving Builds a Donor-Matching Agent",
+      "slug": "10157-ai-attacks-hit-17-states-unemployment-systems-england-funds-18-regions-to-predict-ne",
+      "description": "Impact Signals #10157: AI Attacks Hit 17 States' Unemployment Systems, England Funds 18 Regions to Predict Need, UTA Leads Farm AI Consortium, GlobalGiving Builds a Donor-Matching Agent Attacks that a US official attributes to AI hit the unemployment insurance systems of at least 17 states in six days, and at least seven states took their claimant portals offline while the Labor Department opened a criminal investigation. On the same day, England handed 18 regional authorities \u00a39 million to test whether their own data and AI can spot people heading for prolonged rough sleeping or dropping out of school and work, and a Texas university took the lead on a Feed the Future consortium bringing AI crop tools to farmers in eight countries. The signal today is that AI now reaches public services from both sides at once: as the threat that knocks a safety net offline, and as the tool governments are paying to make that same safety net see trouble sooner. --- Top Stories **1. AI Attacks Hit Unemployment Systems in at Least 17 US States; Seven Take Portals Offline** Attacks on the unemployment insurance systems of at least 17 US states ran over six days from Friday, December 4, and at least seven of those states pulled their claimant portals offline, an unnamed government official told the Associated Press on December 9. The official also described spikes in claims filed in the names of deceased people and an unusual number of changes to claimants' email addresses and banking details,\u2026",
+      "rss_description": "Impact Signals #10157: AI Attacks Hit 17 States' Unemployment Systems, England Funds 18 Regions to Predict Need, UTA Leads Farm AI Consortium, GlobalGiving Builds a Donor-Matching Agent Attacks that a US official attributes to AI hit the unemployment insurance systems of at least 17 states in six days, and at least seven states took their claimant portals offline while the Labor Department opened a criminal investigation. On the same day, England handed 18 regional authorities \u00a39 million to test whether their own data and AI can spot people heading for prolonged rough sleeping or dropping out of school and work, and a Texas university took the lead on a Feed the Future consortium bringing AI crop tools to farmers in eight countries. The signal today is that AI now reaches public services from both sides at once: as the threat that knocks a safety net offline, and as the tool governments are paying to make that same safety net see trouble sooner. --- Top Stories **1. AI Attacks Hit Unemployment Systems in at Least 17 US States; Seven Take Portals Offline** Attacks on the unemployment insurance systems of at least 17 US states ran over six days from Friday, December 4, and at least seven of those states pulled their claimant portals offline, an unnamed government official told the Associated Press on December 9. The official also described spikes in claims filed in the names of deceased people and an unusual number of changes to claimants' email addresses and banking details,\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10157/episode-10157.mp3",
+      "mp3_bytes": 6988739,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10157/impact-signal-10157.mp4",
+      "mp4_bytes": 44402964,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 436,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Feedback open until January 22, 2027 (per EU Perspectives, December 8, 2026; confirm on the European Commission's page)",
+        "Location: Online",
+        "The blueprint, handed to the Commission on November 30, targets AI on every EU farm by 2030",
+        "Details: [euperspectives.eu](https://euperspectives.eu/2026/12/eu-blueprint-wants-ai-on-every-farm-by-2030-who-will-pay-for-it/)",
+        "Central America and the Caribbean:** Drought ongoing since July 2026; GDACS Orange alert covering Belize, Costa Rica, Cuba, the Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua and El Salvador. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449).",
+        "Northern South America:** Drought ongoing since July 2026; GDACS Orange alert covering Brazil, Colombia, Guyana, Panama, Suriname, Venezuela and others. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877).",
+        "Argentina:** Floods ongoing since November 2026, listed by ReliefWeb as an active event (page updated December 9). Source: [reliefweb.int](https://reliefweb.int/taxonomy/term/52756).",
+        "Note: only major or ongoing-major disasters are featured; low-severity GDACS Green alerts are excluded per the major-only bar."
+      ],
+      "youtube_id": "FK0wWElvJyU",
+      "youtube_url": "https://www.youtube.com/watch?v=FK0wWElvJyU"
     }
   ],
-  "lastEpisode": 10156,
-  "lastUpdated": "2026-12-09T13:31:02.134588+00:00",
-  "lastPublicEpisode": 10156,
+  "lastEpisode": 10157,
+  "lastUpdated": "2026-12-10T13:38:19.265181+00:00",
+  "lastPublicEpisode": 10157,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
