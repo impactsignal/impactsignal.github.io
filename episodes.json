@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10158,
+  "nextEpisode": 10159,
   "episodes": [
     {
       "number": 1,
@@ -6634,10 +6634,43 @@
       ],
       "youtube_id": "FK0wWElvJyU",
       "youtube_url": "https://www.youtube.com/watch?v=FK0wWElvJyU"
+    },
+    {
+      "number": 10158,
+      "date": "2026-12-11",
+      "title": "Impact Signals #10158 \u2014 Nigeria Tests AI Tuberculosis Screening on 100,000 People, South Korea's AI Evacuation Calls, Boston Hospitals Prepare to Run on Paper, NIH Balks at Full-Price AI",
+      "headline": "Nigeria Tests AI Tuberculosis Screening on 100,000 People, South Korea's AI Evacuation Calls, Boston Hospitals Prepare to Run on Paper, NIH Balks at Full-Price AI",
+      "slug": "10158-nigeria-tests-ai-tuberculosis-screening-on-100-000-people-south-korea-s-ai-evacuatio",
+      "description": "Impact Signals #10158: Nigeria Tests AI Tuberculosis Screening on 100,000 People, South Korea's AI Evacuation Calls, Boston Hospitals Prepare to Run on Paper, NIH Balks at Full-Price AI On a street corner in Kano, Nigeria, health workers are screening for tuberculosis with an AI that reads chest X-rays and an app that listens to 30 seconds of coughing, part of a trial that will reach more than 100,000 people. In South Korea, a province scarred by the 2025 wildfires now has AI phone older residents to leave and logs each one who calls in from the shelter, while New Zealand's regulation ministry confirmed that AI agents its own staff built got no separate risk assessment. Today's signal is that AI is taking the first step in screening, warning and policy work, and the result depends on the check that follows: a lab test, a phone call, a person reading the output. --- Top Stories **1. Nigerian Trial Will Test AI X-Rays and a 30-Second Cough App for Tuberculosis on More Than 100,000 People** In Fagge, a crowded neighborhood of Kano in northern Nigeria, health workers hung an X-ray plate on a tree and turned a three-wheeled delivery vehicle into a rolling genetics lab, The New York Times reported on December 8. The $1.2 million clinical trial, funded by the Gates Foundation and run in the field by the Knowledge Network for Disease Control and Vigilance, is looking for cheaper ways to catch a disease that killed an estimated 43,000 people in Nigeria last year. A Delft X-ray system\u2026",
+      "rss_description": "Impact Signals #10158: Nigeria Tests AI Tuberculosis Screening on 100,000 People, South Korea's AI Evacuation Calls, Boston Hospitals Prepare to Run on Paper, NIH Balks at Full-Price AI On a street corner in Kano, Nigeria, health workers are screening for tuberculosis with an AI that reads chest X-rays and an app that listens to 30 seconds of coughing, part of a trial that will reach more than 100,000 people. In South Korea, a province scarred by the 2025 wildfires now has AI phone older residents to leave and logs each one who calls in from the shelter, while New Zealand's regulation ministry confirmed that AI agents its own staff built got no separate risk assessment. Today's signal is that AI is taking the first step in screening, warning and policy work, and the result depends on the check that follows: a lab test, a phone call, a person reading the output. --- Top Stories **1. Nigerian Trial Will Test AI X-Rays and a 30-Second Cough App for Tuberculosis on More Than 100,000 People** In Fagge, a crowded neighborhood of Kano in northern Nigeria, health workers hung an X-ray plate on a tree and turned a three-wheeled delivery vehicle into a rolling genetics lab, The New York Times reported on December 8. The $1.2 million clinical trial, funded by the Gates Foundation and run in the field by the Knowledge Network for Disease Control and Vigilance, is looking for cheaper ways to catch a disease that killed an estimated 43,000 people in Nigeria last year. A Delft X-ray system\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10158/episode-10158.mp3",
+      "mp3_bytes": 8299877,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10158/impact-signal-10158.mp4",
+      "mp4_bytes": 51652224,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 518,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "January 15, 2027 (San Francisco) and January 29, 2027 (New York)",
+        "Registration deadline not stated in the announcement",
+        "Details: [route-fifty.com](https://www.route-fifty.com/artificial-intelligence/2026/12/cms-host-ai-innovation-roundtables-january/417699/)",
+        "Maldives:** Cyclone Kaani made landfall early December 11 with winds of 110 to 120 km/h, the first direct cyclone landfall there since 1878, per the AP. National emergency declared December 10; more than 4,240 people moved to temporary shelters; no casualties as of 8 am Friday. The AP reports no significant damage overall; Maldives Independent reports flooding on several islands and roofs torn off a health center and a school on one. Source: [abcnews.com](https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896), [maldivesindependent.com](https://maldivesindependent.com/news-in-brief/kaani-landfall-national-emergency-and-no-evacuation-fd5c).",
+        "Argentina:** Floods ongoing since October; three deaths and about 4,000 people evacuated, per Ultima Hora. Red Cross emergency fund operation MDRAR026 is active. Source: [ultimahora.es](https://www.ultimahora.es/sucesos/ultimas/2026/12/10/2767369/inundaciones-argentina-causan-tres-muertos-4000-evacuados.html), [reliefweb.int](https://reliefweb.int/report/argentina/argentina-nea-flooding-dref-operation-mdrar026).",
+        "Central America and the Caribbean:** Drought ongoing; GDACS Orange alert, updated December 9. Source: [gdacs.org](https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=16&eventtype=DR).",
+        "Note: only major or ongoing-major disasters are featured; low-severity Green alerts are excluded per the major-only bar.",
+        "[seattletimes.com](https://www.seattletimes.com/nation-world/cough-into-this-ipad-and-ai-will-tell-you-if-you-have-tb/)"
+      ],
+      "youtube_id": "BDIAj9cWBdA",
+      "youtube_url": "https://www.youtube.com/watch?v=BDIAj9cWBdA"
     }
   ],
-  "lastEpisode": 10157,
-  "lastUpdated": "2026-12-10T13:38:19.265181+00:00",
-  "lastPublicEpisode": 10157,
+  "lastEpisode": 10158,
+  "lastUpdated": "2026-12-11T13:32:36.244353+00:00",
+  "lastPublicEpisode": 10158,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
