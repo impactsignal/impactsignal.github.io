@@ -22,7 +22,7 @@ echo ""
 # ── 1. Critical files exist ──────────────────────
 echo "📁 Checking critical files exist..."
 
-CRITICAL_FILES="style.css index.html robots.txt sitemap.xml feed.xml CNAME episodes.json llms.txt llms-full.txt"
+CRITICAL_FILES="station.js signal.svg broadcast.svg index.template.html style.css index.html robots.txt sitemap.xml feed.xml CNAME episodes.json llms.txt llms-full.txt"
 for f in $CRITICAL_FILES; do
     if [ -f "$REPO_DIR/$f" ]; then
         pass "$f exists"
@@ -205,6 +205,46 @@ if [ -f "$REPO_DIR/CNAME" ]; then
     fi
 fi
 
+# Validate the generated page before exiting, including the actual lead.
+if python3 - "$REPO_DIR" <<'PY'
+import json, sys
+from pathlib import Path
+from html.parser import HTMLParser
+
+root = Path(sys.argv[1])
+episodes = json.loads((root / 'episodes.json').read_text())['episodes']
+latest = max(episodes, key=lambda ep: ep['number'])
+class Check(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.dates = []
+        self.ids = set()
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == 'a':
+            self.links.append(attrs.get('href'))
+        if tag == 'time':
+            self.dates.append(attrs.get('datetime'))
+        self.ids.add(attrs.get('id'))
+
+page = Check()
+page.feed((root / 'index.html').read_text())
+lead = '/episodes/' + latest['slug'] + '/'
+if not page.dates or page.dates[0] != latest['date'] or page.links.count(lead) < 2:
+    sys.exit('Latest episode or archive is stale')
+if 'archive' not in page.ids or len(page.dates) != len(episodes) + 1:
+    sys.exit('Archive count does not match episodes.json')
+for href in page.links:
+    if href and href.startswith('/episodes/') and not (root / href[1:] / 'index.html').is_file():
+        sys.exit('Missing page: ' + href)
+PY
+then
+    pass "Homepage and archive match episodes.json"
+else
+    fail "Homepage or archive failed validation"
+fi
+
 # ── Summary ──────────────────────────────────────
 echo ""
 echo "═══════════════════════════════════════════════"
@@ -217,49 +257,4 @@ else
     echo "  ✅ ALL PASSED: $PASS checks passed, $WARN warnings"
     echo "═══════════════════════════════════════════════"
     exit 0
-fi
-
-# ── Homepage structure tests ───────────────────────────────────────────────────
-echo ""
-echo "🏠 Validating homepage structure (staleness + anchor guard)..."
-
-HOMEPAGE="$REPO_ROOT/index.html"
-
-# 1. All 4 structural anchors must exist
-for anchor in 'class="lead-story"' 'class="story-list"' '<h2>Latest Episode</h2>' 'class="timestamp-bar"'; do
-    if grep -qF "$anchor" "$HOMEPAGE"; then
-        echo "  ✅ Anchor present: $anchor"
-    else
-        echo "  ❌ MISSING anchor: $anchor  ← step-update-homepage.py will silently fail!"
-        FAILURES=$((FAILURES + 1))
-    fi
-done
-
-# 2. Lead story must match latest episode in episodes.json
-LATEST_NUM=$(python3 -c "
-import json, os
-eps = json.load(open(os.path.join(os.path.dirname('$HOMEPAGE'), 'episodes.json')))
-print(max(e['number'] for e in eps['episodes']))
-" 2>/dev/null)
-if [[ -n "$LATEST_NUM" ]]; then
-    if grep -q "Episode · #${LATEST_NUM}" "$HOMEPAGE" || grep -q "Episode #${LATEST_NUM}" "$HOMEPAGE"; then
-        echo "  ✅ Homepage features latest episode #${LATEST_NUM}"
-    else
-        echo "  ❌ Homepage does NOT feature latest episode #${LATEST_NUM} — stale homepage!"
-        FAILURES=$((FAILURES + 1))
-    fi
-fi
-
-# 3. Timestamp bar must not be more than 2 days stale
-TIMESTAMP_DATE=$(grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' "$HOMEPAGE" | head -1)
-if [[ -n "$TIMESTAMP_DATE" ]]; then
-    TS_EPOCH=$(date -j -f "%Y-%m-%d" "$TIMESTAMP_DATE" "+%s" 2>/dev/null || date -d "$TIMESTAMP_DATE" "+%s" 2>/dev/null || echo 0)
-    NOW_EPOCH=$(date +%s)
-    DAYS_OLD=$(( (NOW_EPOCH - TS_EPOCH) / 86400 ))
-    if [[ $DAYS_OLD -le 2 ]]; then
-        echo "  ✅ Homepage timestamp is fresh (${DAYS_OLD} day(s) old)"
-    else
-        echo "  ⚠️  Homepage timestamp is ${DAYS_OLD} days old"
-        WARNINGS=$((WARNINGS + 1))
-    fi
 fi

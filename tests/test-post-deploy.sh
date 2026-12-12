@@ -6,7 +6,7 @@
 set -uo pipefail
 
 REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-SITE_URL="https://impactsignals.ai"
+SITE_URL="${SITE_URL:-https://impactsignals.ai}"
 PASS=0
 FAIL=0
 MAX_WAIT=90
@@ -92,13 +92,13 @@ else
     fail "index.html returns HTTP $INDEX_CODE"
 fi
 
-if echo "$INDEX_BODY" | grep -q 'style.css'; then
+if grep -q 'style.css' <<< "$INDEX_BODY"; then
     pass "index.html references style.css"
 else
     fail "index.html does NOT reference style.css"
 fi
 
-if echo "$INDEX_BODY" | grep -q '<title>'; then
+if grep -q '<title>' <<< "$INDEX_BODY"; then
     pass "index.html has <title> tag"
 else
     fail "index.html missing <title> tag"
@@ -154,9 +154,9 @@ if [ -f "$REPO_DIR/episodes.json" ]; then
     LATEST_EP=$(python3 -c "
 import json
 with open('$REPO_DIR/episodes.json') as f:
-    eps = json.load(f)
+    eps = json.load(f)['episodes']
 if eps:
-    latest = max(eps, key=lambda e: e.get('episode_number', 0))
+    latest = max(eps, key=lambda e: e['number'])
     print(latest.get('slug', ''))
 " 2>/dev/null)
 fi

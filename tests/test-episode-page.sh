@@ -5,7 +5,7 @@
 set -uo pipefail
 
 REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-SITE_URL="https://impactsignals.ai"
+SITE_URL="${SITE_URL:-https://impactsignals.ai}"
 PASS=0
 FAIL=0
 
@@ -42,7 +42,7 @@ EP_BODY=$(curl -sL "$EP_URL" 2>/dev/null)
 echo ""
 echo "🎨 Checking style.css link..."
 
-if echo "$EP_BODY" | grep -q 'style.css'; then
+if grep -q 'style.css' <<< "$EP_BODY"; then
     pass "Page references style.css"
 else
     fail "Page does NOT reference style.css"
@@ -52,26 +52,26 @@ fi
 echo ""
 echo "📄 Checking HTML structure..."
 
-if echo "$EP_BODY" | grep -q '<title>'; then
+if grep -q '<title>' <<< "$EP_BODY"; then
     pass "Has <title> tag"
 else
     fail "Missing <title> tag"
 fi
 
-if echo "$EP_BODY" | grep -qi 'meta.*description'; then
+if grep -qi 'meta.*description' <<< "$EP_BODY"; then
     pass "Has meta description"
 else
     fail "Missing meta description"
 fi
 
-if echo "$EP_BODY" | grep -qi 'meta.*og:title\|meta.*property="og:title"'; then
+if grep -qi 'meta.*og:title\|meta.*property="og:title"' <<< "$EP_BODY"; then
     pass "Has Open Graph title"
 else
     fail "Missing Open Graph title"
 fi
 
 # Check for content sections
-if echo "$EP_BODY" | grep -qi 'episode-page\|episode-content\|article'; then
+if grep -qi 'episode-page\|episode-content\|article' <<< "$EP_BODY"; then
     pass "Has episode content section"
 else
     fail "Missing episode content section"
@@ -83,19 +83,20 @@ echo "🎬 Checking YouTube embed..."
 
 YOUTUBE_ID=""
 if [ -f "$REPO_DIR/episodes.json" ]; then
-    YOUTUBE_ID=$(python3 -c "
-import json
-with open('$REPO_DIR/episodes.json') as f:
-    eps = json.load(f)
+    YOUTUBE_ID=$(python3 - "$SLUG" "$REPO_DIR/episodes.json" <<'PY'
+import json, sys
+with open(sys.argv[2]) as f:
+    eps = json.load(f)['episodes']
 for ep in eps:
-    if ep.get('slug') == '$SLUG':
+    if ep.get('slug') == sys.argv[1]:
         print(ep.get('youtube_id', ''))
         break
-" 2>/dev/null)
+PY
+)
 fi
 
 if [ -n "$YOUTUBE_ID" ]; then
-    if echo "$EP_BODY" | grep -qi "youtube\|$YOUTUBE_ID"; then
+    if grep -Fq "/embed/$YOUTUBE_ID" <<< "$EP_BODY"; then
         pass "YouTube embed present (ID: $YOUTUBE_ID)"
     else
         fail "YouTube embed MISSING (expected ID: $YOUTUBE_ID)"
