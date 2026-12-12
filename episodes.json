@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10159,
+  "nextEpisode": 10160,
   "episodes": [
     {
       "number": 1,
@@ -6667,10 +6667,43 @@
       ],
       "youtube_id": "BDIAj9cWBdA",
       "youtube_url": "https://www.youtube.com/watch?v=BDIAj9cWBdA"
+    },
+    {
+      "number": 10159,
+      "date": "2026-12-12",
+      "title": "Impact Signals #10159 \u2014 Bronx Classroom AI, Andhra Pradesh Sanjeevani, China's Provincial Health Plans, Africa's Silent Cell Broadcast",
+      "headline": "Bronx Classroom AI, Andhra Pradesh Sanjeevani, China's Provincial Health Plans, Africa's Silent Cell Broadcast",
+      "slug": "10159-bronx-classroom-ai-andhra-pradesh-sanjeevani-china-s-provincial-health-plans-africa",
+      "description": "Impact Signals #10159: Bronx Classroom AI, Andhra Pradesh Sanjeevani, China's Provincial Health Plans, Africa's Silent Cell Broadcast An anonymous donor has handed a Bronx charter network $15 million to train teachers in AI, three months after New York City paused student-facing generative AI in its own district classrooms. Andhra Pradesh has put its Sanjeevani digital health system on trial at 1,800 primary health centres, and Chinese provinces from Zhejiang to Qinghai have written medical AI into their five-year plans. In Africa, most phones can already receive cell broadcast emergency alerts, but no regulator has published the rules to turn them on. Today's signal is who gets the AI, and who decides. --- Top Stories **1. DREAM Charter Schools Gets $15 Million to Train Bronx Teachers in AI While the City Pauses Classroom AI** DREAM Charter Schools, which runs seven schools in East Harlem and the Bronx, received a $15 million gift through the Bronx Bright Futures Fund to help educators at 15 Bronx schools bring AI into instruction over three years, Chalkbeat reported on December 8. The anonymous donor's money goes mostly to teacher training: a full day of in-school coaching each week, plus the AI platforms, including DREAM's \"AI teaching assistant\" that reads student data against the curriculum to find knowledge gaps. In September, New York City's Education Department imposed a yearlong moratorium on student-facing generative AI from prekindergarten through eighth grade. Ch\u2026",
+      "rss_description": "Impact Signals #10159: Bronx Classroom AI, Andhra Pradesh Sanjeevani, China's Provincial Health Plans, Africa's Silent Cell Broadcast An anonymous donor has handed a Bronx charter network $15 million to train teachers in AI, three months after New York City paused student-facing generative AI in its own district classrooms. Andhra Pradesh has put its Sanjeevani digital health system on trial at 1,800 primary health centres, and Chinese provinces from Zhejiang to Qinghai have written medical AI into their five-year plans. In Africa, most phones can already receive cell broadcast emergency alerts, but no regulator has published the rules to turn them on. Today's signal is who gets the AI, and who decides. --- Top Stories **1. DREAM Charter Schools Gets $15 Million to Train Bronx Teachers in AI While the City Pauses Classroom AI** DREAM Charter Schools, which runs seven schools in East Harlem and the Bronx, received a $15 million gift through the Bronx Bright Futures Fund to help educators at 15 Bronx schools bring AI into instruction over three years, Chalkbeat reported on December 8. The anonymous donor's money goes mostly to teacher training: a full day of in-school coaching each week, plus the AI platforms, including DREAM's \"AI teaching assistant\" that reads student data against the curriculum to find knowledge gaps. In September, New York City's Education Department imposed a yearlong moratorium on student-facing generative AI from prekindergarten through eighth grade. Ch\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10159/episode-10159.mp3",
+      "mp3_bytes": 6878398,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10159/impact-signal-10159.mp4",
+      "mp4_bytes": 42341889,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 429,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "January 23, 2027 (per Deccan Chronicle and The Hans India; one earlier report gave January 1)",
+        "Location: Kakinada, Andhra Pradesh, India",
+        "The formal launch of the statewide system now on trial at 1,800 primary health centres (see Story 2)",
+        "Argentina:** Floods since November 2026, listed by ReliefWeb as an active disaster (page updated December 9); casualty and displacement figures not yet confirmed. Source: [reliefweb.int](https://reliefweb.int/taxonomy/term/52756).",
+        "Note: no M6.0+ USGS earthquake and no GDACS Orange or Red alert in the last 7 days; only major or ongoing-major disasters are featured.",
+        "[chalkbeat.org](https://www.chalkbeat.org/newyork/2026/12/08/bronx-charter-network-gets-15-million-to-expand-ai/)",
+        "[thehansindia.com](https://www.thehansindia.com/news/cities/vijayawada/sanjeevani-trial-begins-at-1800-health-centres-1150264)",
+        "[deccanchronicle.com](https://www.deccanchronicle.com/southern-states/andhra-pradesh/trial-run-of-sanjeevani-health-scheme-begins-in-ap-2012737)"
+      ],
+      "youtube_id": "Gl5kJaRlWJ0",
+      "youtube_url": "https://www.youtube.com/watch?v=Gl5kJaRlWJ0"
     }
   ],
-  "lastEpisode": 10158,
-  "lastUpdated": "2026-12-11T13:32:36.244353+00:00",
-  "lastPublicEpisode": 10158,
+  "lastEpisode": 10159,
+  "lastUpdated": "2026-12-12T13:32:05.096819+00:00",
+  "lastPublicEpisode": 10159,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
