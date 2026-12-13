@@ -1,5 +1,14 @@
 // Share the canonical edition, never a visitor's query parameters. GA4 is optional.
 (() => {
+  // Older episode pages predate the evidence collection.
+  const nav = document.querySelector('.nav-links');
+  if (nav && !nav.querySelector('a[href="/did-the-ai-help/"]')) {
+    const link = document.createElement('a');
+    link.href = '/did-the-ai-help/';
+    link.className = 'cases-link';
+    link.textContent = 'Did the AI help?';
+    nav.querySelector('a[href="/about/"]')?.before(link);
+  }
   const lead = document.querySelector('#lead');
   const edition = lead?.href || document.querySelector('link[rel="canonical"]')?.href;
   if (!edition) return;

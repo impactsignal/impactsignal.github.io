@@ -22,7 +22,7 @@ echo ""
 # ── 1. Critical files exist ──────────────────────
 echo "📁 Checking critical files exist..."
 
-CRITICAL_FILES="station.js signal.svg broadcast.svg index.template.html style.css index.html robots.txt sitemap.xml feed.xml CNAME episodes.json llms.txt llms-full.txt"
+CRITICAL_FILES="_evidence/cases.json _evidence/collection.html did-the-ai-help/index.html did-the-ai-help/cases.js did-the-ai-help/cases.css did-the-ai-help/cover.jpg station.js signal.svg broadcast.svg index.template.html style.css index.html robots.txt sitemap.xml feed.xml CNAME episodes.json llms.txt llms-full.txt"
 for f in $CRITICAL_FILES; do
     if [ -f "$REPO_DIR/$f" ]; then
         pass "$f exists"

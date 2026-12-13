@@ -1,0 +1,155 @@
+[
+  {
+    "episode": 119,
+    "id": "nigeria",
+    "group": "mixed",
+    "place": "Nigeria",
+    "topic": "Flood relief",
+    "headline": "Did the cash arrive before the flood peaked?",
+    "metric": "3,250",
+    "unit": "people paid before the peak",
+    "note": "1,400 paid three days after",
+    "evidence": "Payment records and field reporting",
+    "short": "BnnxT3aJPCk",
+    "detail": "The local flood peak is a common reference point. Water reached individual homes at different times. The payment schedule cannot tell us which families had time to evacuate.",
+    "slug": "119-givedirectly-s-ai-flood-cash-missed-the-farmers-who-could-not-charge-a-phone-microsoft"
+  },
+  {
+    "episode": 154,
+    "id": "tanzania",
+    "group": "benefit",
+    "place": "Tanzania",
+    "topic": "Eye care",
+    "headline": "Did more people reach an eye specialist?",
+    "metric": "35.9%",
+    "unit": "reached the clinic within eight weeks",
+    "note": "18.2% with the usual care pathway",
+    "evidence": "Randomized trial · 24 hospitals",
+    "detail": "Of the 2,378 participants, 904 needed a referral. The difference among those patients was 17.7 percentage points. Even with the immediate result, most did not reach the specialist clinic within eight weeks.",
+    "slug": "154-tanzania-s-ai-eye-screening-trial-philadelphia-s-false-ai-tip-indonesia-s-mosque-quake"
+  },
+  {
+    "episode": 113,
+    "id": "emergency-care",
+    "group": "mixed",
+    "place": "Israel",
+    "topic": "Emergency care",
+    "headline": "Did an AI assistant shorten the visit?",
+    "metric": "4.9 h",
+    "unit": "in the emergency department",
+    "note": "The same duration in both wings",
+    "evidence": "Prospective evaluation · four weeks",
+    "detail": "Reviewers assessed a sample of the assistant’s responses. The time comparison covered patients across two units. A high rating on a sample of answers cannot predict how quickly a patient goes home.",
+    "slug": "113-a-school-by-school-hazard-model-went-national-today-and-the-point-is-to-stop-cancellin"
+  },
+  {
+    "episode": 70,
+    "id": "lake-victoria",
+    "group": "benefit",
+    "place": "Kenya",
+    "topic": "Early warning",
+    "headline": "Could fish farmers act on an oxygen warning?",
+    "metric": "450+",
+    "unit": "fish cages moved to safer water",
+    "note": "One low-oxygen event at Dunga Beach",
+    "evidence": "Field reporting · Lake Victoria",
+    "detail": "Farmers used phone calls and WhatsApp to coordinate the move. This is evidence that people acted on the warning. The comparison that would isolate the value of AI over a simpler sensor alert is missing.",
+    "slug": "70-lake-victoria-ai-saves-450-fish-cages-wfp-remote-piloted-aid-trucks-kerala-s-landslide"
+  },
+  {
+    "episode": 89,
+    "id": "rapid-response",
+    "group": "mixed",
+    "place": "United States",
+    "topic": "Hospital care",
+    "headline": "Did fewer high-risk patients die in hospital?",
+    "metric": "18.6%",
+    "unit": "died in hospital after the change",
+    "note": "23.1% before the change",
+    "evidence": "Before-and-after study · 11 hospitals",
+    "detail": "The difference of 4.5 percentage points is based on the observed rates. Patient risk, clinical practice and staff response can change over time. An estimate of lives saved by AI alone would go beyond this study.",
+    "slug": "89-eleven-hospitals-wired-an-ai-deterioration-score-into-their-rapid-response-teams-and-de"
+  },
+  {
+    "episode": 150,
+    "id": "sepsis",
+    "group": "mixed",
+    "place": "United States",
+    "topic": "Pediatric care",
+    "headline": "Did the alert catch sepsis early in children?",
+    "metric": "30%",
+    "unit": "of cases flagged before onset",
+    "note": "36% identified overall",
+    "evidence": "Retrospective study · eight emergency departments",
+    "detail": "The researchers examined 166,943 visits and evaluated the alert at the threshold used in this health system. The share of cases detected before onset was lower than the overall detection rate.",
+    "slug": "150-epic-pediatric-sepsis-alert-audit-biohub-s-1-8-billion-open-biology-push-humanity-ai-a"
+  },
+  {
+    "episode": 10155,
+    "id": "wildfires",
+    "group": "open",
+    "place": "Australia",
+    "topic": "Wildfires",
+    "headline": "Do smoke cameras give crews a head start?",
+    "metric": "4",
+    "unit": "lookout towers in the trial",
+    "note": "Earlier detection still to be tested",
+    "evidence": "Trial announcement · Western Australia",
+    "finding": "Western Australia installed cameras to look for smoke, including overnight. The state announced a yearlong trial alongside its existing fire detection systems.",
+    "limit": "Counting towers tells us where the system runs. We need the time of the first verified alert, the usual detection time and the number of false alarms.",
+    "detail": "For each fire, compare the camera alert with the first credible report from a person or another sensor. Then check whether the difference changed when crews were dispatched.",
+    "sources": [
+      [
+        "Western Australian Government",
+        "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/AI-smoke-detection-cameras-focus-on-South-West-bushfire-season-20261206"
+      ]
+    ],
+    "short": "d_UuXms4fMA",
+    "slug": "10155-western-australia-s-ai-smoke-cameras-banyan-s-2-million-prize-for-deployed-ai-indian"
+  },
+  {
+    "episode": 10159,
+    "id": "bronx",
+    "group": "open",
+    "place": "United States",
+    "topic": "Education",
+    "headline": "Will teacher coaching help Bronx students learn?",
+    "metric": "$15M",
+    "unit": "committed to the school project",
+    "note": "Student outcomes still to be measured",
+    "evidence": "Project announcement · The Bronx",
+    "finding": "DREAM Charter Schools received funding to bring AI into instruction at 15 Bronx schools. Much of the money is intended for teacher training.",
+    "limit": "The grant measures spending power. It tells us little about how much students learn or how teachers use the time.",
+    "detail": "Look for student work assessed the same way before and after teacher coaching, with comparable classrooms and separate results for students who need extra support.",
+    "sources": [
+      [
+        "Chalkbeat New York",
+        "https://www.chalkbeat.org/newyork/2026/12/08/bronx-charter-network-gets-15-million-to-expand-ai/"
+      ]
+    ],
+    "short": "YGauluXj8M8",
+    "slug": "10159-bronx-classroom-ai-andhra-pradesh-sanjeevani-china-s-provincial-health-plans-africa"
+  },
+  {
+    "episode": 195,
+    "id": "edith",
+    "group": "open",
+    "place": "England",
+    "topic": "Breast screening",
+    "headline": "Will AI help screening teams find cancers sooner?",
+    "metric": "EDITH",
+    "unit": "national screening trial",
+    "note": "Outcomes pending in the launch report",
+    "evidence": "Study protocol · NHS breast screening",
+    "finding": "The EDITH trial is testing AI in routine breast screening in England. Its launch establishes the comparison researchers plan to make.",
+    "limit": "The number of participants cannot tell us whether screening improves. The balance of early detection and unnecessary recalls matters.",
+    "detail": "Look for cancers found between screening visits as well as cancers detected during screening. Compare recall rates and follow-up across groups.",
+    "sources": [
+      [
+        "Health Research Authority",
+        "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/edith/"
+      ]
+    ],
+    "slug": "195-england-enrolls-the-first-women-in-a-700-000-person-trial-of-ai-breast-screening-india"
+  }
+]

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did the AI help? | Impact Signals</title>
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="Follow the evidence on AI in disaster relief, health and education. See what happened after deployment, who benefited and what remains unknown.">
+<link rel="canonical" href="https://impactsignals.ai/did-the-ai-help/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Impact Signals">
+<meta property="og:title" content="Did the AI help?">
+<meta property="og:description" content="What happened after AI reached hospitals, schools and disaster response teams? Read the evidence, case by case.">
+<meta property="og:url" content="https://impactsignals.ai/did-the-ai-help/">
+<meta property="og:image" content="https://impactsignals.ai/did-the-ai-help/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/signal.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/did-the-ai-help/cases.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GDXTQYK561"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-GDXTQYK561')</script>
+<script defer src="/did-the-ai-help/cases.js"></script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<nav class="site-nav" aria-label="Main navigation">
+<div class="nav-inner">
+<a href="/" class="nav-brand">Impact Signals</a>
+<div class="nav-links">
+<a href="/#archive">Episodes</a>
+<a href="/did-the-ai-help/" class="cases-link" aria-current="page">Did the AI help?</a>
+<a href="/about/">About</a>
+<a class="nav-cta" href="https://impactsignalsai.substack.com/subscribe">Subscribe ↗</a>
+</div></div></nav>
+<main id="main-content" class="evidence">
+<header class="intro">
+<div>
+<p class="kicker"><span></span> Field reports &nbsp; / &nbsp; {{ cases|length }} cases</p>
+<h1>Did the AI <em>help?</em></h1>
+<p class="dek">We revisit the people behind the headlines. Who got help, what changed, and how much credit can the technology claim?</p>
+<a href="#method">How we judge the evidence ↓</a>
+</div>
+<img src="/broadcast.svg" width="640" height="520" fetchpriority="high" alt="">
+</header>
+<div class="controls" hidden>
+<div role="group" aria-label="Filter by finding">
+<button data-group="all" aria-pressed="true">All <small>{{ cases|length + news|length }}</small></button>
+{% if news %}<button data-group="new" aria-pressed="false">New reporting <small>{{ news|length }}</small></button>{% endif %}
+{% for key, label in groups.items() %}<button data-group="{{ key }}" aria-pressed="false">{{ label }} <small>{{ cases|selectattr("group","equalto",key)|list|length }}</small></button>{% endfor %}
+</div>
+<label><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="Search cases" aria-label="Search cases by country, topic or finding"></label>
+</div>
+<p id="tracker" role="status" aria-live="polite"></p>
+<div id="empty" hidden>No matching cases. <button>Clear filters</button></div>
+{% for item in news %}
+<article id="{{ item.id }}" data-kind="new" data-episode="{{ item.number }}" aria-labelledby="title-{{ item.id }}">
+<div class="case-meta"><span class="verdict">New reporting</span><p>Ep. {{ item.number }}</p><time>{{ item.date }}</time></div>
+<div class="finding"><h2 id="title-{{ item.id }}"><a href="#{{ item.id }}">{{ item.title }}</a></h2>
+<p>{{ item.finding }}</p>
+<div class="actions"><a href="{{ item.url }}" data-event="followup">Read the evidence →</a>
+<button class="copy" hidden aria-label="Copy link to {{ item.title }}">Copy link</button></div></div>
+</article>
+{% endfor %}
+{% for c in cases %}
+<article id="{{ c.id }}" data-kind="{{ c.group }}" data-episode="{{ c.episode }}" aria-labelledby="title-{{ c.id }}">
+<div class="case-meta">
+<span class="verdict">{{ c.label }}</span>
+<p>{{ c.place }}</p><p>{{ c.topic }}</p>
+<a href="{{ c.url }}" data-event="edition">Ep. {{ c.episode }} ↗</a>
+<time datetime="{{ c.date }}">{{ c.published }}</time>
+</div>
+<div class="finding">
+<h2 id="title-{{ c.id }}"><a href="#{{ c.id }}">{{ c.headline }}</a></h2>
+<p>{{ c.finding }}</p>
+<p class="caution">{{ c.limit }}</p>
+<details>
+<summary>Evidence and sources</summary>
+<h3>{{ c.evidence }}</h3>
+<p>{{ c.detail }}</p>
+<ul>{% for name,url in c.sources %}<li><a data-event="source" href="{{ url }}">{{ name }} ↗</a></li>{% endfor %}</ul>
+</details>
+{% for update in c.updates %}<p class="revisit"><a href="{{ update.url }}" data-event="followup">{{ update.title }} · Ep. {{ update.number }} →</a></p>{% endfor %}
+<div class="actions">
+{% if c.short is defined %}<a class="short" href="https://www.youtube.com/shorts/{{ c.short }}" data-event="short"><span aria-hidden="true">▶</span> Watch Short</a>{% endif %}
+<a href="{{ c.url }}" data-event="edition">Full story →</a>
+<button class="copy" hidden aria-label="Copy link to {{ c.headline }}">Copy link</button>
+</div>
+</div>
+<div class="measure"><strong>{{ c.metric }}</strong><p>{{ c.unit }}</p><small>{{ c.note }}</small>
+{% if c.id == 'nigeria' %}<div class="plot" role="img" aria-label="3,250 paid before the reported peak, 1,400 after"><i style="width:69.89%"></i></div><div class="axis"><span>Before</span><span>After</span></div>{% endif %}
+{% if c.id == 'tanzania' %}<div class="twobars" role="img" aria-label="35.9 percent with immediate results versus 18.2 percent with usual care"><i style="width:35.9%"></i><i style="width:18.2%"></i></div>{% endif %}
+</div>
+</article>
+{% endfor %}
+<section id="method">
+<h2>How we judge the evidence</h2>
+<div><p><b>Measured benefits</b> means people received a service or took a documented useful action. A reported action is weaker evidence than a controlled trial. Neither automatically isolates the role of AI.</p>
+<p><b>Mixed results</b> includes negative findings, uneven access, and changes that could have other explanations. <b>Open questions</b> means the cited reporting does not yet answer the question.</p>
+<p>Dates refer to our original episodes. We check for follow-ups during daily research and link new reporting as it appears. The original finding stays visible so you can see what changed. Read the sources for each case before applying it elsewhere.</p>
+<a href="#main-content">Return to the collection ↑</a></div>
+</section>
+<footer><a href="/">Impact Signals</a><a href="https://impactsignalsai.substack.com/subscribe">Get the daily briefing ↗</a></footer>
+</main>
+</body></html>
