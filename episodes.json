@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10160,
+  "nextEpisode": 10161,
   "episodes": [
     {
       "number": 1,
@@ -6700,10 +6700,43 @@
       ],
       "youtube_id": "Gl5kJaRlWJ0",
       "youtube_url": "https://www.youtube.com/watch?v=Gl5kJaRlWJ0"
+    },
+    {
+      "number": 10160,
+      "date": "2026-12-13",
+      "title": "Impact Signals #10160 \u2014 Borno teachers' WhatsApp grading tool wins national prize",
+      "headline": "Borno teachers' WhatsApp grading tool wins national prize",
+      "slug": "10160-borno-teachers-whatsapp-grading-tool-wins-national-prize",
+      "description": "Impact Signals #10160: Borno teachers' WhatsApp grading tool wins national prize Primary school teachers in Borno State, northeast Nigeria, photograph their learners' handwritten work and get marks back in a WhatsApp chat, and on December 9 the tool they use, Afara.AI, won Nigeria's USPF Changemaker Challenge, with its founder saying independent evaluation, not the prize, is the real test. In Maryland, unemployed workers cannot file or certify claims after Governor Wes Moore declared the first state emergency over AI-driven attacks on a benefits system. A review of 1,026 studies finds AI early-warning research rarely tests whether a warning reached anyone, and the Philippines' Unified 911 publishes a baseline of 96,000 calls before adding AI prompts for call-takers. Today's signal is proof: what was deployed, and what the record shows it did. --- Top Stories **1. Afara.AI, a WhatsApp grading assistant used by 1,180 teachers in Borno State, wins Nigeria's USPF Changemaker Challenge** Afara.AI, a not-for-profit education technology group based in Borno State, took the 5 million naira top prize at the fifth Universal Service Provision Fund (USPF) Changemaker Challenge final in Lagos on Wednesday, December 9. A primary school teacher photographs learners' handwritten assessments one after another and gets results and feedback back in the same WhatsApp or Telegram chat. The competition, run by Ubulu Africa for the federal fund that extends telecoms access to underserved communiti\u2026",
+      "rss_description": "Impact Signals #10160: Borno teachers' WhatsApp grading tool wins national prize Primary school teachers in Borno State, northeast Nigeria, photograph their learners' handwritten work and get marks back in a WhatsApp chat, and on December 9 the tool they use, Afara.AI, won Nigeria's USPF Changemaker Challenge, with its founder saying independent evaluation, not the prize, is the real test. In Maryland, unemployed workers cannot file or certify claims after Governor Wes Moore declared the first state emergency over AI-driven attacks on a benefits system. A review of 1,026 studies finds AI early-warning research rarely tests whether a warning reached anyone, and the Philippines' Unified 911 publishes a baseline of 96,000 calls before adding AI prompts for call-takers. Today's signal is proof: what was deployed, and what the record shows it did. --- Top Stories **1. Afara.AI, a WhatsApp grading assistant used by 1,180 teachers in Borno State, wins Nigeria's USPF Changemaker Challenge** Afara.AI, a not-for-profit education technology group based in Borno State, took the 5 million naira top prize at the fifth Universal Service Provision Fund (USPF) Changemaker Challenge final in Lagos on Wednesday, December 9. A primary school teacher photographs learners' handwritten assessments one after another and gets results and feedback back in the same WhatsApp or Telegram chat. The competition, run by Ubulu Africa for the federal fund that extends telecoms access to underserved communiti\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10160/episode-10160.mp3",
+      "mp3_bytes": 7652876,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10160/impact-signal-10160.mp4",
+      "mp4_bytes": 30598437,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 478,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Argentina:** Floods, onset November 2026; listed by ReliefWeb as an active disaster (updated December 9), response ongoing. Source: [reliefweb.int](https://reliefweb.int/taxonomy/term/52756).",
+        "Central America and Caribbean:** Drought across Belize, Costa Rica, Cuba, the Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador and the United States; GDACS Orange alert, event open since July 3, 2026, ongoing. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449).",
+        "Northern South America:** Drought across Aruba, Brazil, Colombia, French Guiana, Guyana, Panama, Suriname and Venezuela; GDACS Orange alert, event open since July 3, 2026, ongoing. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877).",
+        "Note: only major or ongoing-major disasters are featured; USGS shows no earthquake of magnitude 6.0 or greater since December 6, 2026.",
+        "[nairametrics.com](https://nairametrics.com/2026/12/10/three-nigerian-startups-win-n10-million-at-uspf-changemaker-challenge/)",
+        "[technext24.com](https://technext24.com/12g8)",
+        "[techeconomy.ng](https://techeconomy.ng/uspf-changemaker-challenge-3-nigerian-startups-10m-prize)",
+        "[statescoop.com](https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/)"
+      ],
+      "youtube_id": "sYtH0zJTl2g",
+      "youtube_url": "https://www.youtube.com/watch?v=sYtH0zJTl2g"
     }
   ],
-  "lastEpisode": 10159,
-  "lastUpdated": "2026-12-12T13:32:05.096819+00:00",
-  "lastPublicEpisode": 10159,
+  "lastEpisode": 10160,
+  "lastUpdated": "2026-12-13T13:32:13.222591+00:00",
+  "lastPublicEpisode": 10160,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
