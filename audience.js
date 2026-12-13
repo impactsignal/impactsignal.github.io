@@ -102,7 +102,7 @@
     } else if (a.matches('[data-short]')) {
       event('short_click');
     } else if (['open.spotify.com', 'podcasts.apple.com', 'www.youtube.com'].includes(h)) {
-      event('platform_click', { destination: h });
+      event('platform_click', { destination: h, ...(a.dataset.topic ? { topic: a.dataset.topic } : {}) });
     }
   });
 })();
