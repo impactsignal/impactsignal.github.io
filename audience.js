@@ -95,9 +95,11 @@
     const a = e.target.closest('a[href]');
     if (!a) return;
     const h = a.hostname;
-    if (h === 'impactsignalsai.substack.com' && (a.pathname === '/subscribe' || /subscribe/i.test(a.textContent))) {
+    if (a.dataset.segment) {
+      event('story_followup', { segment: a.dataset.segment });
+    } else if (h === 'impactsignalsai.substack.com' && (a.pathname === '/subscribe' || /subscribe/i.test(a.textContent))) {
       event('subscribe_click', { destination: 'substack' });
-    } else if (a.closest('.story .meta, #reader article') && h !== location.hostname) {
+    } else if (a.closest('.story .meta, .field-note, #reader article') && h !== location.hostname) {
       event('source_click');
     } else if (a.matches('[data-short]')) {
       event('short_click');

@@ -918,3 +918,13 @@ button.share-edition:hover,.short-link:hover {text-decoration:underline;text-und
 .topics img {flex:none;width:76px;height:60px}
 .topics small {display:block;color:var(--text-secondary);font-size:14px;font-weight:400;margin-top:4px}
 @media(max-width:640px){.topics > div {grid-template-columns:1fr}.topics a {font-size:17px}}
+.field-note {margin-top:28px;border-block:1px solid var(--rule);padding:26px 0;scroll-margin-top:20px}
+.field-note > small {font:650 13px var(--font-sans);color:var(--accent);letter-spacing:.05em;text-transform:uppercase}
+.field-note h4 {font:600 clamp(27px,3vw,39px)/1.07 var(--font-sans);letter-spacing:-.035em;color:var(--ink);margin:12px 0 20px}
+.fire-time {display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0;font:600 clamp(19px,3.5vw,34px)/1.1 var(--font-sans);letter-spacing:-.035em;color:var(--accent)}
+.fire-time small {display:block;margin-top:7px;font:500 15px var(--font-sans);letter-spacing:normal;color:var(--ink)}
+.fire-time span:last-child{text-align:right}
+.fire-time strong {display:flex;align-items:center;gap:10px;flex:1;justify-content:center;font-size:18px;letter-spacing:normal;color:#ffde52}
+.fire-time strong::before,.fire-time strong::after{content:"";flex:1;height:2px;background:currentColor}
+.field-note > a,.episode-page .story .followup a{display:inline-block;color:var(--accent);font:600 17px/1.45 var(--font-sans);margin-top:14px}
+@media(max-width:530px){.fire-time{gap:5px}.fire-time strong{font-size:14px;gap:4px}.fire-time small{font-size:12px}.fire-time span{font-size:16px}}
