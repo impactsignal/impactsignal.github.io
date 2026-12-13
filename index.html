@@ -11,7 +11,7 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#fbf8f1">
+    <meta name="theme-color" content="#0b1020">
     <meta name="description" content="Daily podcast on AI for social impact. Bronx Classroom AI, Andhra Pradesh Sanjeevani, China&#x27;s Provincial Health Plans, Africa&#x27;s Silent… · Saturday, December 12, 2026">
     <title>Impact Signals — Social Impact at the Scale of AI</title>
     <meta name="keywords" content="AI social impact, humanitarian AI, disaster relief technology, AI for good, impact signals podcast">
@@ -24,8 +24,8 @@
     <meta property="og:title" content="Impact Signals — Social Impact at the Scale of AI">
     <meta property="og:description" content="Daily AI-powered intelligence for people working at the intersection of technology and social impact.">
     <meta property="og:image" content="https://impactsignals.ai/artwork.jpg">
-    <meta property="og:image:width" content="1400">
-    <meta property="og:image:height" content="1400">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1920">
     <meta property="og:url" content="https://impactsignals.ai/">
     <meta property="og:locale" content="en_US">
 
@@ -156,8 +156,15 @@ abe-net,abe-net-foot{--an-bg:#10151f;--an-ink:#ffffff;--an-acc:#ff7a45;--an-mark
         <span>#10159</span>
         <time datetime="2026-12-12">Dec 12, 2026</time>
       </div>
-      <h1><a href="/episodes/10159-bronx-classroom-ai-andhra-pradesh-sanjeevani-china-s-provincial-health-plans-africa/">Bronx Classroom AI, Andhra Pradesh Sanjeevani, China&#x27;s Provincial Health Plans, Africa&#x27;s Silent Cell Broadcast</a></h1>
-      <p class="deck">A daily podcast on how AI is changing public services, disaster response and humanitarian work.</p>
+      <h1><a id="lead" href="/episodes/10159-bronx-classroom-ai-andhra-pradesh-sanjeevani-china-s-provincial-health-plans-africa/">Who gets to use AI in the Bronx’s classrooms?</a></h1>
+      <p class="deck">A $15 million gift will help teachers at 15 schools bring AI into their lessons. After the city paused student use of generative AI, DREAM narrowed its plan to charter schools.</p>
+      <div class="hero-actions"><a class="read" href="/episodes/10159-bronx-classroom-ai-andhra-pradesh-sanjeevani-china-s-provincial-health-plans-africa/">Read the story →</a><button id="hear" hidden>▶ Listen</button></div>
+    </div>
+    <div class="cover"><img src="/broadcast.svg" alt="" width="640" height="520" fetchpriority="high"></div>
+  </section>
+  <section class="daily-player" aria-label="Listen to the briefing">
+    <div class="byline"><b>Today’s briefing</b><span>Charlie &amp; Sarah</span></div>
+    <div class="audio-controls">
 
       <a id="briefing" href="https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10159/episode-10159.mp3">Listen to the latest episode →</a>
       <div id="console" hidden>
@@ -176,7 +183,6 @@ abe-net,abe-net-foot{--an-bg:#10151f;--an-ink:#ffffff;--an-acc:#ff7a45;--an-mark
         <a href="/episodes/10159-bronx-classroom-ai-andhra-pradesh-sanjeevani-china-s-provincial-health-plans-africa/">Show notes &amp; sources <span aria-hidden="true">→</span></a>
       </div>
     </div>
-    <div class="cover"><img src="/broadcast.svg" alt="" width="640" height="520" fetchpriority="high"></div>
   </section>
   <nav class="channels" aria-label="Follow the show">
     <span>Follow the show</span>
@@ -186,12 +192,15 @@ abe-net,abe-net-foot{--an-bg:#10151f;--an-ink:#ffffff;--an-acc:#ff7a45;--an-mark
     <a href="https://impactsignalsai.substack.com">Substack ↗</a>
     <a href="/feed.xml">RSS ↗</a>
   </nav>
+  <section id="rundown" hidden><h2>Also in this briefing</h2><div class="rest"></div></section>
+  <dialog id="reader" aria-labelledby="story-title"><form method="dialog"><button aria-label="Close story">Close ×</button></form><article></article></dialog>
   <section class="episode-list" id="archive" aria-labelledby="archive-title">
     <div class="archive-heading" id="stories">
       <h2 id="archive-title">Episode archive <sup>211</sup></h2>
       <form role="search" hidden>
         <input type="search" placeholder="Search episodes" aria-label="Search episodes by headline, number or date">
         <select aria-label="Sort episodes"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+        <select id="month" aria-label="Filter by month"><option value="">All months</option></select>
       </form>
     </div>
     <p role="status" id="results"></p>

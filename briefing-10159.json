@@ -1,0 +1,91 @@
+[
+  {
+    "title": "DREAM Charter Schools Gets $15 Million to Train Bronx Teachers in AI While the City Pauses Classroom AI",
+    "body": [
+      "DREAM Charter Schools, which runs seven schools in East Harlem and the Bronx, received a $15 million gift through the Bronx Bright Futures Fund to help educators at 15 Bronx schools bring AI into instruction over three years, Chalkbeat reported on December 8. The anonymous donor's money goes mostly to teacher training: a full day of in-school coaching each week, plus the AI platforms, including DREAM's \"AI teaching assistant\" that reads student data against the curriculum to find knowledge gaps. In September, New York City's Education Department imposed a yearlong moratorium on student-facing generative AI for grades 2-K through 8 in district schools. The restriction covers student use, with exceptions for some assistive technologies. Teachers may use approved tools for planning. Charter schools are exempt. Chalkbeat reports that DREAM narrowed its original plan to charter schools. An October poll of 1,429 city voters, commissioned by a charter advocacy group, found 79% backed the ban.",
+      "The same borough is now running two opposite experiments at once, with AI paused in district classrooms and scaled by a $15 million program in charter ones. MIT's Justin Reich told Chalkbeat it is \"not clear\" early AI access beats time on foundational skills, and that the value lies in whether DREAM evaluates and shares its results. Co-CEO Richard Berlin hopes to add district schools as early as next fall, which depends on what the city decides when its one-year moratorium ends."
+    ],
+    "references": [
+      {
+        "textContent": "Chalkbeat New York",
+        "href": "https://www.chalkbeat.org/newyork/2026/12/08/bronx-charter-network-gets-15-million-to-expand-ai/"
+      },
+      {
+        "textContent": "NYC Public Schools",
+        "href": "https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence"
+      },
+      {
+        "textContent": "City of New York",
+        "href": "https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-and-chancellor-samuels-put-students-first-with-nat"
+      }
+    ]
+  },
+  {
+    "title": "Andhra Pradesh Puts Its Sanjeevani Digital Health System on Trial at 1,800 Primary Health Centres",
+    "body": [
+      "On December 10, Andhra Pradesh began a trial run of its Sanjeevani healthcare programme across 1,800 primary and urban primary health centres, Health Secretary G. Veerapandian said. Every patient at those centres gets an electronic health record linked through India's ABHA health IDs. The state wants a Sanjeevani centre at every primary health centre by December 31, an extension to secondary, teaching, AYUSH and empanelled private hospitals from March, and a formal launch by Chief Minister N. Chandrababu Naidu in Kakinada on January 23. The programme began as a Kuppam pilot on July 3, 2025, serving 354,000 people, and a state review reported by Digital Health News described it as \"AI-enabled,\" with Naidu calling for AI-based services including an AI doctor.",
+      "This moves AI-assisted primary care in a state of roughly 50 million people from a single-constituency pilot to a statewide trial with dated checkpoints. The pilot's outcome figures, including 56% of monitored hypertension cases brought under control, come from the state's own review, not an independent evaluation, so the trial is where those numbers get tested at scale. The state is also folding 60 health apps and portals into one platform, Sanjeevani CareX."
+    ],
+    "references": [
+      {
+        "textContent": "The Hans India",
+        "href": "https://www.thehansindia.com/news/cities/vijayawada/sanjeevani-trial-begins-at-1800-health-centres-1150264"
+      },
+      {
+        "textContent": "Deccan Chronicle",
+        "href": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/trial-run-of-sanjeevani-health-scheme-begins-in-ap-2012737"
+      },
+      {
+        "textContent": "Digital Health News",
+        "href": "https://www.digitalhealthnews.com/andhra-to-take-ai-enabled-sanjeevani-healthcare-system-statewide-from-jan-1-2027"
+      }
+    ],
+    "teaser": "A statewide trial at 1,800 health centres",
+    "summary": "Andhra Pradesh is testing whether a digital health system can work beyond its first pilot.",
+    "icon": "M8 55V15H52V55ZM30 20V36M22 28H38M24 55V43H36V55M3 55H57M15 15V7H45V15"
+  },
+  {
+    "title": "Chinese Provinces Write Medical AI Into Five-Year Plans, With Zhejiang Targeting Every Medical Institution by 2030",
+    "body": [
+      "Several Chinese provinces have built AI targets into their 2026-2030 healthcare plans, Caixin reported on December 11. Local reporting in October had already described Zhejiang’s target of every medical institution using large medical AI models by 2030. Heilongjiang plans AI-assisted image reading and clinical decision support across secondary and tertiary public hospitals; Shandong wants AI for disease prediction, difficult diagnoses and surgical navigation; Qinghai is pushing digital twins in disease warning and elder care; Fujian wants AI from scheduling and triage to follow-up. The plans aim AI squarely at the rural gap: Zhejiang will require a village health facility in every administrative village of more than 1,000 residents, and Shanxi, Jiangxi, Shandong and Guizhou will promote AI-assisted primary care.",
+      "These are formal targets inside provincial five-year plans, not pilot announcements, which makes 2030 a dated test of whether AI reaches village clinics. Caixin flags the weak point: few plans say how providers will be paid for using AI, and Zhejiang is one of the rare provinces proposing medical-insurance reimbursement changes for AI services. Financing and access to usable medical data remain the major constraints."
+    ],
+    "references": [
+      {
+        "textContent": "Caixin Global",
+        "href": "https://www.caixinglobal.com/2026-12-11/chinese-provinces-push-medical-ai-into-hospitals-and-rural-clinics-102514218.html"
+      },
+      {
+        "textContent": "Zhejiang reporting, October 23",
+        "href": "https://cs.zjol.com.cn/kzl/202610/t20261023_31984006.shtml?mode=m2pc"
+      }
+    ],
+    "teaser": "Who pays for AI in village clinics?",
+    "summary": "Chinese provinces are setting goals for 2030. Few plans spell out how providers will be paid.",
+    "icon": "M5 54H55M10 54V28H23V54M23 54V16H36V54M36 54V6H50V54M15 36H18M28 24H31M41 14H45M41 21H45"
+  },
+  {
+    "title": "What would it take for Kenya to send emergency alerts by cell broadcast?",
+    "body": [
+      "Cell broadcast sends one alert to every compatible phone in a target zone within seconds, overriding silent mode and avoiding the congestion that can delay mass SMS warnings by an hour. Most handsets sold in Africa already support it, because EU and UAE mandates shape global phone manufacturing, yet almost no African country runs it as a national warning system, TechAfrica News reported on December 10. Its analysis finds two failures: no regulator has published a licensing framework assigning who may send alerts, who carries liability and who pays, and the database matching cell towers to geography is rarely current (in one deployment, not updated in roughly three years). Kenya's design is complete on paper, with four operators tasked to broadcast government alerts within 60 seconds at an ITU-estimated $3.7 million one-off plus $0.9 million a year, but as El Niño rains approached in October, its emergency messages still went out by SMS.",
+      "Kenya’s rollout plan targets March 2027 for system design and tender documents, June 2027 for budget approval and April 2028 for full operations. These are targets. The next question is whether the funding and procurement milestones are met."
+    ],
+    "references": [
+      {
+        "textContent": "TechAfrica News",
+        "href": "https://techafricanews.com/2026/12/10/cell-broadcast-africa-public-warning-system/"
+      },
+      {
+        "textContent": "ITU",
+        "href": "https://www.itu.int/en/ITU-D/Emergency-Telecommunications/Documents/2026/EW4All/Africa%20CB%20Partner%20Brief_Oct%202026.pdf"
+      },
+      {
+        "textContent": "Kenya rollout plan, slide 14",
+        "href": "https://www.itu.int/dms_pub/itu-d/oth/07/36/D07360000020020PDFE.pdf#page=14"
+      }
+    ],
+    "teaser": "The alerts phones can already receive",
+    "summary": "Cell broadcast can reach phones in seconds. Kenya’s emergency messages still went out by SMS.",
+    "icon": "M21 6H39V54H21ZM28 48H32M16 17Q5 29 16 41M44 17Q55 29 44 41M10 10Q-6 29 10 48M50 10Q66 29 50 48"
+  }
+]

@@ -21,7 +21,7 @@ if (link && window.ResizeObserver) {
     // A fixed signal motif doubles as the playback position indicator.
     for (let x = 0; x < width; x += 4) {
       const height = 5 + Math.abs(Math.sin(x * .61) * (17 + 13 * Math.cos(x * .1)));
-      ctx.fillStyle = x < width * seek.value / seek.max ? "#dc4913" : "#556572";
+      ctx.fillStyle = x < width * seek.value / seek.max ? "#8fffd5" : "#8597aa";
       ctx.fillRect(x, (42 - height) / 2, 2.4, height);
     }
   }
@@ -52,6 +52,12 @@ if (link && window.ResizeObserver) {
   for (const name of ["play", "pause", "timeupdate", "durationchange", "ended"]) {
     audio.addEventListener(name, update);
   }
+  const hear = document.querySelector("#hear");
+  hear.hidden = false;
+  hear.onclick = () => play.click();
+  for (const event of ["play", "pause"]) audio.addEventListener(event, () => {
+    hear.textContent = audio.paused ? "▶ Listen" : "Ⅱ Pause";
+  });
   controls.hidden = false;
   new ResizeObserver(draw).observe(canvas);
   update();
@@ -68,10 +74,17 @@ const statusLine = archive.querySelector("#results");
 const entries = Array.from(list.children, row => ({
   row, text: (row.textContent + " " + row.querySelector("time").dateTime).toLowerCase()
 }));
+const month = form.querySelector("#month");
+const monthKey = item => item.row.querySelector("time").dateTime.slice(0, 7);
+for (const key of new Set(entries.map(monthKey))) {
+  if (!/^\d{4}-\d{2}$/.test(key)) continue;
+  const label = new Date(key + "-01T12:00:00Z").toLocaleDateString("en-US", {month:"short",year:"numeric",timeZone:"UTC"});
+  month.add(new Option(label, key));
+}
 let limit = 10;
 function filter() {
   const terms = search.value.toLowerCase().trim().split(/\s+/);
-  const matches = entries.filter(entry => terms.every(term => entry.text.includes(term)));
+  const matches = entries.filter(entry => (!month.value || monthKey(entry) === month.value) && terms.every(term => entry.text.includes(term)));
   if (order.value === "old") matches.reverse();
   list.replaceChildren(...matches.slice(0, limit).map(entry => entry.row));
   more.hidden = matches.length <= limit;
@@ -80,7 +93,7 @@ function filter() {
 }
 form.hidden = false;
 form.onsubmit = event => event.preventDefault();
-search.oninput = order.onchange = () => { limit = 10; filter(); };
+month.onchange = search.oninput = order.onchange = () => { limit = 10; filter(); };
 more.onclick = () => {
   const next = limit;
   limit += 10;
@@ -88,3 +101,92 @@ more.onclick = () => {
   list.children[next]?.querySelector("h3 a").focus({preventScroll: true});
 };
 filter();
+
+// Read the same public edition linked by the static lead. Keep that link
+// usable when JavaScript, the episode page, or the dialog API is unavailable.
+async function briefing() {
+  const lead = document.querySelector("#lead");
+  const reader = document.querySelector("#reader");
+  if (!lead || !reader?.showModal || lead.origin !== location.origin) return;
+  const response = await fetch(lead.href);
+  if (!response.ok) return;
+  const page = new DOMParser().parseFromString(await response.text(), "text/html");
+  let stories = [...page.querySelectorAll(".stories .story")].map(node => ({
+    title: node.querySelector("h3")?.textContent.trim(),
+    body: [...node.querySelectorAll("p")].map(p => p.textContent.trim()).filter(Boolean),
+    references: [...node.querySelectorAll("a")].filter(a => /^https?:$/.test(a.protocol))
+  })).filter(item => item.title && item.body.length);
+  if (!stories.length) return;
+  const add = (parent, tag, text) => {
+    const element = document.createElement(tag);
+    element.textContent = text;
+    parent.append(element);
+    return element;
+  };
+  const firstSentence = text => text.match(/^.{45,200}?[.!?](?=\s|$)/u)?.[0] || "";
+  if (lead.pathname.startsWith("/episodes/10159-")) {
+    // Curated launch edition. Subsequent days always use their own notes.
+    const curated = await fetch("/briefing-10159.json");
+    if (curated.ok) stories = await curated.json();
+  } else {
+    lead.textContent = stories[0].title;
+    const summary = firstSentence(stories[0].body[0]);
+    if (summary) document.querySelector(".deck").textContent = summary;
+  }
+  function openStory(index) {
+    const story = stories[index];
+    const article = reader.querySelector("article");
+    article.replaceChildren();
+    add(article, "h2", story.title).id = "story-title";
+    story.body.forEach(text => add(article, "p", text));
+    for (const source of story.references) {
+      if (!/^https?:\/\//i.test(source.href)) continue;
+      const a = add(article, "a", source.textContent + " ↗");
+      a.href = source.href;
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
+    add(article, "a", "Full edition and sources →").href = lead.href;
+    const last = index === stories.length - 1;
+    add(article, "button", last ? "Back to briefing" : "Next story →").onclick =
+      () => last ? reader.close() : openStory(index + 1);
+    if (!reader.open) reader.showModal();
+    reader.scrollTop = 0;
+    reader.querySelector("form button").focus();
+  }
+  document.querySelector(".read").onclick = event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    openStory(0);
+  };
+  const section = document.querySelector("#rundown");
+  stories.slice(1).forEach((item, i) => {
+    const button = add(section.querySelector(".rest"), "button", "");
+    if (item.icon) {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 60 60");
+      svg.setAttribute("aria-hidden", "true");
+      const path = document.createElementNS(svg.namespaceURI, "path");
+      path.setAttribute("d", item.icon);
+      svg.append(path);
+      button.append(svg);
+    }
+    add(button, "small", "STORY " + String(i + 2).padStart(2, "0"));
+    add(button, "b", item.teaser || item.title);
+    const intro = item.summary || firstSentence(item.body[0]);
+    if (intro) add(button, "p", intro);
+    add(button, "span", "Read story →");
+    button.onclick = () => openStory(i + 1);
+  });
+  const event = page.querySelector(".events .event");
+  if (event?.querySelector("h3") && event.querySelector("li")) {
+    const calendar = add(section, "div", "");
+    calendar.className = "calendar";
+    add(calendar, "strong", "On the calendar");
+    add(calendar, "h3", event.querySelector("h3").textContent);
+    add(calendar, "p", event.querySelector("li").textContent);
+    add(calendar, "a", "Read the details →").href = lead.href;
+  }
+  section.hidden = stories.length < 2;
+}
+briefing().catch(() => { /* The ordinary episode links remain available. */ });
