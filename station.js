@@ -3,6 +3,7 @@ const link = document.querySelector("#briefing");
 if (link && window.ResizeObserver) {
   const audio = new Audio();
   audio.preload = "none";
+  window.impactAudience?.measure(audio);
   const controls = document.querySelector("#console");
   const play = controls.querySelector(".play");
   const speed = controls.querySelector(".speed");
@@ -129,7 +130,8 @@ async function briefing() {
     const curated = await fetch("/briefing-10159.json");
     if (curated.ok) stories = await curated.json();
   } else {
-    lead.textContent = stories[0].title;
+    // A short editorial headline survives progressive enhancement.
+    if (lead.textContent.trim().length > 90) lead.textContent = stories[0].title;
     const summary = firstSentence(stories[0].body[0]);
     if (summary) document.querySelector(".deck").textContent = summary;
   }
@@ -147,9 +149,11 @@ async function briefing() {
       a.rel = "noopener";
     }
     add(article, "a", "Full edition and sources →").href = lead.href;
+    window.impactAudience?.event("story_open", {story_index:index+1});
     const last = index === stories.length - 1;
     add(article, "button", last ? "Back to briefing" : "Next story →").onclick =
       () => last ? reader.close() : openStory(index + 1);
+    window.impactAudience?.share(article, "Share story", story.title, index+1);
     if (!reader.open) reader.showModal();
     reader.scrollTop = 0;
     reader.querySelector("form button").focus();

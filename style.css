@@ -896,3 +896,17 @@ button {background:none;border:0}
  .hero-actions {gap:18px}.station .read{padding:11px 17px}
 }
 .rest svg {width:54px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+
+/* Distribution actions share only the canonical episode or story. */
+button.share-edition,.episode-page .short-link,.short-link {
+  display:inline-flex; align-items:center; gap:7px; min-height:43px; padding:0;
+  border:0; background:none; color:var(--accent); font:600 15px/1.25 var(--font-sans); cursor:pointer;
+}
+button.share-edition::before {content:"↗";font-size:18px}
+button.share-edition:hover,.short-link:hover {text-decoration:underline;text-underline-offset:4px}
+.episode-page header .short-link {margin-right:22px}
+.story[id^="story-"] {scroll-margin-top:92px}
+.story:target {border-left:3px solid var(--accent);padding-left:18px}
+#reader article .share-edition {display:block;margin:8px 0}
+#reader article .share-edition::before {margin-right:7px}
+@media(max-width:580px){.station .hero-actions{gap:8px 18px}}
