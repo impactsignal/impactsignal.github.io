@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10161,
+  "nextEpisode": 10162,
   "episodes": [
     {
       "number": 1,
@@ -6733,10 +6733,43 @@
       ],
       "youtube_id": "sYtH0zJTl2g",
       "youtube_url": "https://www.youtube.com/watch?v=sYtH0zJTl2g"
+    },
+    {
+      "number": 10161,
+      "date": "2026-12-14",
+      "title": "Impact Signals #10161 \u2014 Copperbelt pilot gives 500 Zambian farmers AI soil advice",
+      "headline": "Copperbelt pilot gives 500 Zambian farmers AI soil advice",
+      "slug": "10161-copperbelt-pilot-gives-500-zambian-farmers-ai-soil-advice",
+      "description": "Impact Signals #10161: Copperbelt pilot gives 500 Zambian farmers AI soil advice Smallholder farmers in Zambia's Copperbelt, where sulfur dioxide from mining has long acidified the soil, have finished a 500-farmer pilot of AgreeNect's AI soil and restoration platform, and the company now targets 2,000. In Hyderabad, FloodGuard Solutions publishes a street-level flood model's hit rate from a back-test of the 2020 floods, while India's highway authority opens a consultation to rebuild its 1033 helpline, which takes about 15,000 calls a day, around AI dispatch. RAND Europe launches an observatory for AI biology tools with misuse risk, and the Center for Democracy and Technology lists nearly two dozen fixes for wrong AI answers about benefits, health and elections. Today's signal is AI that is still proving itself: pilots, back-tests and procurement steps, each with its open question stated. --- Top Stories **1. Zambia's AgreeNect Completes a 500-Farmer AI Soil Pilot on Mining-Damaged Land, Targets 2,000 Farmers** AgreeNect Technologies, founded in 2022 by David Chapoloko in Zambia's Copperbelt Province, runs a platform in seven languages that gives remote farmers AI-powered soil and crop information, satellite early warnings, a digital marketplace, and tools to restore degraded land and track that restoration. Forbes Africa reported on December 11 that a pilot covering 500 hectares and 500 smallholder farmers is complete, and the company now targets 2,000 farmers. Chapoloko put\u2026",
+      "rss_description": "Impact Signals #10161: Copperbelt pilot gives 500 Zambian farmers AI soil advice Smallholder farmers in Zambia's Copperbelt, where sulfur dioxide from mining has long acidified the soil, have finished a 500-farmer pilot of AgreeNect's AI soil and restoration platform, and the company now targets 2,000. In Hyderabad, FloodGuard Solutions publishes a street-level flood model's hit rate from a back-test of the 2020 floods, while India's highway authority opens a consultation to rebuild its 1033 helpline, which takes about 15,000 calls a day, around AI dispatch. RAND Europe launches an observatory for AI biology tools with misuse risk, and the Center for Democracy and Technology lists nearly two dozen fixes for wrong AI answers about benefits, health and elections. Today's signal is AI that is still proving itself: pilots, back-tests and procurement steps, each with its open question stated. --- Top Stories **1. Zambia's AgreeNect Completes a 500-Farmer AI Soil Pilot on Mining-Damaged Land, Targets 2,000 Farmers** AgreeNect Technologies, founded in 2022 by David Chapoloko in Zambia's Copperbelt Province, runs a platform in seven languages that gives remote farmers AI-powered soil and crop information, satellite early warnings, a digital marketplace, and tools to restore degraded land and track that restoration. Forbes Africa reported on December 11 that a pilot covering 500 hectares and 500 smallholder farmers is complete, and the company now targets 2,000 farmers. Chapoloko put\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10161/episode-10161.mp3",
+      "mp3_bytes": 7165954,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10161/impact-signal-10161.mp4",
+      "mp4_bytes": 34318962,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 447,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Central America, the Caribbean, Mexico and the southern United States:** Drought across Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador and the US; GDACS Orange alert, ongoing since July 3, 2026. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449).",
+        "Northern South America:** Drought across Aruba, Brazil, Colombia, French Guiana, Guyana, Panama, Suriname and Venezuela; GDACS Orange alert, ongoing. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877).",
+        "Central and East Africa:** Drought across Burundi, DR Congo, Central African Republic, Cameroon, Djibouti and others; GDACS Orange alert, ongoing. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450).",
+        "Argentina:** Floods from November 2026, ongoing per ReliefWeb (page updated December 9); scale not verified. Source: [reliefweb.int](https://reliefweb.int/taxonomy/term/52756).",
+        "Note: only major or ongoing-major disasters are featured; no earthquake of M6.0 or above was recorded by USGS in the last 7 days.",
+        "[forbesafrica.com](https://www.forbesafrica.com/entrepreneurs/2026/12/11/want-to-reach-millions-the-zambian-entrepreneur-using-ai-to-restore-degraded-land/)",
+        "[thehindu.com](https://www.thehindu.com/news/cities/Hyderabad/hyderabad-startup-develops-street-level-flood-forecasting-and-early-warning-system/article71810489.ece)",
+        "[newindianexpress.com](https://www.newindianexpress.com/india/2026/Dec/13/ai-powered-nhai-1033-helpline-to-unify-platform-for-accident-response-ambulance-dispatch)"
+      ],
+      "youtube_id": "Qv9QoNeyW_M",
+      "youtube_url": "https://www.youtube.com/watch?v=Qv9QoNeyW_M"
     }
   ],
-  "lastEpisode": 10160,
-  "lastUpdated": "2026-12-13T13:32:13.222591+00:00",
-  "lastPublicEpisode": 10160,
+  "lastEpisode": 10161,
+  "lastUpdated": "2026-12-14T13:30:53.370287+00:00",
+  "lastPublicEpisode": 10161,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
