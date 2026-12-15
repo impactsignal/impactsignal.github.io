@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10162,
+  "nextEpisode": 10163,
   "episodes": [
     {
       "number": 1,
@@ -6766,10 +6766,43 @@
       ],
       "youtube_id": "Qv9QoNeyW_M",
       "youtube_url": "https://www.youtube.com/watch?v=Qv9QoNeyW_M"
+    },
+    {
+      "number": 10162,
+      "date": "2026-12-15",
+      "title": "Impact Signals #10162 \u2014 Most calls in Ethiopia's AI health pilot got no guidance",
+      "headline": "Most calls in Ethiopia's AI health pilot got no guidance",
+      "slug": "10162-most-calls-in-ethiopia-s-ai-health-pilot-got-no-guidance",
+      "description": "Impact Signals #10162: Most calls in Ethiopia's AI health pilot got no guidance A community health worker at an Ethiopian village post who phones for AI-backed advice and finds every agent busy has one choice left: refer the patient. That happened in more than 60 percent of calls to Last Mile Health's HEP Assist pilot, even though the advice, when it came, often changed the decision. In the United States, people who just lost a job may wait longer for benefits because Social Security cut its data links to state unemployment systems, while eight Seoul ambulance crews start testing AI that drafts reports and suggests hospitals. Today's signal is the missing link between a tool and the person who needs it: a free agent, a working connection, a warning that is actually sent, a record of what the AI said. --- Top Stories **1. Ethiopia's HEP Assist Pilot Changes Referral Decisions Both Ways, but More Than 60 Percent of Calls Get No Guidance** Last Mile Health, a nonprofit that works with Ethiopia's Ministry of Health, published pilot results on December 8 for HEP Assist, an AI tool that helps community health workers decide whether to treat a patient at the village health post or refer them to a clinic; iAfrica reported them on December 14. The tool uses a large language model that draws only on Ministry of Health guidelines. It went live in 15 districts in January 2026 through a call center, where agents such as nurses check the AI's recommendation before passing it on. So far 65\u2026",
+      "rss_description": "Impact Signals #10162: Most calls in Ethiopia's AI health pilot got no guidance A community health worker at an Ethiopian village post who phones for AI-backed advice and finds every agent busy has one choice left: refer the patient. That happened in more than 60 percent of calls to Last Mile Health's HEP Assist pilot, even though the advice, when it came, often changed the decision. In the United States, people who just lost a job may wait longer for benefits because Social Security cut its data links to state unemployment systems, while eight Seoul ambulance crews start testing AI that drafts reports and suggests hospitals. Today's signal is the missing link between a tool and the person who needs it: a free agent, a working connection, a warning that is actually sent, a record of what the AI said. --- Top Stories **1. Ethiopia's HEP Assist Pilot Changes Referral Decisions Both Ways, but More Than 60 Percent of Calls Get No Guidance** Last Mile Health, a nonprofit that works with Ethiopia's Ministry of Health, published pilot results on December 8 for HEP Assist, an AI tool that helps community health workers decide whether to treat a patient at the village health post or refer them to a clinic; iAfrica reported them on December 14. The tool uses a large language model that draws only on Ministry of Health guidelines. It went live in 15 districts in January 2026 through a call center, where agents such as nurses check the AI's recommendation before passing it on. So far 65\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10162/episode-10162.mp3",
+      "mp3_bytes": 8322865,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10162/impact-signal-10162.mp4",
+      "mp4_bytes": 41795527,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 520,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Amount: $85,000 salary for a 12-month, full-time placement inside a nonprofit",
+        "Deadline: February 28, 2027 (applications reviewed on a rolling basis; the cohort starts August 2027)",
+        "Eligibility: individuals 18 or older, at the start of their career, authorized to work in the US without employer sponsorship; no education requirement",
+        "Apply: [anthropic.com](https://anthropic.com/claude-corps/fellow)",
+        "Central and East Africa:** Drought across Burundi, DR Congo, Central African Republic, Cameroon, Djibouti, Ethiopia, Kenya, Somalia, Sudan and others; GDACS Orange alert, ongoing. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450).",
+        "Central America, the Caribbean, Mexico and the United States:** Drought; GDACS Orange alert, ongoing. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449).",
+        "Northern South America:** Drought across Aruba, Brazil, Colombia, French Guiana, Guyana, Panama, Suriname and Venezuela; GDACS Orange alert, ongoing. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877).",
+        "Europe:** Drought across Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria and many others; GDACS Orange alert, ongoing. Source: [gdacs.org](http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018332)."
+      ],
+      "youtube_id": "V3sgo3XxPuw",
+      "youtube_url": "https://www.youtube.com/watch?v=V3sgo3XxPuw"
     }
   ],
-  "lastEpisode": 10161,
-  "lastUpdated": "2026-12-14T13:30:53.370287+00:00",
-  "lastPublicEpisode": 10161,
+  "lastEpisode": 10162,
+  "lastUpdated": "2026-12-15T13:29:33.184906+00:00",
+  "lastPublicEpisode": 10162,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
