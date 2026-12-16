@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10163,
+  "nextEpisode": 10164,
   "episodes": [
     {
       "number": 1,
@@ -6799,10 +6799,43 @@
       ],
       "youtube_id": "V3sgo3XxPuw",
       "youtube_url": "https://www.youtube.com/watch?v=V3sgo3XxPuw"
+    },
+    {
+      "number": 10163,
+      "date": "2026-12-16",
+      "title": "Impact Signals #10163 \u2014 Audit faults half of sampled approvals in Medicare AI pilot",
+      "headline": "Audit faults half of sampled approvals in Medicare AI pilot",
+      "slug": "10163-audit-faults-half-of-sampled-approvals-in-medicare-ai-pilot",
+      "description": "Impact Signals #10163: Audit faults half of sampled approvals in Medicare AI pilot Medicare patients seeking a spinal steroid injection or knee arthroscopy in six US states now have the request screened by a technology company using AI before Medicare agrees to pay. The agency's first audit of that pilot found its sampled refusals almost always followed the coverage rules, while half of the sampled approvals did not. In Czechia, the national forecaster beat Google's flood model on the first two days of a four-country trial, and in Canada a veteran's disability claim can be approved from an AI summary but not refused on one alone. Today's signal is what each institution checked before relying on the tool, and what it left unmeasured. --- Top Stories **1. Medicare's First Audit of Its AI-Assisted Approval Pilot Backs 99 Percent of Sampled Refusals but Only Half of Sampled Approvals** The US Medicare agency on Monday, December 14, published a six-month report on WISeR, a pilot in six states in which technology companies use AI to help clinicians decide whether Medicare should cover 13 categories of outpatient services. The companies reviewed 184,889 authorization requests from January 5 to June 30, 2026, approving 84 percent and turning down 16 percent; a licensed clinician has to confirm any refusal. Independent clinical reviewers then checked a sample from the first three months, covering four groups of services, against Medicare's coverage rules. They judged 99 percent of 14\u2026",
+      "rss_description": "Impact Signals #10163: Audit faults half of sampled approvals in Medicare AI pilot Medicare patients seeking a spinal steroid injection or knee arthroscopy in six US states now have the request screened by a technology company using AI before Medicare agrees to pay. The agency's first audit of that pilot found its sampled refusals almost always followed the coverage rules, while half of the sampled approvals did not. In Czechia, the national forecaster beat Google's flood model on the first two days of a four-country trial, and in Canada a veteran's disability claim can be approved from an AI summary but not refused on one alone. Today's signal is what each institution checked before relying on the tool, and what it left unmeasured. --- Top Stories **1. Medicare's First Audit of Its AI-Assisted Approval Pilot Backs 99 Percent of Sampled Refusals but Only Half of Sampled Approvals** The US Medicare agency on Monday, December 14, published a six-month report on WISeR, a pilot in six states in which technology companies use AI to help clinicians decide whether Medicare should cover 13 categories of outpatient services. The companies reviewed 184,889 authorization requests from January 5 to June 30, 2026, approving 84 percent and turning down 16 percent; a licensed clinician has to confirm any refusal. Independent clinical reviewers then checked a sample from the first three months, covering four groups of services, against Medicare's coverage rules. They judged 99 percent of 14\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10163/episode-10163.mp3",
+      "mp3_bytes": 9649467,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10163/impact-signal-10163.mp4",
+      "mp4_bytes": 50175713,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 603,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Deadline: Sunday, December 20, 2026, 11:59 p.m. West Africa Time",
+        "Amount: not stated on the page",
+        "Eligibility: nonprofits and social enterprises scaling proven work in Africa",
+        "Apply: [actrustfoundation.org](https://actrustfoundation.org/grant_application)",
+        "Deadline: February 28, 2027 (rolling review)",
+        "Amount: $85,000 salary for a 12-month placement inside a nonprofit",
+        "Eligibility: individuals 18 or older, at the start of their career, authorized to work in the US without employer sponsorship",
+        "Apply: [anthropic.com](https://www.anthropic.com/claude-corps/fellow)"
+      ],
+      "youtube_id": "1y4PnmPfr_w",
+      "youtube_url": "https://www.youtube.com/watch?v=1y4PnmPfr_w"
     }
   ],
-  "lastEpisode": 10162,
-  "lastUpdated": "2026-12-15T13:29:33.184906+00:00",
-  "lastPublicEpisode": 10162,
+  "lastEpisode": 10163,
+  "lastUpdated": "2026-12-16T13:34:04.038400+00:00",
+  "lastPublicEpisode": 10163,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }

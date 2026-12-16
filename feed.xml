@@ -5,8 +5,16 @@
     <link>https://impactsignals.ai</link>
     <description>Daily intelligence on the social impact of AI — disaster response, humanitarian tech, and artificial intelligence for good. Website: impactsignals.ai</description>
     <item>
-      <title>#10162: Most calls in Ethiopia's AI health pilot got no guidance</title>
+      <title>#10163: Audit faults half of sampled approvals in Medicare AI pilot</title>
       <description />
+      <link>https://impactsignals.ai/episodes/10163-audit-faults-half-of-sampled-approvals-in-medicare-ai-pilot/</link>
+      <guid isPermaLink="false">impact-signal-10163</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10163/episode-10163.mp3" length="9649467" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>#10162: Most calls in Ethiopia's AI health pilot got no guidance</title>
+      <description>Impact Signals #10162: Most calls in Ethiopia's AI health pilot got no guidance A community health worker at an Ethiopian village post who phones for AI-backed advice and finds every agent busy has one choice left: refer the patient. That happened in more than 60 percent of calls to Last Mile Health's HEP Assist pilot, even though the advice, when it came, often changed the decision. In the United States, people who just lost a job may wait longer for benefits because Social Security cut its data links to state unemployment systems, while eight Seoul ambulance crews start testing AI that drafts reports and suggests hospitals. Today's signal is the missing link between a tool and the person who needs it: a free agent, a working connection, a warning that is actually sent, a record of what the AI said. --- Top Stories **1. Ethiopia's HEP Assist Pilot Changes Referral Decisions Both Ways, but More Than 60 Percent of Calls Get No Guidance** Last Mile Health, a nonprofit that works with Ethiopia's Ministry of Health, published pilot results on December 8 for HEP Assist, an AI tool that helps community health workers decide whether to treat a patient at the village health post or refer them to a clinic; iAfrica reported them on December 14. The tool uses a large language model that draws only on Ministry of Health guidelines. It went live in 15 districts in January 2026 through a call center, where agents such as nurses check the AI's recommendation before passing it on. So far 65…</description>
       <link>https://impactsignals.ai/episodes/10162-most-calls-in-ethiopia-s-ai-health-pilot-got-no-guidance/</link>
       <guid isPermaLink="false">impact-signal-10162</guid>
       <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
