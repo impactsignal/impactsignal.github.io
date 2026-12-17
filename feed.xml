@@ -5,8 +5,16 @@
     <link>https://impactsignals.ai</link>
     <description>Daily intelligence on the social impact of AI — disaster response, humanitarian tech, and artificial intelligence for good. Website: impactsignals.ai</description>
     <item>
-      <title>#10163: Audit faults half of sampled approvals in Medicare AI pilot</title>
+      <title>#10164: Google agrees to pay $1 billion over Gemini and children</title>
       <description />
+      <link>https://impactsignals.ai/episodes/10164-google-agrees-to-pay-1-billion-over-gemini-and-children/</link>
+      <guid isPermaLink="false">impact-signal-10164</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10164/episode-10164.mp3" length="8751691" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>#10163: Audit faults half of sampled approvals in Medicare AI pilot</title>
+      <description>Impact Signals #10163: Audit faults half of sampled approvals in Medicare AI pilot Medicare patients seeking a spinal steroid injection or knee arthroscopy in six US states now have the request screened by a technology company using AI before Medicare agrees to pay. The agency's first audit of that pilot found its sampled refusals almost always followed the coverage rules, while half of the sampled approvals did not. In Czechia, the national forecaster beat Google's flood model on the first two days of a four-country trial, and in Canada a veteran's disability claim can be approved from an AI summary but not refused on one alone. Today's signal is what each institution checked before relying on the tool, and what it left unmeasured. --- Top Stories **1. Medicare's First Audit of Its AI-Assisted Approval Pilot Backs 99 Percent of Sampled Refusals but Only Half of Sampled Approvals** The US Medicare agency on Monday, December 14, published a six-month report on WISeR, a pilot in six states in which technology companies use AI to help clinicians decide whether Medicare should cover 13 categories of outpatient services. The companies reviewed 184,889 authorization requests from January 5 to June 30, 2026, approving 84 percent and turning down 16 percent; a licensed clinician has to confirm any refusal. Independent clinical reviewers then checked a sample from the first three months, covering four groups of services, against Medicare's coverage rules. They judged 99 percent of 14…</description>
       <link>https://impactsignals.ai/episodes/10163-audit-faults-half-of-sampled-approvals-in-medicare-ai-pilot/</link>
       <guid isPermaLink="false">impact-signal-10163</guid>
       <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>

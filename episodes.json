@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10164,
+  "nextEpisode": 10165,
   "episodes": [
     {
       "number": 1,
@@ -6832,10 +6832,43 @@
       ],
       "youtube_id": "1y4PnmPfr_w",
       "youtube_url": "https://www.youtube.com/watch?v=1y4PnmPfr_w"
+    },
+    {
+      "number": 10164,
+      "date": "2026-12-17",
+      "title": "Impact Signals #10164 \u2014 Google agrees to pay $1 billion over Gemini and children",
+      "headline": "Google agrees to pay $1 billion over Gemini and children",
+      "slug": "10164-google-agrees-to-pay-1-billion-over-gemini-and-children",
+      "description": "Impact Signals #10164: Google agrees to pay $1 billion over Gemini and children More than 600,000 children had conversed with Google's Gemini chatbot through parent-supervised accounts by early September, according to a US complaint that says the company switched it on without properly getting their parents' consent. Google will pay $1 billion to settle without admitting or denying the charges, and a proposed court order would give schools and families a version of Search without the AI features. In South Korea, hospitals and pharmacies are turning away AI assistants that phone on behalf of patients, while a new $200 million health research program plans to put wireless sensors on about 11,000 newborns. Today's signal is who gets to say yes before AI enters a service. --- Top Stories **1. Google Agrees to Pay $1 Billion Over Turning Gemini On for Children Under 13, and a Proposed Order Would Require an AI-Free Search Option** The US Federal Trade Commission said on Wednesday, December 16, that Google will pay $1 billion to settle charges that it broke children's privacy law, which the agency calls the largest penalty ever obtained under the children's online privacy rule. The FTC alleges that Google turned Gemini on by default for children under 13 without adequately notifying parents and schools and getting their consent; Google neither admits nor denies the allegations. The complaint says Gemini had been switched on for about 4.7 million US children with parent-supervised\u2026",
+      "rss_description": "Impact Signals #10164: Google agrees to pay $1 billion over Gemini and children More than 600,000 children had conversed with Google's Gemini chatbot through parent-supervised accounts by early September, according to a US complaint that says the company switched it on without properly getting their parents' consent. Google will pay $1 billion to settle without admitting or denying the charges, and a proposed court order would give schools and families a version of Search without the AI features. In South Korea, hospitals and pharmacies are turning away AI assistants that phone on behalf of patients, while a new $200 million health research program plans to put wireless sensors on about 11,000 newborns. Today's signal is who gets to say yes before AI enters a service. --- Top Stories **1. Google Agrees to Pay $1 Billion Over Turning Gemini On for Children Under 13, and a Proposed Order Would Require an AI-Free Search Option** The US Federal Trade Commission said on Wednesday, December 16, that Google will pay $1 billion to settle charges that it broke children's privacy law, which the agency calls the largest penalty ever obtained under the children's online privacy rule. The FTC alleges that Google turned Gemini on by default for children under 13 without adequately notifying parents and schools and getting their consent; Google neither admits nor denies the allegations. The complaint says Gemini had been switched on for about 4.7 million US children with parent-supervised\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10164/episode-10164.mp3",
+      "mp3_bytes": 8751691,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10164/impact-signal-10164.mp4",
+      "mp4_bytes": 42368485,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 546,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Deadline: Sunday, December 20, 2026, 11:59 p.m. West Africa Time",
+        "Amount: not stated in the part of the page reviewed; funding lasts 6 to 12 months",
+        "Eligibility: legally registered African nonprofits and eligible social enterprises with at least 24 months of operation",
+        "Apply: [actrustfoundation.org](https://actrustfoundation.org/grant_application)",
+        "Deadline: February 28, 2027 (rolling review)",
+        "Amount: $85,000 salary for a 12-month placement inside a nonprofit",
+        "Eligibility: individuals 18 or older, at the start of their career, authorized to work in the US without employer sponsorship",
+        "Apply: [anthropic.com](https://www.anthropic.com/claude-corps/fellow)"
+      ],
+      "youtube_id": "fhf4l5oNLn8",
+      "youtube_url": "https://www.youtube.com/watch?v=fhf4l5oNLn8"
     }
   ],
-  "lastEpisode": 10163,
-  "lastUpdated": "2026-12-16T13:34:04.038400+00:00",
-  "lastPublicEpisode": 10163,
+  "lastEpisode": 10164,
+  "lastUpdated": "2026-12-17T13:33:20.183043+00:00",
+  "lastPublicEpisode": 10164,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
