@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10165,
+  "nextEpisode": 10166,
   "episodes": [
     {
       "number": 1,
@@ -6865,10 +6865,43 @@
       ],
       "youtube_id": "fhf4l5oNLn8",
       "youtube_url": "https://www.youtube.com/watch?v=fhf4l5oNLn8"
+    },
+    {
+      "number": 10165,
+      "date": "2026-12-18",
+      "title": "Impact Signals #10165 \u2014 Canada tells households to prepare for digital disruption",
+      "headline": "Canada tells households to prepare for digital disruption",
+      "slug": "10165-canada-tells-households-to-prepare-for-digital-disruption",
+      "description": "Impact Signals #10165: Canada tells households to prepare for digital disruption People who rely on medical devices at home are among those a new Canadian checklist asks families to plan for, in case banking, phones, power or health services fail. In Teesside, England, one doctors' practice says its AI receptionist ended 200 abandoned calls a day, while a local councillor says many residents cannot get past it and give up. Nursing leaders at Mayo Clinic and Mercy describe reworking AI tools that did not fit how nurses work, and the US Justice Department has confirmed a break-in at an older system built to alert its own staff in a crisis. Today's signal is what people are left with when the usual line fails, or when a machine answers it. --- Top Stories **1. Canada Publishes a Household Checklist for Digital Disruption and Says AI Is Accelerating the Threat** Canada's federal government on Tuesday, December 15, published a checklist to help households get through a loss of banking, communications, utilities or other essential services. The Canadian Centre for Cyber Security says such disruptions \"will probably become more frequent, more widespread, and more difficult to manage,\" and that artificial intelligence accelerates the threat. Much of the advice works on paper: printed contacts and medical information, a small amount of cash in small bills, agreed meeting places, set check-in times and supplies for at least 72 hours. It also suggests a family \"safe word\" to test urgen\u2026",
+      "rss_description": "Impact Signals #10165: Canada tells households to prepare for digital disruption People who rely on medical devices at home are among those a new Canadian checklist asks families to plan for, in case banking, phones, power or health services fail. In Teesside, England, one doctors' practice says its AI receptionist ended 200 abandoned calls a day, while a local councillor says many residents cannot get past it and give up. Nursing leaders at Mayo Clinic and Mercy describe reworking AI tools that did not fit how nurses work, and the US Justice Department has confirmed a break-in at an older system built to alert its own staff in a crisis. Today's signal is what people are left with when the usual line fails, or when a machine answers it. --- Top Stories **1. Canada Publishes a Household Checklist for Digital Disruption and Says AI Is Accelerating the Threat** Canada's federal government on Tuesday, December 15, published a checklist to help households get through a loss of banking, communications, utilities or other essential services. The Canadian Centre for Cyber Security says such disruptions \"will probably become more frequent, more widespread, and more difficult to manage,\" and that artificial intelligence accelerates the threat. Much of the advice works on paper: printed contacts and medical information, a small amount of cash in small bills, agreed meeting places, set check-in times and supplies for at least 72 hours. It also suggests a family \"safe word\" to test urgen\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10165/episode-10165.mp3",
+      "mp3_bytes": 8538114,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10165/impact-signal-10165.mp4",
+      "mp4_bytes": 42335750,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 533,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Deadline: Sunday, December 20, 2026, 11:59 p.m. West Africa Time",
+        "Amount: not stated in the part of the page reviewed; funding lasts 6 to 12 months",
+        "Eligibility: registered African nonprofits and eligible social enterprises with at least 24 months of operation",
+        "Apply: [actrustfoundation.org](https://actrustfoundation.org/grant_application)",
+        "Deadline: February 28, 2027 (rolling review)",
+        "Amount: $85,000 salary for a 12-month placement inside a nonprofit",
+        "Eligibility: individuals 18 or older, at the start of their career, with US work authorization",
+        "Apply: [anthropic.com](https://www.anthropic.com/claude-corps/fellow)"
+      ],
+      "youtube_id": "2bSGrJYDr_M",
+      "youtube_url": "https://www.youtube.com/watch?v=2bSGrJYDr_M"
     }
   ],
-  "lastEpisode": 10164,
-  "lastUpdated": "2026-12-17T13:33:20.183043+00:00",
-  "lastPublicEpisode": 10164,
+  "lastEpisode": 10165,
+  "lastUpdated": "2026-12-18T13:29:09.564021+00:00",
+  "lastPublicEpisode": 10165,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
