@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10166,
+  "nextEpisode": 10167,
   "episodes": [
     {
       "number": 1,
@@ -6898,10 +6898,43 @@
       ],
       "youtube_id": "2bSGrJYDr_M",
       "youtube_url": "https://www.youtube.com/watch?v=2bSGrJYDr_M"
+    },
+    {
+      "number": 10166,
+      "date": "2026-12-19",
+      "title": "Impact Signals #10166 \u2014 Tennessee uses AI to check Medicaid coverage letters",
+      "headline": "Tennessee uses AI to check Medicaid coverage letters",
+      "slug": "10166-tennessee-uses-ai-to-check-medicaid-coverage-letters",
+      "description": "Impact Signals #10166: Tennessee uses AI to check Medicaid coverage letters Danny Wright, who lives in the Nashville area, received two Medicaid notices that gave different dates for when coverage began. Tennessee now uses AI to look for errors in some of its letters before they are mailed, though the state says Wright's situation is outside what the tool reviews. In India, the Telangana High Court threw out a district official's land orders after concluding that one was prepared using AI, which the official denies, and England's health evaluator has backed two AI tools to help read prostate biopsies while a statistician questions how much detail has been published. Today's signal is who checks the machine's work, and how much of that checking the public can see. --- Top Stories **1. Tennessee's Medicaid Agency Uses AI to Check Coverage Letters and Will Not Name the Standards It Applies** TennCare, Tennessee's Medicaid program, has used an AI tool called NoticesIQ since May 2025 to look for errors in letters before they are mailed, KFF Health News reported on Friday, December 18. Some of those letters tell people whether they qualify for health coverage. The consulting firm Deloitte built the tool under its existing contract, and the state says it went fully live after extensive testing, without a pilot. The agency sends about 400,000 notices a month, and staff used to review about 5 percent by hand each day. Kimberly Hagan, TennCare's director of member services, told an Au\u2026",
+      "rss_description": "Impact Signals #10166: Tennessee uses AI to check Medicaid coverage letters Danny Wright, who lives in the Nashville area, received two Medicaid notices that gave different dates for when coverage began. Tennessee now uses AI to look for errors in some of its letters before they are mailed, though the state says Wright's situation is outside what the tool reviews. In India, the Telangana High Court threw out a district official's land orders after concluding that one was prepared using AI, which the official denies, and England's health evaluator has backed two AI tools to help read prostate biopsies while a statistician questions how much detail has been published. Today's signal is who checks the machine's work, and how much of that checking the public can see. --- Top Stories **1. Tennessee's Medicaid Agency Uses AI to Check Coverage Letters and Will Not Name the Standards It Applies** TennCare, Tennessee's Medicaid program, has used an AI tool called NoticesIQ since May 2025 to look for errors in letters before they are mailed, KFF Health News reported on Friday, December 18. Some of those letters tell people whether they qualify for health coverage. The consulting firm Deloitte built the tool under its existing contract, and the state says it went fully live after extensive testing, without a pilot. The agency sends about 400,000 notices a month, and staff used to review about 5 percent by hand each day. Kimberly Hagan, TennCare's director of member services, told an Au\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10166/episode-10166.mp3",
+      "mp3_bytes": 8183684,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10166/impact-signal-10166.mp4",
+      "mp4_bytes": 34693989,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 511,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Deadline: Sunday, December 20, 2026, 11:59 p.m. West Africa Time",
+        "Amount: not stated in the part of the page reviewed; funding lasts 6 to 12 months",
+        "Eligibility: registered African nonprofits and eligible social enterprises with at least 24 months of operation",
+        "Apply: [actrustfoundation.org](https://actrustfoundation.org/grant_application)",
+        "Deadline: January 21, 2027, for written comments",
+        "Location: online",
+        "Covers the draft guidance in story 4",
+        "Details: [nice.org.uk](https://www.nice.org.uk/guidance/indevelopment/gid-ta11958)"
+      ],
+      "youtube_id": "01EJRv602WA",
+      "youtube_url": "https://www.youtube.com/watch?v=01EJRv602WA"
     }
   ],
-  "lastEpisode": 10165,
-  "lastUpdated": "2026-12-18T13:29:09.564021+00:00",
-  "lastPublicEpisode": 10165,
+  "lastEpisode": 10166,
+  "lastUpdated": "2026-12-19T13:29:07.514686+00:00",
+  "lastPublicEpisode": 10166,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
