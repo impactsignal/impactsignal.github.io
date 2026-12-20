@@ -5,8 +5,16 @@
     <link>https://impactsignals.ai</link>
     <description>Daily intelligence on the social impact of AI — disaster response, humanitarian tech, and artificial intelligence for good. Website: impactsignals.ai</description>
     <item>
-      <title>#10166: Tennessee uses AI to check Medicaid coverage letters</title>
+      <title>#10167: UK tested age-guessing AI on 2.5 million immigration photos</title>
       <description />
+      <link>https://impactsignals.ai/episodes/10167-uk-tested-age-guessing-ai-on-2-5-million-immigration-photos/</link>
+      <guid isPermaLink="false">impact-signal-10167</guid>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10167/episode-10167.mp3" length="9456788" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>#10166: Tennessee uses AI to check Medicaid coverage letters</title>
+      <description>Impact Signals #10166: Tennessee uses AI to check Medicaid coverage letters Danny Wright, who lives in the Nashville area, received two Medicaid notices that gave different dates for when coverage began. Tennessee now uses AI to look for errors in some of its letters before they are mailed, though the state says Wright's situation is outside what the tool reviews. In India, the Telangana High Court threw out a district official's land orders after concluding that one was prepared using AI, which the official denies, and England's health evaluator has backed two AI tools to help read prostate biopsies while a statistician questions how much detail has been published. Today's signal is who checks the machine's work, and how much of that checking the public can see. --- Top Stories **1. Tennessee's Medicaid Agency Uses AI to Check Coverage Letters and Will Not Name the Standards It Applies** TennCare, Tennessee's Medicaid program, has used an AI tool called NoticesIQ since May 2025 to look for errors in letters before they are mailed, KFF Health News reported on Friday, December 18. Some of those letters tell people whether they qualify for health coverage. The consulting firm Deloitte built the tool under its existing contract, and the state says it went fully live after extensive testing, without a pilot. The agency sends about 400,000 notices a month, and staff used to review about 5 percent by hand each day. Kimberly Hagan, TennCare's director of member services, told an Au…</description>
       <link>https://impactsignals.ai/episodes/10166-tennessee-uses-ai-to-check-medicaid-coverage-letters/</link>
       <guid isPermaLink="false">impact-signal-10166</guid>
       <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>

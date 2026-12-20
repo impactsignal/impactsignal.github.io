@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10167,
+  "nextEpisode": 10168,
   "episodes": [
     {
       "number": 1,
@@ -6931,10 +6931,43 @@
       ],
       "youtube_id": "01EJRv602WA",
       "youtube_url": "https://www.youtube.com/watch?v=01EJRv602WA"
+    },
+    {
+      "number": 10167,
+      "date": "2026-12-20",
+      "title": "Impact Signals #10167 \u2014 UK tested age-guessing AI on 2.5 million immigration photos",
+      "headline": "UK tested age-guessing AI on 2.5 million immigration photos",
+      "slug": "10167-uk-tested-age-guessing-ai-on-2-5-million-immigration-photos",
+      "description": "Impact Signals #10167: UK tested age-guessing AI on 2.5 million immigration photos At least 755 children were wrongly identified as adults when they arrived in the UK in 2025, according to Home Office figures reported by the Helen Bamber Foundation. People made those decisions; the Home Office now plans to bring age-estimating AI to the border in 2027, and two rights groups are asking what legal power let it test the software on immigration photos. In California, nurses at 22 Kaiser Permanente sites plan to strike on Monday for the right to opt out of AI they believe is unsafe, and in Kisumu County, Kenya, a phone-based ultrasound has raised 3,774 pregnancy alerts, though the local report does not say how many women completed a referral. Today's signal is who gets a say before AI is used on them, and what happens after it gives an answer. --- Top Stories **1. UK Home Office Tested Age-Estimating AI on 2.5 Million Immigration Photos, and Rights Groups Threaten to Sue** The UK Home Office has told campaigners that it used 2.5 million images from its own immigration systems to test AI that estimates a person's age from a photo, the Guardian reported on Friday, December 18. The department said the images came \"from across different demographics.\" The legal group Foxglove says it is likely that hundreds of thousands of them show children; that is the group's estimate, and the government has not confirmed a number. Foxglove and the Humans for Rights Network have sent a legal lette\u2026",
+      "rss_description": "Impact Signals #10167: UK tested age-guessing AI on 2.5 million immigration photos At least 755 children were wrongly identified as adults when they arrived in the UK in 2025, according to Home Office figures reported by the Helen Bamber Foundation. People made those decisions; the Home Office now plans to bring age-estimating AI to the border in 2027, and two rights groups are asking what legal power let it test the software on immigration photos. In California, nurses at 22 Kaiser Permanente sites plan to strike on Monday for the right to opt out of AI they believe is unsafe, and in Kisumu County, Kenya, a phone-based ultrasound has raised 3,774 pregnancy alerts, though the local report does not say how many women completed a referral. Today's signal is who gets a say before AI is used on them, and what happens after it gives an answer. --- Top Stories **1. UK Home Office Tested Age-Estimating AI on 2.5 Million Immigration Photos, and Rights Groups Threaten to Sue** The UK Home Office has told campaigners that it used 2.5 million images from its own immigration systems to test AI that estimates a person's age from a photo, the Guardian reported on Friday, December 18. The department said the images came \"from across different demographics.\" The legal group Foxglove says it is likely that hundreds of thousands of them show children; that is the group's estimate, and the government has not confirmed a number. Foxglove and the Humans for Rights Network have sent a legal lette\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10167/episode-10167.mp3",
+      "mp3_bytes": 9456788,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10167/impact-signal-10167.mp4",
+      "mp4_bytes": 35195273,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 590,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Deadline: today, Sunday, December 20, 2026, 11:59 p.m. West Africa Time (2:59 p.m. Pacific)",
+        "Amount: not stated in the part of the page reviewed; funding lasts 6 to 12 months",
+        "Eligibility: registered African nonprofits and eligible social enterprises with at least 24 months of operation",
+        "Apply: [actrustfoundation.org](https://actrustfoundation.org/grant_application)",
+        "Deadline: January 21, 2027, for written comments",
+        "Location: online",
+        "Details: [nice.org.uk](https://www.nice.org.uk/guidance/indevelopment/gid-ta11958)",
+        "Deadline: February 28, 2027 (applications reviewed as they arrive)"
+      ],
+      "youtube_id": "s5tE_J4qSwc",
+      "youtube_url": "https://www.youtube.com/watch?v=s5tE_J4qSwc"
     }
   ],
-  "lastEpisode": 10166,
-  "lastUpdated": "2026-12-19T13:29:07.514686+00:00",
-  "lastPublicEpisode": 10166,
+  "lastEpisode": 10167,
+  "lastUpdated": "2026-12-20T13:35:09.690982+00:00",
+  "lastPublicEpisode": 10167,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
