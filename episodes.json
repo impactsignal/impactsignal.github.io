@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10168,
+  "nextEpisode": 10169,
   "episodes": [
     {
       "number": 1,
@@ -6964,10 +6964,43 @@
       ],
       "youtube_id": "s5tE_J4qSwc",
       "youtube_url": "https://www.youtube.com/watch?v=s5tE_J4qSwc"
+    },
+    {
+      "number": 10168,
+      "date": "2026-12-21",
+      "title": "Impact Signals #10168 \u2014 US housing groups owe records to AI-aided system by Feb. 1",
+      "headline": "US housing groups owe records to AI-aided system by Feb. 1",
+      "slug": "10168-us-housing-groups-owe-records-to-ai-aided-system-by-feb-1",
+      "description": "Impact Signals #10168: US housing groups owe records to AI-aided system by Feb. 1 Staff at US homelessness, public housing and housing counseling groups will have to send invoices and payroll records to the federal housing department every quarter, and most will file in both a new portal and the older systems. The department, HUD, says AI-supported processes will help identify possible fraud, waste and abuse; it has not published how often the AI flags spending that turns out to be fine. In India, a phone app has screened more than 80,000 people for signs of oral cancer, and in Atlanta, an Emory University-led study found that loneliness in doctors' notes improved suicide-risk prediction, though only about 5 percent of the people flagged at a strict setting had an event recorded. Today's signal is what happens after the AI raises a flag, and who checks it. --- Top Stories **1. US Housing and Homelessness Groups Get a February 1 Deadline to Send Spending Records to an AI-Assisted Federal System** The US Department of Housing and Urban Development (HUD) opened a new grants portal to all its funding recipients on Monday, December 14. The first records are due February 1, 2027, and cover spending from October 1 through December 31; after that, documents such as invoices and payroll records are due every quarter. Covered programs include homelessness aid, public housing, fair housing, housing counseling and community development grants, but an individual award is covered only if\u2026",
+      "rss_description": "Impact Signals #10168: US housing groups owe records to AI-aided system by Feb. 1 Staff at US homelessness, public housing and housing counseling groups will have to send invoices and payroll records to the federal housing department every quarter, and most will file in both a new portal and the older systems. The department, HUD, says AI-supported processes will help identify possible fraud, waste and abuse; it has not published how often the AI flags spending that turns out to be fine. In India, a phone app has screened more than 80,000 people for signs of oral cancer, and in Atlanta, an Emory University-led study found that loneliness in doctors' notes improved suicide-risk prediction, though only about 5 percent of the people flagged at a strict setting had an event recorded. Today's signal is what happens after the AI raises a flag, and who checks it. --- Top Stories **1. US Housing and Homelessness Groups Get a February 1 Deadline to Send Spending Records to an AI-Assisted Federal System** The US Department of Housing and Urban Development (HUD) opened a new grants portal to all its funding recipients on Monday, December 14. The first records are due February 1, 2027, and cover spending from October 1 through December 31; after that, documents such as invoices and payroll records are due every quarter. Covered programs include homelessness aid, public housing, fair housing, housing counseling and community development grants, but an individual award is covered only if\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10168/episode-10168.mp3",
+      "mp3_bytes": 8048266,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10168/impact-signal-10168.mp4",
+      "mp4_bytes": 31669451,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 502,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Deadline: January 4, 2027, for written comments, per the National Low Income Housing Coalition",
+        "Location: online",
+        "Details: [govinfo.gov](https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24516.htm)",
+        "Deadline: January 21, 2027, for written comments, per pharmaphorum; the date was not shown on the NICE page checked today",
+        "Location: online",
+        "Details: [nice.org.uk](https://www.nice.org.uk/guidance/indevelopment/gid-ta11958)",
+        "Deadline: February 28, 2027 (applications reviewed as they arrive)",
+        "Amount: $85,000 salary for a 12-month placement inside a nonprofit"
+      ],
+      "youtube_id": "wzOh7k1_UHY",
+      "youtube_url": "https://www.youtube.com/watch?v=wzOh7k1_UHY"
     }
   ],
-  "lastEpisode": 10167,
-  "lastUpdated": "2026-12-20T13:35:09.690982+00:00",
-  "lastPublicEpisode": 10167,
+  "lastEpisode": 10168,
+  "lastUpdated": "2026-12-21T13:30:14.100123+00:00",
+  "lastPublicEpisode": 10168,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
