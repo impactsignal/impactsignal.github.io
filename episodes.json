@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10169,
+  "nextEpisode": 10170,
   "episodes": [
     {
       "number": 1,
@@ -6997,10 +6997,43 @@
       ],
       "youtube_id": "wzOh7k1_UHY",
       "youtube_url": "https://www.youtube.com/watch?v=wzOh7k1_UHY"
+    },
+    {
+      "number": 10169,
+      "date": "2026-12-22",
+      "title": "Impact Signals #10169 \u2014 South Korea will spend 8 billion won so emergency texts reach only phones inside a danger zone, and is building an AI platform to forecast flooding in underground spaces and small streams",
+      "headline": "South Korea will spend 8 billion won so emergency texts reach only phones inside a danger zone, and is building an AI platform to forecast flooding in underground spaces and small streams",
+      "slug": "10169-south-korea-will-spend-8-billion-won-so-emergency-texts-reach-only-phones-inside-a-d",
+      "description": "Impact Signals #10169: South Korea will spend 8 billion won so emergency texts reach only phones inside a danger zone, and is building an AI platform to forecast flooding in underground spaces and small streams Today: South Korea will spend 8 billion won so emergency texts reach only phones inside a danger zone, and is building an AI platform to forecast flooding in underground spaces and small streams; NEW: Kansas declares a disaster over its unemployment system, says an AI agent took personal data, and warns anyone who filed a claim since July 2018; DEVELOPING (announced Friday, December 18): Texas offers rural health networks $37.5 million for AI paperwork tools and telehealth, with applications due February 2. --- Top Stories **1. South Korea will spend 8 billion won so emergency texts reach only phones inside a danger zone, and is building an AI platform to forecast flooding in underground spaces and small streams** Source URL: [en.yna.co.kr](https://en.yna.co.kr/view/AEN20261222004000315) South Korea's Ministry of the Interior and Safety announced its 2027 safety programs today, Tuesday, December 22, and three of them put AI, drones and maps at the center of disaster response, Yonhap and The Asia Business Daily reported. The first is a change to how emergency text alerts are sent. Korea's alerts have mainly gone out by administrative district, so everyone in a town or neighborhood gets the same message. The ministry will build what it calls a disaster alert geofencing\u2026",
+      "rss_description": "Impact Signals #10169: South Korea will spend 8 billion won so emergency texts reach only phones inside a danger zone, and is building an AI platform to forecast flooding in underground spaces and small streams Today: South Korea will spend 8 billion won so emergency texts reach only phones inside a danger zone, and is building an AI platform to forecast flooding in underground spaces and small streams; NEW: Kansas declares a disaster over its unemployment system, says an AI agent took personal data, and warns anyone who filed a claim since July 2018; DEVELOPING (announced Friday, December 18): Texas offers rural health networks $37.5 million for AI paperwork tools and telehealth, with applications due February 2. --- Top Stories **1. South Korea will spend 8 billion won so emergency texts reach only phones inside a danger zone, and is building an AI platform to forecast flooding in underground spaces and small streams** Source URL: [en.yna.co.kr](https://en.yna.co.kr/view/AEN20261222004000315) South Korea's Ministry of the Interior and Safety announced its 2027 safety programs today, Tuesday, December 22, and three of them put AI, drones and maps at the center of disaster response, Yonhap and The Asia Business Daily reported. The first is a change to how emergency text alerts are sent. Korea's alerts have mainly gone out by administrative district, so everyone in a town or neighborhood gets the same message. The ministry will build what it calls a disaster alert geofencing\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10169/episode-10169.mp3",
+      "mp3_bytes": 7681297,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10169/impact-signal-10169.mp4",
+      "mp4_bytes": 36689564,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 480,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "January 1, 2027 (per StateScoop)",
+        "Deadline: not applicable",
+        "Location: United States",
+        "Register: [statescoop.com](https://statescoop.com/flock-to-delete-years-of-police-surveillance-audit-logs-raising-concerns-over-accountability/)",
+        "closes January 4, 2027 (per the National Low Income Housing Coalition)",
+        "Deadline: none; written comments",
+        "Location: online",
+        "Register: [govinfo.gov](https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24516.htm)"
+      ],
+      "youtube_id": "XxFglO1JvvQ",
+      "youtube_url": "https://www.youtube.com/watch?v=XxFglO1JvvQ"
     }
   ],
-  "lastEpisode": 10168,
-  "lastUpdated": "2026-12-21T13:30:14.100123+00:00",
-  "lastPublicEpisode": 10168,
+  "lastEpisode": 10169,
+  "lastUpdated": "2026-12-22T13:34:05.315140+00:00",
+  "lastPublicEpisode": 10169,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
