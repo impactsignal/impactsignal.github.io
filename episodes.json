@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10170,
+  "nextEpisode": 10171,
   "episodes": [
     {
       "number": 1,
@@ -7030,10 +7030,43 @@
       ],
       "youtube_id": "XxFglO1JvvQ",
       "youtube_url": "https://www.youtube.com/watch?v=XxFglO1JvvQ"
+    },
+    {
+      "number": 10170,
+      "date": "2026-12-23",
+      "title": "Impact Signals #10170 \u2014 Teen tests AI sneaker-wave camera near Half Moon Bay",
+      "headline": "Teen tests AI sneaker-wave camera near Half Moon Bay",
+      "slug": "10170-teen-tests-ai-sneaker-wave-camera-near-half-moon-bay",
+      "description": "Impact Signals #10170: Teen tests AI sneaker-wave camera near Half Moon Bay Beachgoers at two test sites near Half Moon Bay are the first people a 17-year-old's AI camera is built to warn, with king tides due back on a coast where sneaker waves killed two young women in June. In Malaysia, the Forest Department Sarawak has switched on an AI fire-detection network in Kuala Baram, where crews fought more than 500 wildfires across the state this spring, and South Korea's disease agency has written an AI engine into its plan to make vaccines within 100 to 200 days of the next pandemic. Today's signal: warnings that start small and local, each still waiting on the numbers that would show whether it works. --- Top Stories **1. A Cupertino teen is testing an AI sneaker-wave camera on two beaches near Half Moon Bay** Roshan Saxena, a 17-year-old student at Monta Vista High School in Cupertino, California, has built Shoresense, a camera paired with a small computer that uses AI to watch water conditions and track people in and near the surf, NBC Bay Area reported on December 23. When it detects a sneaker wave or other hazardous conditions, it is designed to play a prerecorded warning on the beach and alert lifeguards. The system is being tested at two locations near Half Moon Bay on the San Mateo County coast. Saxena began the project after his friend Arunay Pruthi, 12, was swept away by a sneaker wave at Cowell Ranch State Beach in 2021; in June this year, two young women died after\u2026",
+      "rss_description": "Impact Signals #10170: Teen tests AI sneaker-wave camera near Half Moon Bay Beachgoers at two test sites near Half Moon Bay are the first people a 17-year-old's AI camera is built to warn, with king tides due back on a coast where sneaker waves killed two young women in June. In Malaysia, the Forest Department Sarawak has switched on an AI fire-detection network in Kuala Baram, where crews fought more than 500 wildfires across the state this spring, and South Korea's disease agency has written an AI engine into its plan to make vaccines within 100 to 200 days of the next pandemic. Today's signal: warnings that start small and local, each still waiting on the numbers that would show whether it works. --- Top Stories **1. A Cupertino teen is testing an AI sneaker-wave camera on two beaches near Half Moon Bay** Roshan Saxena, a 17-year-old student at Monta Vista High School in Cupertino, California, has built Shoresense, a camera paired with a small computer that uses AI to watch water conditions and track people in and near the surf, NBC Bay Area reported on December 23. When it detects a sneaker wave or other hazardous conditions, it is designed to play a prerecorded warning on the beach and alert lifeguards. The system is being tested at two locations near Half Moon Bay on the San Mateo County coast. Saxena began the project after his friend Arunay Pruthi, 12, was swept away by a sneaker wave at Cowell Ranch State Beach in 2021; in June this year, two young women died after\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10170/episode-10170.mp3",
+      "mp3_bytes": 7021758,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10170/impact-signal-10170.mp4",
+      "mp4_bytes": 28670963,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 438,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "January 1, 2027",
+        "Flock Safety will delete pre-2025 police surveillance audit logs; departments must export records before this date, per StateScoop",
+        "Location: United States",
+        "Details: [statescoop.com](https://statescoop.com/flock-to-delete-years-of-police-surveillance-audit-logs-raising-concerns-over-accountability/)",
+        "Deadline: January 4, 2027 (per the National Low Income Housing Coalition)",
+        "Location: online, written comments",
+        "Register: [govinfo.gov](https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24516.htm)",
+        "Deadline: January 21, 2027 (per pharmaphorum; closing date not confirmed at NICE)"
+      ],
+      "youtube_id": "04s1MNd9Tvg",
+      "youtube_url": "https://www.youtube.com/watch?v=04s1MNd9Tvg"
     }
   ],
-  "lastEpisode": 10169,
-  "lastUpdated": "2026-12-22T13:34:05.315140+00:00",
-  "lastPublicEpisode": 10169,
+  "lastEpisode": 10170,
+  "lastUpdated": "2026-12-23T13:39:34.179818+00:00",
+  "lastPublicEpisode": 10170,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
