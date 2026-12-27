@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10172,
+  "nextEpisode": 10173,
   "episodes": [
     {
       "number": 1,
@@ -7096,10 +7096,43 @@
       ],
       "youtube_id": "1yo4J0AAHV8",
       "youtube_url": "https://www.youtube.com/watch?v=1yo4J0AAHV8"
+    },
+    {
+      "number": 10172,
+      "date": "2026-12-27",
+      "title": "Impact Signals #10172 \u2014 Missouri to start Medicaid work checks with new AI tools",
+      "headline": "Missouri to start Medicaid work checks with new AI tools",
+      "slug": "10172-missouri-to-start-medicaid-work-checks-with-new-ai-tools",
+      "description": "Impact Signals #10172: Missouri to start Medicaid work checks with new AI tools Adults aged 19 to 64 on Missouri's Medicaid expansion must show $580 of income or 80 hours of work, school, caregiving or volunteering a month from Friday, January 1, through a benefits portal that opened on December 21 and did not carry over their old profiles. In Maryland, Montgomery County Public Schools is taking bids on AI weapons detection for 26 high schools while the findings of its three-school trial remain unpublished, FOX 5 DC reports. Penang says the AI stage of its landslide system is still ahead, and a South Korean brokerage has released 115 accessibility fixes as a free guide. In each case the deadline or the purchase arrives before the evidence does. --- Top Stories **1. Missouri to start Medicaid work checks on January 1 with a new portal, a chatbot and document-reading AI** The Beacon, a nonprofit newsroom in Kansas City, reported on Wednesday, December 23, that hundreds of thousands of Missourians covered through the state's Medicaid expansion must show at least $580 of income or 80 hours a month of work, school, caregiving or volunteering from Friday, January 1, 2027, under the federal law H.R. 1, with income now checked twice a year instead of once. Exemptions include people who are disabled, pregnant or postpartum, and parents of children under 14. To handle the checking, the Department of Social Services (DSS) launched a new portal, DSS Connect, on December 21, eleven days\u2026",
+      "rss_description": "Impact Signals #10172: Missouri to start Medicaid work checks with new AI tools Adults aged 19 to 64 on Missouri's Medicaid expansion must show $580 of income or 80 hours of work, school, caregiving or volunteering a month from Friday, January 1, through a benefits portal that opened on December 21 and did not carry over their old profiles. In Maryland, Montgomery County Public Schools is taking bids on AI weapons detection for 26 high schools while the findings of its three-school trial remain unpublished, FOX 5 DC reports. Penang says the AI stage of its landslide system is still ahead, and a South Korean brokerage has released 115 accessibility fixes as a free guide. In each case the deadline or the purchase arrives before the evidence does. --- Top Stories **1. Missouri to start Medicaid work checks on January 1 with a new portal, a chatbot and document-reading AI** The Beacon, a nonprofit newsroom in Kansas City, reported on Wednesday, December 23, that hundreds of thousands of Missourians covered through the state's Medicaid expansion must show at least $580 of income or 80 hours a month of work, school, caregiving or volunteering from Friday, January 1, 2027, under the federal law H.R. 1, with income now checked twice a year instead of once. Exemptions include people who are disabled, pregnant or postpartum, and parents of children under 14. To handle the checking, the Department of Social Services (DSS) launched a new portal, DSS Connect, on December 21, eleven days\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10172/episode-10172.mp3",
+      "mp3_bytes": 9569637,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10172/impact-signal-10172.mp4",
+      "mp4_bytes": 45895589,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 598,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Friday, January 1, 2027 (per WEIS Radio)",
+        "Location: Georgia, United States",
+        "Requires human review before AI-assisted insurance denials",
+        "Source: [weisradio.com](https://weisradio.com/2026/12/23/georgia-health-insurance-laws-ai-ambulance-costs/)",
+        "January 1, 2027 (per StateScoop)",
+        "Location: United States",
+        "Source: [statescoop.com](https://statescoop.com/flock-to-delete-years-of-police-surveillance-audit-logs-raising-concerns-over-accountability/)",
+        "Closes January 4, 2027 (per the National Low Income Housing Coalition)"
+      ],
+      "youtube_id": "4zWsOLYiqwE",
+      "youtube_url": "https://www.youtube.com/watch?v=4zWsOLYiqwE"
     }
   ],
-  "lastEpisode": 10171,
-  "lastUpdated": "2026-12-26T13:36:12.473289+00:00",
-  "lastPublicEpisode": 10171,
+  "lastEpisode": 10172,
+  "lastUpdated": "2026-12-27T13:40:47.440434+00:00",
+  "lastPublicEpisode": 10172,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
