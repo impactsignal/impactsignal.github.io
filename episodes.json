@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10173,
+  "nextEpisode": 10174,
   "episodes": [
     {
       "number": 1,
@@ -7129,10 +7129,43 @@
       ],
       "youtube_id": "4zWsOLYiqwE",
       "youtube_url": "https://www.youtube.com/watch?v=4zWsOLYiqwE"
+    },
+    {
+      "number": 10173,
+      "date": "2026-12-28",
+      "title": "Impact Signals #10173 \u2014 Colorado's AI decision law starts Friday with final rules published December 25, but the attorney general says it does not cover government agencies or public schools as written, and he will not enforce it for three months",
+      "headline": "Colorado's AI decision law starts Friday with final rules published December 25, but the attorney general says it does not cover government agencies or public schools as written, and he will not enforce it for three months",
+      "slug": "10173-colorado-s-ai-decision-law-starts-friday-with-final-rules-published-december-25-but",
+      "description": "Impact Signals #10173: Colorado's AI decision law starts Friday with final rules published December 25, but the attorney general says it does not cover government agencies or public schools as written, and he will not enforce it for three months Today: Colorado's AI decision law starts Friday with final rules published December 25, but the attorney general says it does not cover government agencies or public schools as written, and he will not enforce it for three months; A Toronto children's hospital says its home-built AI warns at 10 a.m. that the emergency room will be full by 2 p.m., and credits it with stays up to 120 minutes shorter; the doctor making the claim also runs one of the AI companies involved; California rewrites how state agencies must risk-rate generative AI: five factors, three sign-offs, and low-risk assessments no longer sent to the state technology office. --- Top Stories **1. Colorado's AI decision law starts Friday with final rules published December 25, but the attorney general says it does not cover government agencies or public schools as written, and he will not enforce it for three months** Source URL: [coloradoan.com](https://www.coloradoan.com/story/news/local/colorado/2026/12/26/colorado-new-laws-january-1-2027/93332620007/) On Friday, January 1, 2027, Colorado's Automated Decision-Making Technology Act, Senate Bill 26-189, begins to apply. The Coloradoan and KOAA News5 both list it among the state laws starting that day. It covers software t\u2026",
+      "rss_description": "Impact Signals #10173: Colorado's AI decision law starts Friday with final rules published December 25, but the attorney general says it does not cover government agencies or public schools as written, and he will not enforce it for three months Today: Colorado's AI decision law starts Friday with final rules published December 25, but the attorney general says it does not cover government agencies or public schools as written, and he will not enforce it for three months; A Toronto children's hospital says its home-built AI warns at 10 a.m. that the emergency room will be full by 2 p.m., and credits it with stays up to 120 minutes shorter; the doctor making the claim also runs one of the AI companies involved; California rewrites how state agencies must risk-rate generative AI: five factors, three sign-offs, and low-risk assessments no longer sent to the state technology office. --- Top Stories **1. Colorado's AI decision law starts Friday with final rules published December 25, but the attorney general says it does not cover government agencies or public schools as written, and he will not enforce it for three months** Source URL: [coloradoan.com](https://www.coloradoan.com/story/news/local/colorado/2026/12/26/colorado-new-laws-january-1-2027/93332620007/) On Friday, January 1, 2027, Colorado's Automated Decision-Making Technology Act, Senate Bill 26-189, begins to apply. The Coloradoan and KOAA News5 both list it among the state laws starting that day. It covers software t\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10173/episode-10173.mp3",
+      "mp3_bytes": 11090173,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10173/impact-signal-10173.mp4",
+      "mp4_bytes": 51164859,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 693,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Friday, January 1, 2027 (per The Coloradoan and KOAA News5)",
+        "Deadline: not applicable",
+        "Location: Colorado, United States",
+        "Register: [koaa.com](https://www.koaa.com/news/capitol-watch/new-year-new-laws-7-colorado-laws-that-will-take-effect-the-first-day-of-2027)",
+        "January 14, 2027 (per the attorney general's letter of December 11)",
+        "Deadline: not applicable",
+        "Location: Colorado, United States",
+        "Register: [coag.gov](https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf)"
+      ],
+      "youtube_id": "YNes275jHKM",
+      "youtube_url": "https://www.youtube.com/watch?v=YNes275jHKM"
     }
   ],
-  "lastEpisode": 10172,
-  "lastUpdated": "2026-12-27T13:40:47.440434+00:00",
-  "lastPublicEpisode": 10172,
+  "lastEpisode": 10173,
+  "lastUpdated": "2026-12-28T13:37:26.135355+00:00",
+  "lastPublicEpisode": 10173,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
