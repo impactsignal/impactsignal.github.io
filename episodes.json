@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10174,
+  "nextEpisode": 10175,
   "episodes": [
     {
       "number": 1,
@@ -7162,10 +7162,43 @@
       ],
       "youtube_id": "YNes275jHKM",
       "youtube_url": "https://www.youtube.com/watch?v=YNes275jHKM"
+    },
+    {
+      "number": 10174,
+      "date": "2026-12-29",
+      "title": "Impact Signals #10174 \u2014 Wyoming declares emergency after four cyberattacks",
+      "headline": "Wyoming declares emergency after four cyberattacks",
+      "slug": "10174-wyoming-declares-emergency-after-four-cyberattacks",
+      "description": "Impact Signals #10174: Wyoming declares emergency after four cyberattacks People in Wyoming with a business filing or lien due this week are being told to mail or hand-deliver the paperwork to the Secretary of State's office and keep proof of delivery, because the state's online systems are down. Governor Mark Gordon declared a state of emergency on Monday, December 28, after four cyberattacks in three weeks, and confirmed for the first time that personal information belonging to state employees and members of the public was taken. In California, two laws that start Friday, January 1, put duties on the hospitals and software makers behind clinical AI, while Hong Kong reports two measured results from its first government AI projects and Olongapo City in the Philippines signs for a disaster monitoring system that is not yet installed. The thread through all four is what a public service does once it depends on software: who stays in charge, what gets measured, and what happens on the day the system is the problem. --- Top Stories **1. Wyoming declares an emergency after four December cyberattacks and confirms personal data was taken** Governor Mark Gordon signed Executive Order 2026-0013 on Monday, December 28, after what the order describes as four cybersecurity incidents on or about December 8, 9, 20 and 25, per WyoFile and Cowboy State Daily. On December 8 the state's financial system vendor, CGI, took systems offline after detecting suspicious activity, which delayed paym\u2026",
+      "rss_description": "Impact Signals #10174: Wyoming declares emergency after four cyberattacks People in Wyoming with a business filing or lien due this week are being told to mail or hand-deliver the paperwork to the Secretary of State's office and keep proof of delivery, because the state's online systems are down. Governor Mark Gordon declared a state of emergency on Monday, December 28, after four cyberattacks in three weeks, and confirmed for the first time that personal information belonging to state employees and members of the public was taken. In California, two laws that start Friday, January 1, put duties on the hospitals and software makers behind clinical AI, while Hong Kong reports two measured results from its first government AI projects and Olongapo City in the Philippines signs for a disaster monitoring system that is not yet installed. The thread through all four is what a public service does once it depends on software: who stays in charge, what gets measured, and what happens on the day the system is the problem. --- Top Stories **1. Wyoming declares an emergency after four December cyberattacks and confirms personal data was taken** Governor Mark Gordon signed Executive Order 2026-0013 on Monday, December 28, after what the order describes as four cybersecurity incidents on or about December 8, 9, 20 and 25, per WyoFile and Cowboy State Daily. On December 8 the state's financial system vendor, CGI, took systems offline after detecting suspicious activity, which delayed paym\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10174/episode-10174.mp3",
+      "mp3_bytes": 11159554,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10174/impact-signal-10174.mp4",
+      "mp4_bytes": 48552703,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 697,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Friday, January 1, 2027, per The Sacramento Bee",
+        "Location: California, United States",
+        "SB 867, SB 1159 and AB 853 begin the same day",
+        "Source: [sacbee.com](https://www.sacbee.com/news/politics-government/capitol-alert/article318674867.html)",
+        "Deadline: January 4, 2027, per the National Low Income Housing Coalition",
+        "Location: online, written comments",
+        "Notice: [govinfo.gov](https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24516.htm)",
+        "January 12, 2027, per WyoFile and Cowboy State Daily; Governor-elect Eric Barlow is due to be sworn in Monday, January 4"
+      ],
+      "youtube_id": "9Ymy_oQPKiU",
+      "youtube_url": "https://www.youtube.com/watch?v=9Ymy_oQPKiU"
     }
   ],
-  "lastEpisode": 10173,
-  "lastUpdated": "2026-12-28T13:37:26.135355+00:00",
-  "lastPublicEpisode": 10173,
+  "lastEpisode": 10174,
+  "lastUpdated": "2026-12-29T13:35:42.911471+00:00",
+  "lastPublicEpisode": 10174,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
