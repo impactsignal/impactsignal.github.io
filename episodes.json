@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10175,
+  "nextEpisode": 10176,
   "episodes": [
     {
       "number": 1,
@@ -7195,10 +7195,43 @@
       ],
       "youtube_id": "9Ymy_oQPKiU",
       "youtube_url": "https://www.youtube.com/watch?v=9Ymy_oQPKiU"
+    },
+    {
+      "number": 10175,
+      "date": "2026-12-30",
+      "title": "Impact Signals #10175 \u2014 South Korea issues rules letting staff hang up on AI calls",
+      "headline": "South Korea issues rules letting staff hang up on AI calls",
+      "slug": "10175-south-korea-issues-rules-letting-staff-hang-up-on-ai-calls",
+      "description": "Impact Signals #10175: South Korea issues rules letting staff hang up on AI calls A worker at a South Korean public call center who ends a call from an AI assistant will have that call left out of their performance evaluation, along with any complaint that arises from the AI's own errors, under emergency guidelines five agencies issued on Wednesday, December 30. In India, a parliamentary committee reported that a government-funded project for AI glasses that read Hindi aloud to blind people produced a Telegram bot and no glasses. The OpenAI Foundation says it has signed more than $1 billion in grant agreements while the last payout figure on record is nearly $200 million, and Merseyside Police in England may put an AI voice on its non-emergency line with the route to a human still undescribed. The thread through all four is what happens after the announcement: who answers the call, what was delivered, and how much has been paid. --- Top Stories **1. South Korea writes emergency rules for AI assistants that phone government offices: staff may hang up after three calls on the same matter and cannot be penalized for it** South Korea on Wednesday, December 30, issued what it calls emergency guidelines for phone calls that AI assistants place to public offices on a person's behalf. Yonhap reports that the ministries of the interior, labor and science issued them with other agencies; The Korea Herald counts five agencies in all, and SBS News names the Personal Information Protecti\u2026",
+      "rss_description": "Impact Signals #10175: South Korea issues rules letting staff hang up on AI calls A worker at a South Korean public call center who ends a call from an AI assistant will have that call left out of their performance evaluation, along with any complaint that arises from the AI's own errors, under emergency guidelines five agencies issued on Wednesday, December 30. In India, a parliamentary committee reported that a government-funded project for AI glasses that read Hindi aloud to blind people produced a Telegram bot and no glasses. The OpenAI Foundation says it has signed more than $1 billion in grant agreements while the last payout figure on record is nearly $200 million, and Merseyside Police in England may put an AI voice on its non-emergency line with the route to a human still undescribed. The thread through all four is what happens after the announcement: who answers the call, what was delivered, and how much has been paid. --- Top Stories **1. South Korea writes emergency rules for AI assistants that phone government offices: staff may hang up after three calls on the same matter and cannot be penalized for it** South Korea on Wednesday, December 30, issued what it calls emergency guidelines for phone calls that AI assistants place to public offices on a person's behalf. Yonhap reports that the ministries of the interior, labor and science issued them with other agencies; The Korea Herald counts five agencies in all, and SBS News names the Personal Information Protecti\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10175/episode-10175.mp3",
+      "mp3_bytes": 13235975,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10175/impact-signal-10175.mp4",
+      "mp4_bytes": 52690443,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 827,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Friday, January 1, 2027, per The Sacramento Bee",
+        "Location: California, United States",
+        "SB 867, SB 1159 and AB 853 begin the same day",
+        "Source: [sacbee.com](https://www.sacbee.com/news/politics-government/capitol-alert/article318674867.html)",
+        "By early January 2027, per The Korea Herald; no exact day given",
+        "Location: South Korea",
+        "The rules let public call center staff end calls from AI assistants on stated grounds",
+        "Source: [koreaherald.com](https://www.koreaherald.com/article/10984488)"
+      ],
+      "youtube_id": "BZaBS8LuYjg",
+      "youtube_url": "https://www.youtube.com/watch?v=BZaBS8LuYjg"
     }
   ],
-  "lastEpisode": 10174,
-  "lastUpdated": "2026-12-29T13:35:42.911471+00:00",
-  "lastPublicEpisode": 10174,
+  "lastEpisode": 10175,
+  "lastUpdated": "2026-12-30T13:38:59.763416+00:00",
+  "lastPublicEpisode": 10175,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
