@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10176,
+  "nextEpisode": 10177,
   "episodes": [
     {
       "number": 1,
@@ -7228,10 +7228,41 @@
       ],
       "youtube_id": "BZaBS8LuYjg",
       "youtube_url": "https://www.youtube.com/watch?v=BZaBS8LuYjg"
+    },
+    {
+      "number": 10176,
+      "date": "2026-12-31",
+      "title": "Impact Signals #10176 \u2014 Two US patients billed after AI scribes noted small talk",
+      "headline": "Two US patients billed after AI scribes noted small talk",
+      "slug": "10176-two-us-patients-billed-after-ai-scribes-noted-small-talk",
+      "description": "Impact Signals #10176: Two US patients billed after AI scribes noted small talk Camila Francolin told her doctor at a free annual checkup that she and her husband were trying to conceive, and weeks later she owed more than $700 for a visit an AI note-taker had documented in full. KFF Health News reports a second patient was charged $324 after mentioning a sneeze, while a study of 1.2 million visits at UCSF Health estimates about $3,044 more billed per doctor per year among scribe users without saying why. In Abu Dhabi, the health department says its command center now picks a hospital for an emergency patient in two minutes, down from 20, on its own unaudited figures. In Nepal, four months after a glacier collapse killed nearly 1,500 people, the disaster council set aside 1 billion rupees for phones, sirens, gauges and satellites, and today's thread is who checks the machine's work and who pays when nobody does. --- Top Stories **1. Two US Patients Mention Trying for a Baby and a Sneeze at Free Checkups; AI Note-Takers Record It and Bills for $700 and $324 Follow** KFF Health News reported on Saturday, December 26, 2026, on two patients whose free annual wellness exams became bills after an AI scribe, software that listens to the appointment and drafts the medical note, documented the visit. Camila Francolin, seen in February at a clinic affiliated with Mass General Brigham, said she and her husband were trying to conceive; she later owed more than $700 for a \"sick visit,\" a\u2026",
+      "rss_description": "Impact Signals #10176: Two US patients billed after AI scribes noted small talk Camila Francolin told her doctor at a free annual checkup that she and her husband were trying to conceive, and weeks later she owed more than $700 for a visit an AI note-taker had documented in full. KFF Health News reports a second patient was charged $324 after mentioning a sneeze, while a study of 1.2 million visits at UCSF Health estimates about $3,044 more billed per doctor per year among scribe users without saying why. In Abu Dhabi, the health department says its command center now picks a hospital for an emergency patient in two minutes, down from 20, on its own unaudited figures. In Nepal, four months after a glacier collapse killed nearly 1,500 people, the disaster council set aside 1 billion rupees for phones, sirens, gauges and satellites, and today's thread is who checks the machine's work and who pays when nobody does. --- Top Stories **1. Two US Patients Mention Trying for a Baby and a Sneeze at Free Checkups; AI Note-Takers Record It and Bills for $700 and $324 Follow** KFF Health News reported on Saturday, December 26, 2026, on two patients whose free annual wellness exams became bills after an AI scribe, software that listens to the appointment and drafts the medical note, documented the visit. Camila Francolin, seen in February at a clinic affiliated with Mass General Brigham, said she and her husband were trying to conceive; she later owed more than $700 for a \"sick visit,\" a\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10176/episode-10176.mp3",
+      "mp3_bytes": 10580262,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10176/impact-signal-10176.mp4",
+      "mp4_bytes": 41418275,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 661,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "Friday, January 1, 2027 (per The Sacramento Bee)",
+        "Location: California, United States",
+        "Two state laws on AI in clinical care begin to apply the day after this briefing",
+        "Details: [sacbee.com](https://www.sacbee.com/news/politics-government/capitol-alert/article318674867.html)",
+        "Friday, January 1, 2027; final rules take effect Thursday, January 14, 2027 (per KOAA News5 and the attorney general's letter of December 11)",
+        "Location: Colorado, United States",
+        "State rules on automated decisions and chatbots start with the new year",
+        "Details: [coag.gov](https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf)"
+      ]
     }
   ],
-  "lastEpisode": 10175,
-  "lastUpdated": "2026-12-30T13:38:59.763416+00:00",
-  "lastPublicEpisode": 10175,
+  "lastEpisode": 10176,
+  "lastUpdated": "2026-12-31T13:38:53.496058+00:00",
+  "lastPublicEpisode": 10176,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
