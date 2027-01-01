@@ -25,7 +25,7 @@
     "website": "https://impactsignals.ai",
     "copyright": "\u00a9 2026 Impact Signals AI"
   },
-  "nextEpisode": 10177,
+  "nextEpisode": 10178,
   "episodes": [
     {
       "number": 1,
@@ -7259,10 +7259,43 @@
         "State rules on automated decisions and chatbots start with the new year",
         "Details: [coag.gov](https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf)"
       ]
+    },
+    {
+      "number": 10177,
+      "date": "2027-01-01",
+      "title": "Impact Signals #10177 \u2014 Attackers reached the food assistance card data of Virginians over Christmas; the governor declares a 45-day emergency, calls up the National Guard, and blames \"bad actors and AI agents\" without saying how AI was used",
+      "headline": "Attackers reached the food assistance card data of Virginians over Christmas; the governor declares a 45-day emergency, calls up the National Guard, and blames \"bad actors and AI agents\" without saying how AI was used",
+      "slug": "10177-attackers-reached-the-food-assistance-card-data-of-virginians-over-christmas-the-gov",
+      "description": "Impact Signals #10177: Attackers reached the food assistance card data of Virginians over Christmas; the governor declares a 45-day emergency, calls up the National Guard, and blames \"bad actors and AI agents\" without saying how AI was used Today: Attackers reached the food assistance card data of Virginians over Christmas; the governor declares a 45-day emergency, calls up the National Guard, and blames \"bad actors and AI agents\" without saying how AI was used; From today, AI companion chatbots in Oregon and Washington must say they are not human and must have a published plan for users who talk about suicide; Oregon lets an injured user sue for $1,000 per violation; Four weeks after Malaysia's MySiren phone alert system went fully live, a deputy minister says only a few east coast councils use it, while four states are flooded. --- Top Stories **1. Attackers reached the food assistance card data of Virginians over Christmas; the governor declares a 45-day emergency, calls up the National Guard, and blames \"bad actors and AI agents\" without saying how AI was used** Source URL: [virginiamercury.com](https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/) Governor Abigail Spanberger of Virginia declared a state of emergency on Thursday, December 31, over cyberattacks on state agencies, the Virginia Mercury reported. Her Executive Order 27 names two agencies hit between Chris\u2026",
+      "rss_description": "Impact Signals #10177: Attackers reached the food assistance card data of Virginians over Christmas; the governor declares a 45-day emergency, calls up the National Guard, and blames \"bad actors and AI agents\" without saying how AI was used Today: Attackers reached the food assistance card data of Virginians over Christmas; the governor declares a 45-day emergency, calls up the National Guard, and blames \"bad actors and AI agents\" without saying how AI was used; From today, AI companion chatbots in Oregon and Washington must say they are not human and must have a published plan for users who talk about suicide; Oregon lets an injured user sue for $1,000 per violation; Four weeks after Malaysia's MySiren phone alert system went fully live, a deputy minister says only a few east coast councils use it, while four states are flooded. --- Top Stories **1. Attackers reached the food assistance card data of Virginians over Christmas; the governor declares a 45-day emergency, calls up the National Guard, and blames \"bad actors and AI agents\" without saying how AI was used** Source URL: [virginiamercury.com](https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/) Governor Abigail Spanberger of Virginia declared a state of emergency on Thursday, December 31, over cyberattacks on state agencies, the Virginia Mercury reported. Her Executive Order 27 names two agencies hit between Chris\u2026",
+      "mp3_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10177/episode-10177.mp3",
+      "mp3_bytes": 9331400,
+      "mp4_url": "https://github.com/impactsignal/impactsignal.github.io/releases/download/ep-10177/impact-signal-10177.mp4",
+      "mp4_bytes": 40930435,
+      "status": "published",
+      "pipeline_status": "published_by_canonical_daily_package",
+      "duration_seconds": 583,
+      "keywords": [
+        "ai for social impact",
+        "humanitarian ai",
+        "disaster response ai"
+      ],
+      "stories": [
+        "closes January 4, 2027 (per the National Low Income Housing Coalition)",
+        "Deadline: none; written comments",
+        "Location: online",
+        "Register: [govinfo.gov](https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24516.htm)",
+        "comments due January 11, 2027; reply comments due on or before February 9, 2027 (Federal Register notice of December 11, 2026)",
+        "Deadline: none; written comments",
+        "Location: online",
+        "Register: [federalregister.gov](https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers)"
+      ],
+      "youtube_id": "YAKxlcRPe_4",
+      "youtube_url": "https://www.youtube.com/watch?v=YAKxlcRPe_4"
     }
   ],
-  "lastEpisode": 10176,
-  "lastUpdated": "2026-12-31T13:38:53.496058+00:00",
-  "lastPublicEpisode": 10176,
+  "lastEpisode": 10177,
+  "lastUpdated": "2027-01-01T13:38:47.112186+00:00",
+  "lastPublicEpisode": 10177,
   "counter_reset_note": "Reset 20260510T214514Z: YouTube-visible latest is #55; local >=56 moved to unpublished ledger, not deleted."
 }
